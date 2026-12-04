@@ -158,10 +158,23 @@
       ],
       "updatedAt": "2026-12-04T15:17:18.419Z",
       "by": "OwariES"
+    },
+    "mods/cobbletournment-1.0.4.jar": {
+      "sha1": "ec60bf6926943ca43ce5268794db6fc86e0ade2d",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/ec60bf692694-cobbletournment-1.0.4.jar",
+      "source": "github",
+      "assetId": 832915897,
+      "size": 281502,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-04T16:12:24.049Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 23,
-  "filesUpdatedAt": "2026-12-04T16:09:31.751Z",
+  "filesVersion": 24,
+  "filesUpdatedAt": "2026-12-04T16:12:24.049Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -178,6 +191,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/cobbletournment-1.0.4.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T16:12:24.049Z",
+      "version": 24
+    },
     {
       "action": "remove",
       "path": "mods/coliseo-1.0.3.jar",
