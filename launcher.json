@@ -48,11 +48,21 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 3,
-  "filesUpdatedAt": "2026-12-04T11:52:08.065Z",
+  "filesVersion": 4,
+  "filesUpdatedAt": "2026-12-04T11:52:10.841Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "profiles",
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "profiles": [
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T11:52:10.841Z",
+      "version": 4
+    },
     {
       "action": "profiles",
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
