@@ -18332,10 +18332,178 @@
       "keep": true,
       "updatedAt": "2026-12-04T22:41:57.101Z",
       "by": "GaboDiazL"
+    },
+    "config/mega_showdown/config.json": {
+      "sha1": "c7bd33203f8161daeed6d70f51260919f4882f69",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c7bd33203f81-config.json",
+      "source": "github",
+      "assetId": 834278794,
+      "size": 574,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/blocks.json": {
+      "sha1": "19cdaefa80fa1301432a08086cd95789a2495b94",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/19cdaefa80fa-blocks.json",
+      "source": "github",
+      "assetId": 834278793,
+      "size": 9268,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/language/chinese.json": {
+      "sha1": "fee268f5fba0b6d77bee5f01903be805d36c6ddf",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/fee268f5fba0-chinese.json",
+      "source": "github",
+      "assetId": 834278799,
+      "size": 1781,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/language/english.json": {
+      "sha1": "90b42f8ca4007edbd3b7898b3c545c22014d001e",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/90b42f8ca400-english.json",
+      "source": "github",
+      "assetId": 834278795,
+      "size": 1841,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/language/french.json": {
+      "sha1": "c486e344066f22464e7b097a325e96e67dd896aa",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c486e344066f-french.json",
+      "source": "github",
+      "assetId": 834278852,
+      "size": 1990,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/language/german.json": {
+      "sha1": "0a8fb245fd6dc2a8ec9c1b907acb0adeb5007c43",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/0a8fb245fd6d-german.json",
+      "source": "github",
+      "assetId": 834278851,
+      "size": 1980,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/language/japanese.json": {
+      "sha1": "5dbf87e4ebc4b9b18e94025055cc72f8f529ef96",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/5dbf87e4ebc4-japanese.json",
+      "source": "github",
+      "assetId": 834278861,
+      "size": 2135,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/language/portuguese.json": {
+      "sha1": "8fe3efa173390cec2c9022d2f33c05dbbb9dc250",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/8fe3efa17339-portuguese.json",
+      "source": "github",
+      "assetId": 834278855,
+      "size": 2021,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/language/spanish.json": {
+      "sha1": "0e336954e56aa06eaa2c6e9cfcf644a37364c310",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/0e336954e56a-spanish.json",
+      "source": "github",
+      "assetId": 834278900,
+      "size": 1997,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/loot.json": {
+      "sha1": "e479b8d626a85988817160a79160a7697f51b7fb",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/e479b8d626a8-loot.json",
+      "source": "github",
+      "assetId": 834278901,
+      "size": 23902,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/pokemon.json": {
+      "sha1": "3a4b9edf6c196084f43c8a6a3071d3bd41572a0e",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/3a4b9edf6c19-pokemon.json",
+      "source": "github",
+      "assetId": 834278905,
+      "size": 9249,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
+    },
+    "config/undergroundmining/settings.json": {
+      "sha1": "8374bdb74b1dc2c72d88bc87a9a8e4c9c6b5f3de",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/8374bdb74b1d-settings.json",
+      "source": "github",
+      "assetId": 834278911,
+      "size": 2043,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:42:09.478Z",
+      "by": "GaboDiazL"
     }
   },
-  "filesVersion": 41,
-  "filesUpdatedAt": "2026-12-04T22:41:57.101Z",
+  "filesVersion": 42,
+  "filesUpdatedAt": "2026-12-04T22:42:09.478Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -18352,6 +18520,138 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "config/undergroundmining/settings.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/pokemon.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/loot.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/language/spanish.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/language/portuguese.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/language/japanese.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/language/german.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/language/french.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/language/english.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/language/chinese.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/undergroundmining/blocks.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
+    {
+      "action": "add",
+      "path": "config/mega_showdown/config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:42:09.478Z",
+      "version": 42
+    },
     {
       "action": "add",
       "path": "config/cobblesafari/wondertrade_settings.json",
@@ -21264,126 +21564,6 @@
     {
       "action": "add",
       "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite4.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite4.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite3.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite3.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite2.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite2.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite1.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite1.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/clrwl_shadow.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/clrwl_shadow.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/clrwl_gbuffers_translucent.vsh",
       "profiles": [
         "normal"
       ],
