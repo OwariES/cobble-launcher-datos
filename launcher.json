@@ -139,7 +139,8 @@
       },
       "size": 2791343,
       "profiles": [
-        "normal"
+        "normal",
+        "lite"
       ],
       "updatedAt": "2026-12-04T15:17:04.500Z",
       "by": "OwariES"
@@ -173,8 +174,8 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 24,
-  "filesUpdatedAt": "2026-12-04T16:12:24.049Z",
+  "filesVersion": 25,
+  "filesUpdatedAt": "2026-12-04T20:11:12.656Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -191,6 +192,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "profiles",
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T20:11:12.656Z",
+      "version": 25
+    },
     {
       "action": "add",
       "path": "mods/cobbletournment-1.0.4.jar",
