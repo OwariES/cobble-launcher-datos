@@ -17786,10 +17786,556 @@
       ],
       "updatedAt": "2026-12-04T22:41:08.399Z",
       "by": "GaboDiazL"
+    },
+    "config/cobbreeding/encryption": {
+      "sha1": "ee0dab38ed213939f90abafff452cc4ae40d88af",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/ee0dab38ed21-encryption",
+      "source": "github",
+      "assetId": 834277733,
+      "size": 24,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobbreeding/main.json": {
+      "sha1": "ba5d0b1b3f51dc2ec332d482cbe1c5001d6f55b4",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/ba5d0b1b3f51-main.json",
+      "source": "github",
+      "assetId": 834277729,
+      "size": 1064,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemon/main.json": {
+      "sha1": "b20aeafbf1611d61573efc75b32a6a6c33a44ad4",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/b20aeafbf161-main.json",
+      "source": "github",
+      "assetId": 834277731,
+      "size": 4128,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemon_battle_tower/bp_boss_mode.json": {
+      "sha1": "78c71aeafed3f12e4e00de35399cf1c6b5db6060",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/78c71aeafed3-bp_boss_mode.json",
+      "source": "github",
+      "assetId": 834277732,
+      "size": 432,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemon_battle_tower/bp_per_floor.json": {
+      "sha1": "78c71aeafed3f12e4e00de35399cf1c6b5db6060",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/78c71aeafed3-bp_boss_mode.json",
+      "source": "github",
+      "assetId": 834277732,
+      "size": 432,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemon_battle_tower/bp_shop_items.json": {
+      "sha1": "387779f3a41861b9f9d96cb236bdf73a535ffe32",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/387779f3a418-bp_shop_items.json",
+      "source": "github",
+      "assetId": 834277770,
+      "size": 13968,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemon_battle_tower/config.json": {
+      "sha1": "79f59bc22dc09a896e36c82436207b7c8fa23195",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/79f59bc22dc0-config.json",
+      "source": "github",
+      "assetId": 834277772,
+      "size": 369,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemon_battle_tower/itemusage.json": {
+      "sha1": "906c4333b2dc3e737ff44428f0afe6db0a8b062b",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/906c4333b2dc-itemusage.json",
+      "source": "github",
+      "assetId": 834277771,
+      "size": 347,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemon_battle_tower/skins/README.txt": {
+      "sha1": "38253f2df244a70186409a672aeaa4d248965b0b",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/38253f2df244-README.txt",
+      "source": "github",
+      "assetId": 834277776,
+      "size": 477,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemon_battle_tower/tasks.json": {
+      "sha1": "bd8aeeb90dd6f8ba2e992b6ae8c2db60db27a5bf",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/bd8aeeb90dd6-tasks.json",
+      "source": "github",
+      "assetId": 834277820,
+      "size": 9574,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/blacklist.json5": {
+      "sha1": "c1668b9266d4c66dd92f83464a8f66b4bb9131b2",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c1668b9266d4-blacklist.json5",
+      "source": "github",
+      "assetId": 834277827,
+      "size": 2641,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/client.json5": {
+      "sha1": "e941095c73f8169344ee502b1bfb49519a85f25a",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/e941095c73f8-client.json5",
+      "source": "github",
+      "assetId": 834277828,
+      "size": 1057,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/common.json5": {
+      "sha1": "57ac1c8ab6ff2be5387b758e7cf6887793640e57",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/57ac1c8ab6ff-common.json5",
+      "source": "github",
+      "assetId": 834277830,
+      "size": 2505,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/conditions.json5": {
+      "sha1": "9acd237644d7437c4abae514aaa5234363ebe003",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/9acd237644d7-conditions.json5",
+      "source": "github",
+      "assetId": 834277856,
+      "size": 459,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/generator.json5": {
+      "sha1": "32ae71de72d1d86eeef0d7211dae3cf3060dc0bf",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/32ae71de72d1-generator.json5",
+      "source": "github",
+      "assetId": 834277864,
+      "size": 872,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/tier_five.json5": {
+      "sha1": "a7650c68f4c5fd4fd56d9e2fbe63d882db6d6f94",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/a7650c68f4c5-tier_five.json5",
+      "source": "github",
+      "assetId": 834277866,
+      "size": 2467,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/tier_four.json5": {
+      "sha1": "2ce8ddf6e589e1289141bbf38ac7247fac239707",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/2ce8ddf6e589-tier_four.json5",
+      "source": "github",
+      "assetId": 834277883,
+      "size": 2464,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/tier_one.json5": {
+      "sha1": "5134ef25cd64cae17ad31fef066e91d0a2a89d7a",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/5134ef25cd64-tier_one.json5",
+      "source": "github",
+      "assetId": 834277905,
+      "size": 2460,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/tier_seven.json5": {
+      "sha1": "d3a2e3deaa860024613db8f845389997cded2d4e",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/d3a2e3deaa86-tier_seven.json5",
+      "source": "github",
+      "assetId": 834277911,
+      "size": 2503,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/tier_six.json5": {
+      "sha1": "119bee3dc46467df9b64d6c0c5091ddafe3fe4bd",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/119bee3dc464-tier_six.json5",
+      "source": "github",
+      "assetId": 834277915,
+      "size": 2466,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/tier_three.json5": {
+      "sha1": "8e3390b7415ae518fcd1730a7aeedeb5ef82c688",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/8e3390b7415a-tier_three.json5",
+      "source": "github",
+      "assetId": 834277931,
+      "size": 2460,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblemonraiddens/tier_two.json5": {
+      "sha1": "258519e863a7d38cf35a16a0cd126d1f774b62c7",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/258519e863a7-tier_two.json5",
+      "source": "github",
+      "assetId": 834277982,
+      "size": 2460,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblenav/client-config.json": {
+      "sha1": "8234d49c119a8ce33686f97ee73857b58d1c719e",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/8234d49c119a-client-config.json",
+      "source": "github",
+      "assetId": 834277989,
+      "size": 434,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblenav/server-config.json": {
+      "sha1": "0823cea38e10da954d312ca2b7086fdb3e868d11",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/0823cea38e10-server-config.json",
+      "source": "github",
+      "assetId": 834277991,
+      "size": 1095,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/client_settings.json": {
+      "sha1": "06f64739681b83664b1f30aa6508848200faa935",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/06f64739681b-client_settings.json",
+      "source": "github",
+      "assetId": 834278002,
+      "size": 338,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/csboss_settings.json": {
+      "sha1": "520fee2353c6d3b03e71b8da3e167732c59639e7",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/520fee2353c6-csboss_settings.json",
+      "source": "github",
+      "assetId": 834278030,
+      "size": 491,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/csmusic_settings.json": {
+      "sha1": "7a19e1f849df42575e1e6b74321d805bf26d1b94",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/7a19e1f849df-csmusic_settings.json",
+      "source": "github",
+      "assetId": 834278028,
+      "size": 143,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/dimensional_restrictions_config.json": {
+      "sha1": "1337367f4f08e6ccde2f5fe0d34a6e096c3000eb",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/1337367f4f08-dimensional_restrictions_config.json",
+      "source": "github",
+      "assetId": 834278043,
+      "size": 5493,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/dimensional_timer_config.json": {
+      "sha1": "1165101ce84ac2e8fd0d5a715ed424e7c2a4088c",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/1165101ce84a-dimensional_timer_config.json",
+      "source": "github",
+      "assetId": 834278046,
+      "size": 1933,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/dungeon_spawn_config.json": {
+      "sha1": "500adb565d12f99d3f3d8a4374d77006acbbd193",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/500adb565d12-dungeon_spawn_config.json",
+      "source": "github",
+      "assetId": 834278098,
+      "size": 2120,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/encounter_boost_config.json": {
+      "sha1": "f2fde4bbe886ec53942c74f2846951d6375a7f1d",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/f2fde4bbe886-encounter_boost_config.json",
+      "source": "github",
+      "assetId": 834278099,
+      "size": 2889,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/gts_settings.json": {
+      "sha1": "cda2888fc290ebd060fec07f8a0082312e5db342",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/cda2888fc290-gts_settings.json",
+      "source": "github",
+      "assetId": 834278104,
+      "size": 228,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/incubator_config.json": {
+      "sha1": "50c5d3acd4aa0c3bb2c110fe2a88bc219f962e38",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/50c5d3acd4aa-incubator_config.json",
+      "source": "github",
+      "assetId": 834278106,
+      "size": 154,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/misc_config.json": {
+      "sha1": "1503b3cb2cc7246b8b0ce570ed36d3b852e75758",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/1503b3cb2cc7-misc_config.json",
+      "source": "github",
+      "assetId": 834278136,
+      "size": 2349,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/randomizer_items_config.json": {
+      "sha1": "da5804a76bd6a42ceae8ac591f87c0167f6341e2",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/da5804a76bd6-randomizer_items_config.json",
+      "source": "github",
+      "assetId": 834278140,
+      "size": 2848,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/rotomphone_config.json": {
+      "sha1": "d1709ce520c6d4e044448ec17db6c73e71f302b8",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/d1709ce520c6-rotomphone_config.json",
+      "source": "github",
+      "assetId": 834278146,
+      "size": 871,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/safari_config.json": {
+      "sha1": "ae63008205905f525d480930cbaf90a1272ca4f4",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/ae6300820590-safari_config.json",
+      "source": "github",
+      "assetId": 834278153,
+      "size": 827,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/secretbase_pc_config.json": {
+      "sha1": "5e709c71a8394979f5063c3f783941c3e1c911ae",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/5e709c71a839-secretbase_pc_config.json",
+      "source": "github",
+      "assetId": 834278185,
+      "size": 3862,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
+    },
+    "config/cobblesafari/wondertrade_settings.json": {
+      "sha1": "13aa2c0624cb8f0300d834d09460ad8eddb01408",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/13aa2c0624cb-wondertrade_settings.json",
+      "source": "github",
+      "assetId": 834278193,
+      "size": 465,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "keep": true,
+      "updatedAt": "2026-12-04T22:41:57.101Z",
+      "by": "GaboDiazL"
     }
   },
-  "filesVersion": 40,
-  "filesUpdatedAt": "2026-12-04T22:41:21.989Z",
+  "filesVersion": 41,
+  "filesUpdatedAt": "2026-12-04T22:41:57.101Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -17806,6 +18352,435 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "config/cobblesafari/wondertrade_settings.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/secretbase_pc_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/safari_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/rotomphone_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/randomizer_items_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/misc_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/incubator_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/gts_settings.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/encounter_boost_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/dungeon_spawn_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/dimensional_timer_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/dimensional_restrictions_config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/csmusic_settings.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/csboss_settings.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblesafari/client_settings.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblenav/server-config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblenav/client-config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/tier_two.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/tier_three.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/tier_six.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/tier_seven.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/tier_one.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/tier_four.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/tier_five.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/generator.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/conditions.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/common.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/client.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemonraiddens/blacklist.json5",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemon_battle_tower/tasks.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemon_battle_tower/skins/README.txt",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemon_battle_tower/itemusage.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemon_battle_tower/config.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemon_battle_tower/bp_shop_items.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemon_battle_tower/bp_per_floor.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemon_battle_tower/bp_boss_mode.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobblemon/main.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobbreeding/main.json",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
+    {
+      "action": "add",
+      "path": "config/cobbreeding/encryption",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:41:57.101Z",
+      "version": 41
+    },
     {
       "action": "add",
       "path": "shaderpacks/ComplementaryUnbound_r5.10.zip",
@@ -20409,396 +21384,6 @@
     {
       "action": "add",
       "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/clrwl_gbuffers_translucent.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/clrwl_gbuffers_translucent.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/clrwl_gbuffers_damagedblock.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/clrwl_gbuffers_damagedblock.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/clrwl_gbuffers.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/clrwl_gbuffers.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/shaders.properties",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/voxy_translucent.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/voxy_opaque.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/voxy.json",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/template.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/shadow_voxels.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/shadowcomp.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/shadow.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/prepare.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_weather.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_water.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_textured.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_terrain.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_spidereyes.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_skytextured.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_skybasic.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_lightning.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_hand.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_entities.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_damagedblock.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_clouds.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_block.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_beaconbeam.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_basic.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/gbuffers_armor_glint.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/final.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/dh_water.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/dh_terrain.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/deferred1.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/composite9.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/composite8.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/composite7.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/composite6.glsl",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/program/composite5.glsl",
       "profiles": [
         "normal"
       ],
