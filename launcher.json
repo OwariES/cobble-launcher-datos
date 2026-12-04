@@ -49,22 +49,6 @@
       "updatedAt": "2026-12-04T15:16:09.198Z",
       "by": "OwariES"
     },
-    "mods/konkrete_fabric_1.9.9_MC_1.21.jar": {
-      "sha1": "c521e23a8be17a941f4f95a76feba9df5e3de5d0",
-      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "J81TRJWm",
-        "version": "1.9.9-1.21-fabric"
-      },
-      "size": 786695,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-04T15:16:18.548Z",
-      "by": "OwariES"
-    },
     "mods/sodium-fabric-0.8.13+mc1.21.1.jar": {
       "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
@@ -81,8 +65,8 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 33,
-  "filesUpdatedAt": "2026-12-04T22:37:37.954Z",
+  "filesVersion": 34,
+  "filesUpdatedAt": "2026-12-04T22:37:39.386Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -99,6 +83,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:37:39.386Z",
+      "version": 34
+    },
     {
       "action": "remove",
       "path": "mods/modmenu-11.0.5.jar",
