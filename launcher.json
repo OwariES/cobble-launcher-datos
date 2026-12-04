@@ -32,25 +32,10 @@
       ],
       "updatedAt": "2026-12-04T15:16:09.198Z",
       "by": "OwariES"
-    },
-    "mods/sodium-fabric-0.8.13+mc1.21.1.jar": {
-      "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "AANobbMI",
-        "version": "mc1.21.1-0.8.13-fabric"
-      },
-      "size": 1574609,
-      "profiles": [
-        "normal"
-      ],
-      "updatedAt": "2026-12-04T15:17:18.419Z",
-      "by": "OwariES"
     }
   },
-  "filesVersion": 35,
-  "filesUpdatedAt": "2026-12-04T22:37:41.200Z",
+  "filesVersion": 36,
+  "filesUpdatedAt": "2026-12-04T22:37:43.423Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -67,6 +52,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:37:43.423Z",
+      "version": 36
+    },
     {
       "action": "remove",
       "path": "mods/fabric-api-0.116.18+1.21.1.jar",
