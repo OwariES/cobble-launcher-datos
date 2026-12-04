@@ -48,10 +48,23 @@
       ],
       "updatedAt": "2026-12-04T11:28:32.911Z",
       "by": "OwariES"
+    },
+    "mods/coliseo-1.0.0.jar": {
+      "sha1": "c389640b7b4ac0751d5521f29134db8aa0b02c5e",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c389640b7b4a-coliseo-1.0.0.jar",
+      "source": "github",
+      "assetId": 832394476,
+      "size": 172593,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-04T13:55:32.566Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 5,
-  "filesUpdatedAt": "2026-12-04T12:29:36.170Z",
+  "filesVersion": 6,
+  "filesUpdatedAt": "2026-12-04T13:55:32.566Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -68,6 +81,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/coliseo-1.0.0.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T13:55:32.566Z",
+      "version": 6
+    },
     {
       "action": "profiles",
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
