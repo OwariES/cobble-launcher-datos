@@ -31,13 +31,40 @@
       ],
       "updatedAt": "2026-12-04T11:28:24.457Z",
       "by": "OwariES"
+    },
+    "mods/fabric-api-0.116.18+1.21.1.jar": {
+      "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
+      "size": 2453884,
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "P7dR8mSH",
+        "version": "0.116.18+1.21.1"
+      },
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-04T11:28:32.911Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 1,
-  "filesUpdatedAt": "2026-12-04T11:28:24.496Z",
+  "filesVersion": 2,
+  "filesUpdatedAt": "2026-12-04T11:28:32.911Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/fabric-api-0.116.18+1.21.1.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T11:28:32.911Z",
+      "version": 2
+    },
     {
       "action": "add",
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
