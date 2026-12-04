@@ -97,21 +97,6 @@
       "updatedAt": "2026-12-04T15:16:18.548Z",
       "by": "OwariES"
     },
-    "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar": {
-      "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5",
-      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "YL57xq9U",
-        "version": "1.8.14-beta.1+1.21.1-fabric"
-      },
-      "size": 2791343,
-      "profiles": [
-        "normal"
-      ],
-      "updatedAt": "2026-12-04T15:17:04.500Z",
-      "by": "OwariES"
-    },
     "mods/sodium-fabric-0.8.13+mc1.21.1.jar": {
       "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
@@ -128,8 +113,8 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 30,
-  "filesUpdatedAt": "2026-12-04T22:37:29.640Z",
+  "filesVersion": 31,
+  "filesUpdatedAt": "2026-12-04T22:37:32.250Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -146,6 +131,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:37:32.250Z",
+      "version": 31
+    },
     {
       "action": "remove",
       "path": "mods/fancymenu_fabric_3.11.0_MC_1.21.1.jar",
