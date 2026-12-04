@@ -77,10 +77,26 @@
       ],
       "updatedAt": "2026-12-04T15:14:23.988Z",
       "by": "OwariES"
+    },
+    "mods/placeholder-api-2.4.2+1.21.jar": {
+      "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "eXts2L7r",
+        "version": "2.4.2+1.21"
+      },
+      "size": 232325,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-04T15:14:37.720Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 15,
-  "filesUpdatedAt": "2026-12-04T15:14:23.988Z",
+  "filesVersion": 16,
+  "filesUpdatedAt": "2026-12-04T15:14:37.720Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -97,6 +113,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T15:14:37.720Z",
+      "version": 16
+    },
     {
       "action": "add",
       "path": "mods/modmenu-11.0.5.jar",
