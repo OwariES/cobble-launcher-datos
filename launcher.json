@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "settings": {
-    "serverName": "CobbleServer",
+    "serverName": "BiteServer",
     "tagline": "Una región nueva te espera",
     "serverAddress": "play.ejemplo.com",
     "mcVersion": "1.21.1",
