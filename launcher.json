@@ -93,10 +93,26 @@
       ],
       "updatedAt": "2026-12-04T15:14:37.720Z",
       "by": "OwariES"
+    },
+    "mods/fancymenu_fabric_3.11.0_MC_1.21.1.jar": {
+      "sha1": "2a08f4666d7f3bd91faee7b9d7fb6e5b5696b789",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/90GsNvxZ/fancymenu_fabric_3.11.0_MC_1.21.1.jar",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "Wq5SjeWM",
+        "version": "3.11.0-1.21.1-fabric"
+      },
+      "size": 38538680,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-04T15:15:47.228Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 16,
-  "filesUpdatedAt": "2026-12-04T15:14:37.720Z",
+  "filesVersion": 17,
+  "filesUpdatedAt": "2026-12-04T15:15:47.229Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -113,6 +129,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/fancymenu_fabric_3.11.0_MC_1.21.1.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T15:15:47.229Z",
+      "version": 17
+    },
     {
       "action": "add",
       "path": "mods/placeholder-api-2.4.2+1.21.jar",
