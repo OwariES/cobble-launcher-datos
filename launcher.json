@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "settings": {
+    "serverName": "Mi servidor Cobblemon",
+    "tagline": "Una región nueva te espera",
+    "serverAddress": "play.ejemplo.com",
+    "mcVersion": "1.21.1",
+    "loader": "fabric",
+    "loaderVersion": "0.16.14",
+    "javaVersion": 21,
+    "recommendedRamMb": 6144,
+    "liteRamMb": 3072,
+    "accent": "#FFB547",
+    "background": "",
+    "discord": "",
+    "website": ""
+  },
+  "files": {},
+  "filesVersion": 0,
+  "filesUpdatedAt": null,
+  "news": [],
+  "gallery": [],
+  "changelog": [],
+  "team": {}
+}
