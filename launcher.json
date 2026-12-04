@@ -49,19 +49,6 @@
       "updatedAt": "2026-12-04T11:28:32.911Z",
       "by": "OwariES"
     },
-    "mods/coliseo-1.0.3.jar": {
-      "sha1": "25667762c2c5ade02240f4e789fe329ec1b20613",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/25667762c2c5-coliseo-1.0.3.jar",
-      "source": "github",
-      "assetId": 832684654,
-      "size": 277650,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-04T15:12:32.127Z",
-      "by": "OwariES"
-    },
     "mods/modmenu-11.0.5.jar": {
       "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
       "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
@@ -173,8 +160,8 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 22,
-  "filesUpdatedAt": "2026-12-04T15:17:31.142Z",
+  "filesVersion": 23,
+  "filesUpdatedAt": "2026-12-04T16:09:31.751Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -191,6 +178,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/coliseo-1.0.3.jar",
+      "by": "OwariES",
+      "date": "2026-12-04T16:09:31.751Z",
+      "version": 23
+    },
     {
       "action": "profiles",
       "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
