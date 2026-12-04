@@ -48,23 +48,10 @@
       ],
       "updatedAt": "2026-12-04T11:28:32.911Z",
       "by": "OwariES"
-    },
-    "mods/coliseo-1.0.0.jar": {
-      "sha1": "791ccaf00e59d707db31267cd173f16dbfec67bf",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/791ccaf00e59-coliseo-1.0.0.jar",
-      "source": "github",
-      "assetId": 832441562,
-      "size": 210879,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-04T14:08:11.260Z",
-      "by": "OwariES"
     }
   },
-  "filesVersion": 8,
-  "filesUpdatedAt": "2026-12-04T14:08:11.260Z",
+  "filesVersion": 9,
+  "filesUpdatedAt": "2026-12-04T14:11:09.957Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -81,6 +68,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/coliseo-1.0.0.jar",
+      "by": "OwariES",
+      "date": "2026-12-04T14:11:09.957Z",
+      "version": 9
+    },
     {
       "action": "add",
       "path": "mods/coliseo-1.0.0.jar",
