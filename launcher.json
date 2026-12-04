@@ -2,7 +2,7 @@
   "schema": 1,
   "settings": {
     "serverName": "BiteServer",
-    "tagline": "Una región nueva te espera",
+    "tagline": "",
     "serverAddress": "play.ejemplo.com",
     "mcVersion": "1.21.1",
     "loader": "fabric",
