@@ -15,11 +15,40 @@
     "discord": "",
     "website": ""
   },
-  "files": {},
-  "filesVersion": 0,
-  "filesUpdatedAt": null,
+  "files": {
+    "mods/Cobblemon-fabric-1.8.4+1.21.1.jar": {
+      "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
+      "size": 139966403,
+      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "MdwFAVRL",
+        "version": "1.8.4F"
+      },
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-04T11:28:24.457Z",
+      "by": "OwariES"
+    }
+  },
+  "filesVersion": 1,
+  "filesUpdatedAt": "2026-12-04T11:28:24.496Z",
   "news": [],
   "gallery": [],
-  "changelog": [],
+  "changelog": [
+    {
+      "action": "add",
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T11:28:24.496Z",
+      "version": 1
+    }
+  ],
   "team": {}
 }
