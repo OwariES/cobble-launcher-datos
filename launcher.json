@@ -50,7 +50,20 @@
   },
   "filesVersion": 4,
   "filesUpdatedAt": "2026-12-04T11:52:10.841Z",
-  "news": [],
+  "news": [
+    {
+      "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
+      "date": "2026-12-04T11:57:57.863Z",
+      "author": "OwariES",
+      "title": "Pruebita de noticia",
+      "summary": "Primera prueba",
+      "body": "## **ESTA ES UNA PRUEBA**\nEsta es una prueba de una noticia. Se pueden hacer diferentes cosas como **negrita**, *cursiva*, \n- Lista\nEnlaces [https://modrinth.com/mod/cobblemon]\n",
+      "cover": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/c4413844600cdac3.png",
+      "tag": "Novedad",
+      "pinned": false,
+      "published": true
+    }
+  ],
   "gallery": [],
   "changelog": [
     {
