@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/Cobblemon-fabric-1.8.4+1.21.1.jar": {
-      "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
-      "size": 139966403,
-      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "MdwFAVRL",
-        "version": "1.8.4F"
-      },
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-04T11:28:24.457Z",
-      "by": "OwariES"
-    },
     "mods/fabric-api-0.116.18+1.21.1.jar": {
       "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
       "size": 2453884,
@@ -173,8 +157,8 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 27,
-  "filesUpdatedAt": "2026-12-04T20:11:20.247Z",
+  "filesVersion": 28,
+  "filesUpdatedAt": "2026-12-04T22:37:21.119Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -191,6 +175,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:37:21.119Z",
+      "version": 28
+    },
     {
       "action": "profiles",
       "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
