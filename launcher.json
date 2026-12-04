@@ -49,22 +49,6 @@
       "updatedAt": "2026-12-04T15:14:23.988Z",
       "by": "OwariES"
     },
-    "mods/placeholder-api-2.4.2+1.21.jar": {
-      "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3",
-      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "eXts2L7r",
-        "version": "2.4.2+1.21"
-      },
-      "size": 232325,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-04T15:14:37.720Z",
-      "by": "OwariES"
-    },
     "mods/melody_fabric_1.0.10_MC_1.21.jar": {
       "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
       "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
@@ -113,8 +97,8 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 31,
-  "filesUpdatedAt": "2026-12-04T22:37:32.250Z",
+  "filesVersion": 32,
+  "filesUpdatedAt": "2026-12-04T22:37:35.188Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -131,6 +115,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:37:35.188Z",
+      "version": 32
+    },
     {
       "action": "remove",
       "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
