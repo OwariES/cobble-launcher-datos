@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-04T11:28:32.911Z",
       "by": "OwariES"
     },
-    "mods/modmenu-11.0.5.jar": {
-      "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
-      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "mOgUt4GM",
-        "version": "11.0.5"
-      },
-      "size": 975846,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-04T15:14:23.988Z",
-      "by": "OwariES"
-    },
     "mods/melody_fabric_1.0.10_MC_1.21.jar": {
       "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
       "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
@@ -97,8 +81,8 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 32,
-  "filesUpdatedAt": "2026-12-04T22:37:35.188Z",
+  "filesVersion": 33,
+  "filesUpdatedAt": "2026-12-04T22:37:37.954Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -115,6 +99,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/modmenu-11.0.5.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:37:37.954Z",
+      "version": 33
+    },
     {
       "action": "remove",
       "path": "mods/placeholder-api-2.4.2+1.21.jar",
