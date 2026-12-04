@@ -65,22 +65,6 @@
       "updatedAt": "2026-12-04T15:14:37.720Z",
       "by": "OwariES"
     },
-    "mods/fancymenu_fabric_3.11.0_MC_1.21.1.jar": {
-      "sha1": "2a08f4666d7f3bd91faee7b9d7fb6e5b5696b789",
-      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/90GsNvxZ/fancymenu_fabric_3.11.0_MC_1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "Wq5SjeWM",
-        "version": "3.11.0-1.21.1-fabric"
-      },
-      "size": 38538680,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-04T15:15:47.228Z",
-      "by": "OwariES"
-    },
     "mods/melody_fabric_1.0.10_MC_1.21.jar": {
       "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
       "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
@@ -144,8 +128,8 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 29,
-  "filesUpdatedAt": "2026-12-04T22:37:25.033Z",
+  "filesVersion": 30,
+  "filesUpdatedAt": "2026-12-04T22:37:29.640Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -162,6 +146,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/fancymenu_fabric_3.11.0_MC_1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:37:29.640Z",
+      "version": 30
+    },
     {
       "action": "remove",
       "path": "mods/cobbletournment-1.0.4.jar",
