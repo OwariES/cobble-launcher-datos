@@ -174,8 +174,8 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 25,
-  "filesUpdatedAt": "2026-12-04T20:11:12.656Z",
+  "filesVersion": 26,
+  "filesUpdatedAt": "2026-12-04T20:11:15.013Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -192,6 +192,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "profiles",
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T20:11:15.013Z",
+      "version": 26
+    },
     {
       "action": "profiles",
       "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
