@@ -109,10 +109,26 @@
       ],
       "updatedAt": "2026-12-04T15:15:47.228Z",
       "by": "OwariES"
+    },
+    "mods/melody_fabric_1.0.10_MC_1.21.jar": {
+      "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "CVT4pFB2",
+        "version": "1.0.10-1.21-fabric"
+      },
+      "size": 188035,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-04T15:16:09.198Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 17,
-  "filesUpdatedAt": "2026-12-04T15:15:47.229Z",
+  "filesVersion": 18,
+  "filesUpdatedAt": "2026-12-04T15:16:09.198Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -129,6 +145,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T15:16:09.198Z",
+      "version": 18
+    },
     {
       "action": "add",
       "path": "mods/fancymenu_fabric_3.11.0_MC_1.21.1.jar",
