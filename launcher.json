@@ -13,7 +13,8 @@
     "accent": "#FF8A3D",
     "background": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/284ae841af92d9d3.png",
     "discord": "",
-    "website": ""
+    "website": "",
+    "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
     "mods/Cobblemon-fabric-1.8.4+1.21.1.jar": {
