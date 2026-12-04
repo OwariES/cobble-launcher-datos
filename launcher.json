@@ -61,10 +61,26 @@
       ],
       "updatedAt": "2026-12-04T15:12:32.127Z",
       "by": "OwariES"
+    },
+    "mods/modmenu-11.0.5.jar": {
+      "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "mOgUt4GM",
+        "version": "11.0.5"
+      },
+      "size": 975846,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-04T15:14:23.988Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 14,
-  "filesUpdatedAt": "2026-12-04T15:12:32.127Z",
+  "filesVersion": 15,
+  "filesUpdatedAt": "2026-12-04T15:14:23.988Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -81,6 +97,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/modmenu-11.0.5.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T15:14:23.988Z",
+      "version": 15
+    },
     {
       "action": "add",
       "path": "mods/coliseo-1.0.3.jar",
