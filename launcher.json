@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "settings": {
-    "serverName": "Mi servidor Cobblemon",
+    "serverName": "CobbleServer",
     "tagline": "Una región nueva te espera",
     "serverAddress": "play.ejemplo.com",
     "mcVersion": "1.21.1",
@@ -10,8 +10,8 @@
     "javaVersion": 21,
     "recommendedRamMb": 6144,
     "liteRamMb": 3072,
-    "accent": "#FFB547",
-    "background": "",
+    "accent": "#FF8A3D",
+    "background": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/284ae841af92d9d3.png",
     "discord": "",
     "website": ""
   },
