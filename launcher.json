@@ -18500,10 +18500,425 @@
       "keep": true,
       "updatedAt": "2026-12-04T22:42:09.478Z",
       "by": "GaboDiazL"
+    },
+    "resourcepacks/JigglyRadio.zip": {
+      "sha1": "a2afd8ba31b89d46feb30919808155783821119a",
+      "url": "https://cdn.modrinth.com/data/YLcccJCk/versions/tcx4Tjc6/JigglyRadio1.4.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "YLcccJCk",
+        "version": "1.4"
+      },
+      "size": 124240613,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/MissingMons RP.zip": {
+      "sha1": "9378377924b2569d2afd08f31d79c52a4d4f4b11",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/9378377924b2-MissingMons_RP.zip",
+      "source": "github",
+      "assetId": 834284341,
+      "size": 224886,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/MundialMons RP.zip": {
+      "sha1": "78d594d5ba35693975141192bfb7fb9bc7c82355",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/78d594d5ba35-MundialMons_RP.zip",
+      "source": "github",
+      "assetId": 834284344,
+      "size": 911215,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/OJsAnimations RP.zip": {
+      "sha1": "17d9d03dfc8915325acb2cb9f901be3c8104cd29",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/17d9d03dfc89-OJsAnimations_RP.zip",
+      "source": "github",
+      "assetId": 834284343,
+      "size": 105374,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Original Pokemon Battle Music.zip": {
+      "sha1": "ee0fce4ed8b046df2fbf707788dc674a290ae430",
+      "url": "https://cdn.modrinth.com/data/60QZU8Md/versions/dLmsslxS/%5BV1.2%5D%20Original%20Pokemon%20Battle%20Music.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "60QZU8Md",
+        "version": "1.2"
+      },
+      "size": 93138424,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/PlanetaCobblemon RP.zip": {
+      "sha1": "46039726bf50ccad5db68038b42d616597745302",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/46039726bf50-PlanetaCobblemon_RP.zip",
+      "source": "github",
+      "assetId": 834284380,
+      "size": 115029,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/PokeDiscs.zip": {
+      "sha1": "f5421bb1a6bd1edecd00a4d1a0fdda2be27e3c11",
+      "url": "https://cdn.modrinth.com/data/xk007MaS/versions/De9pY2p7/Poke%20Discs%201.20.x.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "xk007MaS",
+        "version": "1.0"
+      },
+      "size": 24912925,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Pokemans RP.zip": {
+      "sha1": "d8cd92e2a1830b9b07ac58ddcb9d6b38a16f071e",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/d8cd92e2a183-Pokemans_RP.zip",
+      "source": "github",
+      "assetId": 834284381,
+      "size": 562317,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/PokeRods3D.zip": {
+      "sha1": "c5a92bf0d82abba72eb3a93f6e8bd40560d1c247",
+      "url": "https://cdn.modrinth.com/data/7OFEgDS3/versions/L4DqwCP9/Cobblemon%203D%20Pok%C3%A9%20Rods%201.0.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "7OFEgDS3",
+        "version": "1.0"
+      },
+      "size": 167546,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/ATMxMSD RP.zip": {
+      "sha1": "be3a2d3c7ebeb5887eedd72e1677728f2253a6db",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/be3a2d3c7ebe-ATMxMSD_RP.zip",
+      "source": "github",
+      "assetId": 834284390,
+      "size": 7669323,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Better Leaves.zip": {
+      "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073",
+      "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "uvpymuxq",
+        "version": "9.6"
+      },
+      "size": 1977146,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Better-Leaves-9.6.zip": {
+      "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073",
+      "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "uvpymuxq",
+        "version": "9.6"
+      },
+      "size": 1977146,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Canon PC Wallpapers.zip": {
+      "sha1": "a86b33e6d4f782d4b8d5ae9e0ebfaea68c1746a0",
+      "url": "https://cdn.modrinth.com/data/chI5vWhB/versions/L55EKlrV/Canon%20PC%20Wallpapers.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "chI5vWhB",
+        "version": "1.0"
+      },
+      "size": 1423022,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/CavsCobbleMons RP.zip": {
+      "sha1": "9b8e93c84f2a49a3bb5807714f704f560456b6be",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/9b8e93c84f2a-CavsCobbleMons_RP.zip",
+      "source": "github",
+      "assetId": 834284419,
+      "size": 169163,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Classic Grass.zip": {
+      "sha1": "d4877aea86f2428b8399ae14ef00b8deb11e26de",
+      "url": "https://cdn.modrinth.com/data/vtFYGarZ/versions/k7BV0a5T/Cobblemon%20Classic%20Grass%20Pack%20v2.1%20MC1.21.1.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "vtFYGarZ",
+        "version": "1.21.1"
+      },
+      "size": 7418,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Cobblemon Interface Modded.zip": {
+      "sha1": "0599cd556bafd67537690ebe037bc7e4a88c2542",
+      "url": "https://cdn.modrinth.com/data/5DF3hBIs/versions/pfFd0Jh4/Cobblemon%20Interface%20Modded%20v1.9.4.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "5DF3hBIs",
+        "version": "1.9.4"
+      },
+      "size": 1053517,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Cobblemon Interface.zip": {
+      "sha1": "f91aa128e036b579fc687e55f9b9a240e3fbf65a",
+      "url": "https://cdn.modrinth.com/data/gfiYlQU0/versions/8SjyMuZO/Cobblemon%20Interface%20v1.6.0.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "gfiYlQU0",
+        "version": "1.6.0"
+      },
+      "size": 14108266,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/COBBLEVERSE RCTmod RP.zip": {
+      "sha1": "a5a28e9c33f6dc217f275e7eafb0bd49f13a7379",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/a5a28e9c33f6-COBBLEVERSE_RCTmod_RP.zip",
+      "source": "github",
+      "assetId": 834284439,
+      "size": 5214902,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Comforts Modernized.zip": {
+      "sha1": "34cc0542c57aedc727ea5d3cf8947a14904caa3c",
+      "url": "https://cdn.modrinth.com/data/BJoffwm5/versions/uFrHNRj0/Comforts%20Modernized%20-%20V1.1.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "BJoffwm5",
+        "version": "1.1"
+      },
+      "size": 72956,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/E19 Cobblemon Minimap Icons.zip": {
+      "sha1": "74f59b6e9ea26a69e637980941e62be8026932b4",
+      "url": "https://cdn.modrinth.com/data/Va3BanZa/versions/2roCnwi6/E19%20Master%20Klefki%20Version.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "Va3BanZa",
+        "version": "1.5.8a"
+      },
+      "size": 18462486,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Emissive Cobblemon Ores.zip": {
+      "sha1": "8bb4afe1b3b1a3b2ec5edf14367cb29860197456",
+      "url": "https://cdn.modrinth.com/data/SpgcWKWY/versions/r0ix2gfK/Emissive-Cobblemon-Ores-1.7.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "SpgcWKWY",
+        "version": "4.0"
+      },
+      "size": 803304,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Fresh Animations.zip": {
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "50dA9Sha",
+        "version": "1.11.2"
+      },
+      "size": 742790,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Fresh Icons.zip": {
+      "sha1": "b9ddfb4614220612c7492666db730393954435b8",
+      "url": "https://cdn.modrinth.com/data/u4iPx1Dr/versions/dVHdQVak/Icon%20Fresh%200.4.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "u4iPx1Dr",
+        "version": "0.4"
+      },
+      "size": 852471,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/Fresh Moves.zip": {
+      "sha1": "7049cc12935ff4be20173c908ad946f530861a4c",
+      "url": "https://cdn.modrinth.com/data/slufHzC2/versions/4uyHvhnf/-1.21.2%20Fresh%20Moves%20v3.1%20%28With%20Animated%20Eyes%29.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "slufHzC2",
+        "version": "3.1"
+      },
+      "size": 321871,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/FullyHisuianStarters RP.zip": {
+      "sha1": "451bcb760578c65fd740eb030c06c5d31813110d",
+      "url": "https://cdn.modrinth.com/data/5vRvzDPO/versions/zVd5RT2u/Fully%20Hisuian%20Starters%201.1.2.zip",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "5vRvzDPO",
+        "version": "1.1.2"
+      },
+      "size": 228983,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
+    },
+    "resourcepacks/HydroReanimodel RP.zip": {
+      "sha1": "2fec6e2d94b3002f9c2b1e3dd053f0888089259d",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/2fec6e2d94b3-HydroReanimodel_RP.zip",
+      "source": "github",
+      "assetId": 834284514,
+      "size": 1222176,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "activate": true,
+      "updatedAt": "2026-12-04T22:43:40.646Z",
+      "by": "GaboDiazL"
     }
   },
-  "filesVersion": 42,
-  "filesUpdatedAt": "2026-12-04T22:42:09.478Z",
+  "filesVersion": 43,
+  "filesUpdatedAt": "2026-12-04T22:43:40.646Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -18520,6 +18935,292 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "resourcepacks/HydroReanimodel RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/FullyHisuianStarters RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Fresh Moves.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Fresh Icons.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Fresh Animations.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Emissive Cobblemon Ores.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/E19 Cobblemon Minimap Icons.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Comforts Modernized.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/COBBLEVERSE RCTmod RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Cobblemon Interface.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Cobblemon Interface Modded.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Classic Grass.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/CavsCobbleMons RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Canon PC Wallpapers.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Better-Leaves-9.6.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Better Leaves.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/ATMxMSD RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/PokeRods3D.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Pokemans RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/PokeDiscs.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/PlanetaCobblemon RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/Original Pokemon Battle Music.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/OJsAnimations RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/MundialMons RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/MissingMons RP.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
+    {
+      "action": "add",
+      "path": "resourcepacks/JigglyRadio.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-04T22:43:40.646Z",
+      "version": 43
+    },
     {
       "action": "add",
       "path": "config/undergroundmining/settings.json",
@@ -21304,266 +22005,6 @@
     {
       "action": "add",
       "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_block.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_block.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_beaconbeam.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_beaconbeam.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_basic.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_basic.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_armor_glint.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_armor_glint.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/final.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/final.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/dh_water.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/dh_water.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/dh_terrain.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/dh_terrain.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/deferred1.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/deferred1.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite9.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite9.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite8.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite8.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite7.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite7.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite6.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite6.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite5.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite5.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/composite4.vsh",
       "profiles": [
         "normal"
       ],
