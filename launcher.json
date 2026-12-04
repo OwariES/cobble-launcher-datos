@@ -26,7 +26,6 @@
         "version": "1.8.4F"
       },
       "profiles": [
-        "normal",
         "lite"
       ],
       "updatedAt": "2026-12-04T11:28:24.457Z",
@@ -49,11 +48,21 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 2,
-  "filesUpdatedAt": "2026-12-04T11:28:32.911Z",
+  "filesVersion": 3,
+  "filesUpdatedAt": "2026-12-04T11:52:08.065Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "profiles",
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "profiles": [
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-04T11:52:08.065Z",
+      "version": 3
+    },
     {
       "action": "add",
       "path": "mods/fabric-api-0.116.18+1.21.1.jar",
