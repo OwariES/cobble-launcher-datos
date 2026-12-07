@@ -18915,10 +18915,23 @@
       "activate": true,
       "updatedAt": "2026-12-04T22:43:40.646Z",
       "by": "GaboDiazL"
+    },
+    "mods/cobbletournment-1.2.0.jar": {
+      "sha1": "d9538be8057a1402f7d06ea78b6047ad01725da6",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/d9538be8057a-cobbletournment-1.2.0.jar",
+      "source": "github",
+      "assetId": 847629452,
+      "size": 304584,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-07T22:22:42.768Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 43,
-  "filesUpdatedAt": "2026-12-04T22:43:40.646Z",
+  "filesVersion": 44,
+  "filesUpdatedAt": "2026-12-07T22:22:42.771Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -18935,6 +18948,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/cobbletournment-1.2.0.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-07T22:22:42.771Z",
+      "version": 44
+    },
     {
       "action": "add",
       "path": "resourcepacks/HydroReanimodel RP.zip",
@@ -21995,16 +22019,6 @@
     {
       "action": "add",
       "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_block_translucent.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world-1/gbuffers_block.vsh",
       "profiles": [
         "normal"
       ],
