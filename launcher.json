@@ -1659,8 +1659,7 @@
       },
       "size": 1914438,
       "profiles": [
-        "normal",
-        "lite"
+        "normal"
       ],
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
@@ -19247,8 +19246,8 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 69,
-  "filesUpdatedAt": "2026-12-11T23:03:20.102Z",
+  "filesVersion": 70,
+  "filesUpdatedAt": "2026-12-11T23:04:51.944Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -19265,6 +19264,16 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "profiles",
+      "path": "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+      "profiles": [
+        "normal"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-11T23:04:51.944Z",
+      "version": 70
+    },
     {
       "action": "profiles",
       "path": "resourcepacks/Fresh Icons.zip",
@@ -22524,16 +22533,6 @@
     {
       "action": "add",
       "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "config/COBBLEVERSE - Shaders.txt",
       "profiles": [
         "normal"
       ],
