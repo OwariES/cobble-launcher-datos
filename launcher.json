@@ -18649,6 +18649,7 @@
       },
       "size": 1977146,
       "profiles": [
+        "normal",
         "lite"
       ],
       "activate": true,
@@ -19249,8 +19250,8 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 53,
-  "filesUpdatedAt": "2026-12-11T23:02:09.541Z",
+  "filesVersion": 54,
+  "filesUpdatedAt": "2026-12-11T23:02:13.890Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -19267,6 +19268,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "profiles",
+      "path": "resourcepacks/Better Leaves.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-11T23:02:13.890Z",
+      "version": 54
+    },
     {
       "action": "profiles",
       "path": "resourcepacks/Classic Grass.zip",
@@ -22520,16 +22532,6 @@
     {
       "action": "add",
       "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world1/gbuffers_water.fsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world1/gbuffers_voxels.vsh",
       "profiles": [
         "normal"
       ],
