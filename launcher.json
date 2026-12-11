@@ -19252,8 +19252,8 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 58,
-  "filesUpdatedAt": "2026-12-11T23:02:28.861Z",
+  "filesVersion": 59,
+  "filesUpdatedAt": "2026-12-11T23:02:33.217Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -19270,6 +19270,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "profiles",
+      "path": "resourcepacks/Better-Leaves-9.6.zip",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-11T23:02:33.217Z",
+      "version": 59
+    },
     {
       "action": "profiles",
       "path": "resourcepacks/Classic Grass.zip",
@@ -22528,16 +22539,6 @@
     {
       "action": "add",
       "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world1/prepare.vsh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world1/prepare.fsh",
       "profiles": [
         "normal"
       ],
