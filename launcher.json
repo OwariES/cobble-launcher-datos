@@ -18665,8 +18665,7 @@
       },
       "size": 1977146,
       "profiles": [
-        "normal",
-        "lite"
+        "normal"
       ],
       "activate": true,
       "updatedAt": "2026-12-04T22:43:40.646Z",
@@ -19251,8 +19250,8 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 61,
-  "filesUpdatedAt": "2026-12-11T23:02:42.621Z",
+  "filesVersion": 62,
+  "filesUpdatedAt": "2026-12-11T23:02:45.743Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -19269,6 +19268,16 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "profiles",
+      "path": "resourcepacks/Better-Leaves-9.6.zip",
+      "profiles": [
+        "normal"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-11T23:02:45.743Z",
+      "version": 62
+    },
     {
       "action": "profiles",
       "path": "resourcepacks/Better Leaves.zip",
@@ -22528,16 +22537,6 @@
     {
       "action": "add",
       "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world1/shadowcomp.csh",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world1/shadow.vsh",
       "profiles": [
         "normal"
       ],
