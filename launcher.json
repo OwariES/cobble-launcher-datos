@@ -18844,8 +18844,7 @@
       },
       "size": 852471,
       "profiles": [
-        "normal",
-        "lite"
+        "normal"
       ],
       "activate": true,
       "updatedAt": "2026-12-04T22:43:40.646Z",
@@ -19248,8 +19247,8 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 67,
-  "filesUpdatedAt": "2026-12-11T23:03:13.205Z",
+  "filesVersion": 68,
+  "filesUpdatedAt": "2026-12-11T23:03:16.432Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -19266,6 +19265,16 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "profiles",
+      "path": "resourcepacks/Fresh Icons.zip",
+      "profiles": [
+        "normal"
+      ],
+      "by": "GaboDiazL",
+      "date": "2026-12-11T23:03:16.432Z",
+      "version": 68
+    },
     {
       "action": "profiles",
       "path": "resourcepacks/Fresh Moves.zip",
@@ -22525,16 +22534,6 @@
     {
       "action": "add",
       "path": "config/COBBLEVERSE - Shaders (High Quality).txt",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/COBBLEVERSE - Shaders (High Quality)/shaders/world1/voxy_translucent.glsl",
       "profiles": [
         "normal"
       ],
