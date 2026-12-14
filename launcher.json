@@ -19231,10 +19231,23 @@
       "keep": true,
       "updatedAt": "2026-12-11T22:54:46.833Z",
       "by": "GaboDiazL"
+    },
+    "mods/coliseo-1.0.3.jar": {
+      "sha1": "25667762c2c5ade02240f4e789fe329ec1b20613",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/25667762c2c5-coliseo-1.0.3.jar",
+      "source": "github",
+      "assetId": 881166988,
+      "size": 277650,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-14T18:41:13.098Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 71,
-  "filesUpdatedAt": "2026-12-14T18:40:53.302Z",
+  "filesVersion": 72,
+  "filesUpdatedAt": "2026-12-14T18:41:13.098Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -19251,6 +19264,17 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/coliseo-1.0.3.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-14T18:41:13.098Z",
+      "version": 72
+    },
     {
       "action": "remove",
       "path": "mods/cobbletournment-1.2.0.jar",
@@ -22513,16 +22537,6 @@
       "by": "GaboDiazL",
       "date": "2026-12-04T22:41:57.101Z",
       "version": 41
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/ComplementaryUnbound_r5.10.zip",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
     }
   ],
   "team": {
