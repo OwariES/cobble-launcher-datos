@@ -19231,13 +19231,37 @@
       "keep": true,
       "updatedAt": "2026-12-11T22:54:46.833Z",
       "by": "GaboDiazL"
+    },
+    "mods/cobbletournment-1.3.1.jar": {
+      "sha1": "e6f885bc3abe1fe8df4976dcf11265df988e3fbf",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/e6f885bc3abe-cobbletournment-1.3.1.jar",
+      "source": "github",
+      "assetId": 881218809,
+      "size": 3998240,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-14T18:54:04.393Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 73,
-  "filesUpdatedAt": "2026-12-14T18:52:05.468Z",
+  "filesVersion": 74,
+  "filesUpdatedAt": "2026-12-14T18:54:04.393Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/cobbletournment-1.3.1.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-14T18:54:04.393Z",
+      "version": 74
+    },
     {
       "action": "remove",
       "path": "mods/coliseo-1.0.3.jar",
@@ -22489,17 +22513,6 @@
     {
       "action": "add",
       "path": "config/cobblemon/main.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobbreeding/main.json",
       "profiles": [
         "normal",
         "lite"
