@@ -18896,19 +18896,6 @@
       "updatedAt": "2026-12-04T22:43:40.646Z",
       "by": "GaboDiazL"
     },
-    "mods/cobbletournment-1.2.0.jar": {
-      "sha1": "e85b59fc7207ddf1044e804c7d352fcb73b64bac",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/e85b59fc7207-cobbletournment-1.2.0.jar",
-      "source": "github",
-      "assetId": 847666854,
-      "size": 3968820,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-07T22:34:41.861Z",
-      "by": "OwariES"
-    },
     "mods/watut-fabric-1.21.0-1.2.7.jar": {
       "sha1": "31d06c335b9a3a9fd649e8f4518aaf5a65630f57",
       "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/iHAQTK0N/watut-fabric-1.21.0-1.2.7.jar",
@@ -19246,8 +19233,8 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 70,
-  "filesUpdatedAt": "2026-12-11T23:04:51.944Z",
+  "filesVersion": 71,
+  "filesUpdatedAt": "2026-12-14T18:40:53.302Z",
   "news": [
     {
       "id": "c718e60b-4157-4bdc-affe-d6eb5bd0c072",
@@ -19264,6 +19251,13 @@
   ],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cobbletournment-1.2.0.jar",
+      "by": "OwariES",
+      "date": "2026-12-14T18:40:53.302Z",
+      "version": 71
+    },
     {
       "action": "profiles",
       "path": "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
@@ -22523,16 +22517,6 @@
     {
       "action": "add",
       "path": "shaderpacks/ComplementaryUnbound_r5.10.zip",
-      "profiles": [
-        "normal"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:08.627Z",
-      "version": 39
-    },
-    {
-      "action": "add",
-      "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
       "profiles": [
         "normal"
       ],
