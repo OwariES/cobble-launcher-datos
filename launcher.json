@@ -19231,13 +19231,37 @@
       "keep": true,
       "updatedAt": "2026-12-11T22:54:46.833Z",
       "by": "GaboDiazL"
+    },
+    "mods/cobbletournment-1.3.2.jar": {
+      "sha1": "f19e52917690a6f9ea2dc3738190cf67d1b51fed",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/f19e52917690-cobbletournment-1.3.2.jar",
+      "source": "github",
+      "assetId": 882188684,
+      "size": 3999707,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-14T23:00:47.101Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 75,
-  "filesUpdatedAt": "2026-12-14T22:59:06.834Z",
+  "filesVersion": 76,
+  "filesUpdatedAt": "2026-12-14T23:00:47.101Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/cobbletournment-1.3.2.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-14T23:00:47.101Z",
+      "version": 76
+    },
     {
       "action": "remove",
       "path": "mods/cobbletournment-1.3.1.jar",
@@ -22485,17 +22509,6 @@
     {
       "action": "add",
       "path": "config/cobblemon_battle_tower/bp_per_floor.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemon_battle_tower/bp_boss_mode.json",
       "profiles": [
         "normal",
         "lite"
