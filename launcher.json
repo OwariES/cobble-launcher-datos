@@ -19244,26 +19244,20 @@
       ],
       "updatedAt": "2026-12-14T23:00:47.101Z",
       "by": "OwariES"
-    },
-    "mods/cosmeticos-1.0.0.jar": {
-      "sha1": "bc433a8f601e14ca96ad22297a2fd5effe0efd87",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/bc433a8f601e-cosmeticos-1.0.0.jar",
-      "source": "github",
-      "assetId": 882444267,
-      "size": 37151,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-15T00:16:07.319Z",
-      "by": "OwariES"
     }
   },
-  "filesVersion": 77,
-  "filesUpdatedAt": "2026-12-15T00:16:07.320Z",
+  "filesVersion": 78,
+  "filesUpdatedAt": "2026-12-15T16:27:48.319Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cosmeticos-1.0.0.jar",
+      "by": "OwariES",
+      "date": "2026-12-15T16:27:48.319Z",
+      "version": 78
+    },
     {
       "action": "add",
       "path": "mods/cosmeticos-1.0.0.jar",
@@ -22511,17 +22505,6 @@
     {
       "action": "add",
       "path": "config/cobblemon_battle_tower/config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemon_battle_tower/bp_shop_items.json",
       "profiles": [
         "normal",
         "lite"
