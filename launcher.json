@@ -19244,13 +19244,37 @@
       ],
       "updatedAt": "2026-12-14T23:00:47.101Z",
       "by": "OwariES"
+    },
+    "mods/cosmeticos-2.1.0.jar": {
+      "sha1": "7ac426250356d65aa1c943b8d025cb1c14ee3ee5",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/7ac426250356-cosmeticos-2.1.0.jar",
+      "source": "github",
+      "assetId": 886110350,
+      "size": 46500,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2026-12-15T16:44:52.395Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 82,
-  "filesUpdatedAt": "2026-12-15T16:43:37.608Z",
+  "filesVersion": 83,
+  "filesUpdatedAt": "2026-12-15T16:44:52.395Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/cosmeticos-2.1.0.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2026-12-15T16:44:52.395Z",
+      "version": 83
+    },
     {
       "action": "remove",
       "path": "mods/cosmeticos-2.0.0.jar",
@@ -22486,17 +22510,6 @@
     {
       "action": "add",
       "path": "config/cobblemonraiddens/client.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemonraiddens/blacklist.json5",
       "profiles": [
         "normal",
         "lite"
