@@ -1041,22 +1041,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/os-cobblemon-library-fabric-1.7.1.jar": {
-      "sha1": "0d6b8914ed02ef669636bbb41d35bc51be52d1de",
-      "url": "https://cdn.modrinth.com/data/8hdkMUPs/versions/sXVuSpGi/os-cobblemon-library-fabric-1.7.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "8hdkMUPs",
-        "version": "1.7.1"
-      },
-      "size": 128396,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18156,11 +18140,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 154,
-  "filesUpdatedAt": "2026-12-30T22:11:18.762Z",
+  "filesVersion": 155,
+  "filesUpdatedAt": "2026-12-30T22:11:23.405Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/os-cobblemon-library-fabric-1.7.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:11:23.405Z",
+      "version": 155
+    },
     {
       "action": "remove",
       "path": "mods/owo-lib-0.12.15.4+1.21.jar",
@@ -21116,17 +21107,6 @@
     {
       "action": "profiles",
       "path": "mods/wild_battle_api-fabric-1.1.2.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/waystones-fabric-1.21.1-21.1.47.jar",
       "profiles": [
         "normal",
         "lite"
