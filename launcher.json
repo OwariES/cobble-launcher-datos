@@ -385,22 +385,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/cobbleballswitch-1.0-SNAPSHOT.jar": {
-      "sha1": "b6a8fcfd5cbd54b63026e30e909336c8433232df",
-      "url": "https://cdn.modrinth.com/data/m5VrCRTI/versions/z5nJZurM/cobbleballswitch-1.0-SNAPSHOT.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "m5VrCRTI",
-        "version": "1.0-SNAPSHOT"
-      },
-      "size": 32916,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/cobbled-armour-trims-3.2.jar": {
       "sha1": "f214d0e589ac089dc5bfee10558e81fe7193ee08",
       "url": "https://cdn.modrinth.com/data/Ui0aohNY/versions/mdjvOQWG/cobbled-armour-trims-3.2.jar",
@@ -19163,11 +19147,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 91,
-  "filesUpdatedAt": "2026-12-30T21:38:54.640Z",
+  "filesVersion": 92,
+  "filesUpdatedAt": "2026-12-30T21:38:58.468Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cobbleballswitch-1.0-SNAPSHOT.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:38:58.468Z",
+      "version": 92
+    },
     {
       "action": "remove",
       "path": "mods/cobblemon_battle_tower-fabric-1.11.24.jar",
@@ -22371,17 +22362,6 @@
     {
       "action": "add",
       "path": "config/cobblemonraiddens/tier_three.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemonraiddens/tier_six.json5",
       "profiles": [
         "normal",
         "lite"
