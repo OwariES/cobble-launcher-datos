@@ -1328,22 +1328,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/softimprints-fabric-1.21.1-2.8.0.jar": {
-      "sha1": "c250a96c85b04f98755af5633c0c514abb650827",
-      "url": "https://cdn.modrinth.com/data/UhxJgB1o/versions/7GYB3K8f/softimprints-fabric-1.21.1-2.8.0.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "UhxJgB1o",
-        "version": "2.8.0"
-      },
-      "size": 1470065,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/sophisticatedcore-1.21.1-1.2.9.21.168.jar": {
       "sha1": "43a95dfa338a2a6ba3ea33a5efa0ac040331e50c",
       "url": "https://cdn.modrinth.com/data/9jxwkYQL/versions/ZLVrtF0Q/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
@@ -18555,11 +18539,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 129,
-  "filesUpdatedAt": "2026-12-30T21:47:24.754Z",
+  "filesVersion": 130,
+  "filesUpdatedAt": "2026-12-30T21:47:29.693Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/softimprints-fabric-1.21.1-2.8.0.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:47:29.693Z",
+      "version": 130
+    },
     {
       "action": "remove",
       "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
@@ -21611,17 +21602,6 @@
     {
       "action": "add",
       "path": "resourcepacks/Pokemans RP.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/PokeDiscs.zip",
       "profiles": [
         "normal",
         "lite"
