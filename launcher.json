@@ -81,22 +81,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/another_furniture-fabric-4.0.2.jar": {
-      "sha1": "c2f992081bdc4795ed6d87771a3b5f7c71103785",
-      "url": "https://cdn.modrinth.com/data/ulloLmqG/versions/8xUs6Teu/another_furniture-fabric-4.0.2.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "ulloLmqG",
-        "version": "4.0.2"
-      },
-      "size": 2398841,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/appleskin-fabric-mc1.21-3.0.6.jar": {
       "sha1": "97452cfadfde1f8f8c67838643019eabafa58fbb",
       "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar",
@@ -19211,11 +19195,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 88,
-  "filesUpdatedAt": "2026-12-30T21:38:36.002Z",
+  "filesVersion": 89,
+  "filesUpdatedAt": "2026-12-30T21:38:39.621Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/another_furniture-fabric-4.0.2.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:38:39.621Z",
+      "version": 89
+    },
     {
       "action": "remove",
       "path": "mods/almanac-fabric-1.21.1-1.26.10.3.jar",
@@ -22431,17 +22422,6 @@
     {
       "action": "add",
       "path": "config/cobblemonraiddens/tier_one.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemonraiddens/tier_four.json5",
       "profiles": [
         "normal",
         "lite"
