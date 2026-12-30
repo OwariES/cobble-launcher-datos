@@ -1680,22 +1680,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/zamega-fabric-1.8.2+1.8.2.jar": {
-      "sha1": "5f359593982f1f393169fdc7bb35d9a34f41756a",
-      "url": "https://cdn.modrinth.com/data/2V1Y86sc/versions/CBalGwUD/zamega-fabric-1.8.2%2B1.8.2.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "2V1Y86sc",
-        "version": "1.8.2+1.8.2"
-      },
-      "size": 896936,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18875,11 +18859,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 109,
-  "filesUpdatedAt": "2026-12-30T21:41:34.652Z",
+  "filesVersion": 110,
+  "filesUpdatedAt": "2026-12-30T21:41:38.364Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/zamega-fabric-1.8.2+1.8.2.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:41:38.364Z",
+      "version": 110
+    },
     {
       "action": "remove",
       "path": "mods/zoomify-2.15.2+1.21.1.jar",
@@ -22011,17 +22002,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/wondertrade_settings.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblesafari/secretbase_pc_config.json",
       "profiles": [
         "normal",
         "lite"
