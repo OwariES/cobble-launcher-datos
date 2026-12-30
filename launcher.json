@@ -18129,22 +18129,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/polymorph-fabric-1.1.0+1.21.1.jar": {
-      "sha1": "e4f9ec40058c07f263d19b21e438b5204ea4dc22",
-      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ng5Y6KVo/polymorph-fabric-1.1.0%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "tagwiZkJ",
-        "version": "1.1.0+1.21.1"
-      },
-      "size": 320928,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "config/cobblemon/main.json": {
       "sha1": "c8ba9c1b7a2b39cf0a7afbfc6dbe65e71c6e69d8",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c8ba9c1b7a2b-main.json",
@@ -18284,11 +18268,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 146,
-  "filesUpdatedAt": "2026-12-30T22:08:34.953Z",
+  "filesVersion": 147,
+  "filesUpdatedAt": "2026-12-30T22:10:32.904Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/polymorph-fabric-1.1.0+1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:10:32.904Z",
+      "version": 147
+    },
     {
       "action": "remove",
       "path": "mods/pokemon-fly-transitions-fabric-2.2.jar",
@@ -21272,17 +21263,6 @@
     {
       "action": "add",
       "path": "resourcepacks/FullyHisuianStarters RP.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/Fresh Moves.zip",
       "profiles": [
         "normal",
         "lite"
