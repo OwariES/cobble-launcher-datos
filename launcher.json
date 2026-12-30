@@ -49,22 +49,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/CraftPresence-2.7.1+1.21.1-fabric.jar": {
-      "sha1": "56fe004c9d435abc2dab642c5e8d94d9a4eae5b8",
-      "url": "https://cdn.modrinth.com/data/DFqQfIBR/versions/80yDscEu/CraftPresence-2.7.1%2B1.21.1-fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "DFqQfIBR",
-        "version": "2.7.1+1.21.1-fabric"
-      },
-      "size": 1405231,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/cri-fabric-1.11.0.jar": {
       "sha1": "f24feeaeb30406d3c7f432c391050a508fc93631",
       "url": "https://cdn.modrinth.com/data/Ou0WNFNa/versions/akupxSoZ/cri-fabric-1.11.0.jar",
@@ -17634,11 +17618,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 187,
-  "filesUpdatedAt": "2026-12-30T22:36:30.299Z",
+  "filesVersion": 188,
+  "filesUpdatedAt": "2026-12-30T22:36:33.510Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/CraftPresence-2.7.1+1.21.1-fabric.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:36:33.510Z",
+      "version": 188
+    },
     {
       "action": "remove",
       "path": "mods/coroutil-fabric-1.21.1-1.3.8.jar",
@@ -20462,17 +20453,6 @@
     {
       "action": "profiles",
       "path": "mods/cloth-config-15.0.140-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/citresewn-1.2.2+1.21.jar",
       "profiles": [
         "normal",
         "lite"
