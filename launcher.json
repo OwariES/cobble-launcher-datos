@@ -1568,22 +1568,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/visuality-0.7.7+1.21.jar": {
-      "sha1": "8d239710c1c1983d780ad04686c3c3d0d1b1585e",
-      "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/dhKbgdIb/visuality-0.7.7%2B1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "rI0hvYcd",
-        "version": "0.7.7+1.21"
-      },
-      "size": 79452,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/voicechat-fabric-1.21.1-2.6.22.jar": {
       "sha1": "2b3f229ed746955b756807a92e09e9a32d636776",
       "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar",
@@ -18747,11 +18731,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 117,
-  "filesUpdatedAt": "2026-12-30T21:44:08.832Z",
+  "filesVersion": 118,
+  "filesUpdatedAt": "2026-12-30T21:44:12.371Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/visuality-0.7.7+1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:44:12.371Z",
+      "version": 118
+    },
     {
       "action": "remove",
       "path": "mods/watut-fabric-1.21.0-1.2.7.jar",
@@ -21851,17 +21842,6 @@
     {
       "action": "add",
       "path": "config/undergroundmining/language/portuguese.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:42:09.478Z",
-      "version": 42
-    },
-    {
-      "action": "add",
-      "path": "config/undergroundmining/language/japanese.json",
       "profiles": [
         "normal",
         "lite"
