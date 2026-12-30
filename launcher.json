@@ -1105,22 +1105,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/particular-1.1.2+1.21.jar": {
-      "sha1": "aa59b31359c2211f4a2d401235c4926084d4f97e",
-      "url": "https://cdn.modrinth.com/data/B1CcCd9h/versions/3dq7wTCR/particular-1.1.2%2B1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "B1CcCd9h",
-        "version": "1.1.2+1.21"
-      },
-      "size": 240317,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/penchant-0.3.12+mc1.21.1.jar": {
       "sha1": "cbfd4464c6e6adeaa416fa99d37179bd1665e46a",
       "url": "https://cdn.modrinth.com/data/BTORUTmf/versions/vG5hKBtY/penchant-0.3.12%2Bmc1.21.1.jar",
@@ -18236,11 +18220,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 149,
-  "filesUpdatedAt": "2026-12-30T22:10:40.197Z",
+  "filesVersion": 150,
+  "filesUpdatedAt": "2026-12-30T22:10:44.651Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/particular-1.1.2+1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:10:44.651Z",
+      "version": 150
+    },
     {
       "action": "remove",
       "path": "mods/pokeblocks-1.5.0-1.21.1.jar",
@@ -21219,17 +21210,6 @@
       "by": "OwariES",
       "date": "2026-12-07T22:34:24.227Z",
       "version": 45
-    },
-    {
-      "action": "add",
-      "path": "mods/cobbletournment-1.2.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "OwariES",
-      "date": "2026-12-07T22:22:42.771Z",
-      "version": 44
     }
   ],
   "team": {
