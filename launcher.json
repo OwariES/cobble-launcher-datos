@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/athena-fabric-1.21.1-4.0.6.jar": {
-      "sha1": "92534d85cad33ab1fee598068443c685f4bb06e0",
-      "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/JfyYsWKP/athena-fabric-1.21.1-4.0.6.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "b1ZV3DIJ",
-        "version": "4.0.6"
-      },
-      "size": 88425,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/ball-stickers-1.3.1.jar": {
       "sha1": "a9716e15fbb89f79704c48778866efc82f3c81ea",
       "url": "https://cdn.modrinth.com/data/z1jD2AYf/versions/z6lX3Ha9/ball-stickers-1.3.1.jar",
@@ -18955,11 +18939,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 104,
-  "filesUpdatedAt": "2026-12-30T21:40:38.068Z",
+  "filesVersion": 105,
+  "filesUpdatedAt": "2026-12-30T21:41:13.447Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/athena-fabric-1.21.1-4.0.6.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:41:13.447Z",
+      "version": 105
+    },
     {
       "action": "remove",
       "path": "mods/asymmetricbattles-fabric-1.5.3+1.21.1.jar",
@@ -22111,17 +22102,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/misc_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblesafari/incubator_config.json",
       "profiles": [
         "normal",
         "lite"
