@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/bookshelf-fabric-1.21.1-21.1.81.jar": {
-      "sha1": "c6cfd92af694102ee52ff1069f05804c75c0da7b",
-      "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/kpkjWpa5/bookshelf-fabric-1.21.1-21.1.81.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "uy4Cnpcm",
-        "version": "21.1.81"
-      },
-      "size": 330355,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/capturexp-fabric-1.8.4-1.3.0.jar": {
       "sha1": "43807c04a258f2ffebe1e155c47b17af4155d691",
       "url": "https://cdn.modrinth.com/data/LBl4Qguc/versions/Sc6S9mBv/capturexp-fabric-1.8.4-1.3.0.jar",
@@ -17916,11 +17900,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 169,
-  "filesUpdatedAt": "2026-12-30T22:32:16.927Z",
+  "filesVersion": 170,
+  "filesUpdatedAt": "2026-12-30T22:32:20.588Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:32:20.588Z",
+      "version": 170
+    },
     {
       "action": "remove",
       "path": "mods/BHMenu-Fabric-1.21.1-1.21.1-2.5.4.jar",
@@ -20816,17 +20807,6 @@
     {
       "action": "profiles",
       "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/another_furniture-fabric-4.0.2.jar",
       "profiles": [
         "normal",
         "lite"
