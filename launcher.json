@@ -17648,26 +17648,20 @@
       "keep": true,
       "updatedAt": "2026-12-11T22:54:46.833Z",
       "by": "GaboDiazL"
-    },
-    "mods/cosmeticos-2.1.0.jar": {
-      "sha1": "7ac426250356d65aa1c943b8d025cb1c14ee3ee5",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/7ac426250356-cosmeticos-2.1.0.jar",
-      "source": "github",
-      "assetId": 886110350,
-      "size": 46500,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-15T16:44:52.395Z",
-      "by": "OwariES"
     }
   },
-  "filesVersion": 185,
-  "filesUpdatedAt": "2026-12-30T22:34:05.548Z",
+  "filesVersion": 186,
+  "filesUpdatedAt": "2026-12-30T22:36:26.447Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cosmeticos-2.1.0.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:36:26.447Z",
+      "version": 186
+    },
     {
       "action": "remove",
       "path": "mods/continuity-3.0.0+1.21.jar",
@@ -20499,17 +20493,6 @@
     {
       "action": "profiles",
       "path": "mods/cherishedworlds-fabric-10.1.1+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/chat_heads-0.15.7-fabric-1.21.jar",
       "profiles": [
         "normal",
         "lite"
