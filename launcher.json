@@ -19243,11 +19243,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 84,
-  "filesUpdatedAt": "2026-12-30T21:38:15.517Z",
+  "filesVersion": 85,
+  "filesUpdatedAt": "2026-12-30T21:38:21.279Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/ability-upgrade-cobblemon-1.2.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:38:21.279Z",
+      "version": 85
+    },
     {
       "action": "remove",
       "path": "mods/ability-upgrade-cobblemon-1.2.jar",
@@ -22479,17 +22486,6 @@
     {
       "action": "add",
       "path": "config/cobblemonraiddens/conditions.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemonraiddens/common.json5",
       "profiles": [
         "normal",
         "lite"
