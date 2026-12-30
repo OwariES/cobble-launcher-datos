@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/cobblesafari-fabric-1.21.1-0.4.1.jar": {
-      "sha1": "23e566cf236a887c1fab6a86ab31c776b1b10fe0",
-      "url": "https://cdn.modrinth.com/data/zj3GsKts/versions/yxoCB8d4/cobblesafari-fabric-1.21.1-0.4.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "zj3GsKts",
-        "version": "0.4.1"
-      },
-      "size": 73776706,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/Cobbreeding-fabric-2.4.1.jar": {
       "sha1": "4de6e86541ab2d94b1327ce68a26771e8f33f030",
       "url": "https://cdn.modrinth.com/data/ItmVb4zY/versions/QEX1BKMf/Cobbreeding-fabric-2.4.1.jar",
@@ -17756,11 +17740,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 179,
-  "filesUpdatedAt": "2026-12-30T22:33:32.677Z",
+  "filesVersion": 180,
+  "filesUpdatedAt": "2026-12-30T22:33:40.482Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cobblesafari-fabric-1.21.1-0.4.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:33:40.482Z",
+      "version": 180
+    },
     {
       "action": "remove",
       "path": "mods/cobblemon-battle-extras-fabric-1.13.47.jar",
@@ -20616,17 +20607,6 @@
     {
       "action": "profiles",
       "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/BHMenu-Fabric-1.21.1-1.21.1-2.5.4.jar",
       "profiles": [
         "normal",
         "lite"
