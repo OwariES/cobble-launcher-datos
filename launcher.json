@@ -1089,22 +1089,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/particlerain-4.0.2+1.21.1-fabric.jar": {
-      "sha1": "b83113c0fec92573c5b676ea0b594f6cd9f8d2d0",
-      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/jquizTC2/particlerain-4.0.2%2B1.21.1-fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "nrikgvxm",
-        "version": "v4.0.2+1.21.1-fabric"
-      },
-      "size": 626772,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18204,11 +18188,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 151,
-  "filesUpdatedAt": "2026-12-30T22:10:49.096Z",
+  "filesVersion": 152,
+  "filesUpdatedAt": "2026-12-30T22:11:10.596Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/particlerain-4.0.2+1.21.1-fabric.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:11:10.596Z",
+      "version": 152
+    },
     {
       "action": "remove",
       "path": "mods/penchant-0.3.12+mc1.21.1.jar",
@@ -21183,17 +21174,6 @@
       "by": "GaboDiazL",
       "date": "2026-12-11T22:50:45.771Z",
       "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/cobbletournment-1.2.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "OwariES",
-      "date": "2026-12-07T22:34:41.861Z",
-      "version": 46
     }
   ],
   "team": {
