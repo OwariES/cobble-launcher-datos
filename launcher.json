@@ -17713,19 +17713,6 @@
       "updatedAt": "2026-12-11T22:54:46.833Z",
       "by": "GaboDiazL"
     },
-    "mods/cobbletournment-1.3.2.jar": {
-      "sha1": "f19e52917690a6f9ea2dc3738190cf67d1b51fed",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/f19e52917690-cobbletournment-1.3.2.jar",
-      "source": "github",
-      "assetId": 882188684,
-      "size": 3999707,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-14T23:00:47.101Z",
-      "by": "OwariES"
-    },
     "mods/cosmeticos-2.1.0.jar": {
       "sha1": "7ac426250356d65aa1c943b8d025cb1c14ee3ee5",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/7ac426250356-cosmeticos-2.1.0.jar",
@@ -17740,11 +17727,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 180,
-  "filesUpdatedAt": "2026-12-30T22:33:40.482Z",
+  "filesVersion": 181,
+  "filesUpdatedAt": "2026-12-30T22:33:44.656Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cobbletournment-1.3.2.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:33:44.656Z",
+      "version": 181
+    },
     {
       "action": "remove",
       "path": "mods/cobblesafari-fabric-1.21.1-0.4.1.jar",
@@ -20596,17 +20590,6 @@
     {
       "action": "profiles",
       "path": "mods/bwncr-fabric-1.21.1-3.20.4.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
       "profiles": [
         "normal",
         "lite"
