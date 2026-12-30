@@ -1313,22 +1313,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/sophisticatedcore-1.21.1-1.2.9.21.168.jar": {
-      "sha1": "43a95dfa338a2a6ba3ea33a5efa0ac040331e50c",
-      "url": "https://cdn.modrinth.com/data/9jxwkYQL/versions/ZLVrtF0Q/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "9jxwkYQL",
-        "version": "1.21.1-1.2.9.21.168"
-      },
-      "size": 2996065,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/sophisticatedstorage-1.21.1-1.3.7.9.139.jar": {
       "sha1": "328dcb51c60f7e6cf19c40874dc67335fd44b9f7",
       "url": "https://cdn.modrinth.com/data/iHtpVwJL/versions/kjNlOByJ/sophisticatedstorage-1.21.1-1.3.7.9.139.jar",
@@ -18524,11 +18508,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 131,
-  "filesUpdatedAt": "2026-12-30T21:55:57.262Z",
+  "filesVersion": 132,
+  "filesUpdatedAt": "2026-12-30T21:56:01.342Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:56:01.342Z",
+      "version": 132
+    },
     {
       "action": "remove",
       "path": "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
@@ -21572,17 +21563,6 @@
     {
       "action": "add",
       "path": "resourcepacks/ATMxMSD RP.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/PokeRods3D.zip",
       "profiles": [
         "normal",
         "lite"
