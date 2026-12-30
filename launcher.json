@@ -1328,22 +1328,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/sodium-fabric-0.8.13+mc1.21.1.jar": {
-      "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "AANobbMI",
-        "version": "mc1.21.1-0.8.13-fabric"
-      },
-      "size": 1574609,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/softimprints-fabric-1.21.1-2.8.0.jar": {
       "sha1": "c250a96c85b04f98755af5633c0c514abb650827",
       "url": "https://cdn.modrinth.com/data/UhxJgB1o/versions/7GYB3K8f/softimprints-fabric-1.21.1-2.8.0.jar",
@@ -18571,11 +18555,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 128,
-  "filesUpdatedAt": "2026-12-30T21:47:20.783Z",
+  "filesVersion": 129,
+  "filesUpdatedAt": "2026-12-30T21:47:24.754Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:47:24.754Z",
+      "version": 129
+    },
     {
       "action": "remove",
       "path": "mods/sodium-shadowy-path-blocks-fabric-4.1.0.jar",
@@ -21631,17 +21622,6 @@
     {
       "action": "add",
       "path": "resourcepacks/PokeDiscs.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/PlanetaCobblemon RP.zip",
       "profiles": [
         "normal",
         "lite"
