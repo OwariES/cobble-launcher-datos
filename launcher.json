@@ -1472,22 +1472,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/tipsmod-fabric-1.21.1-21.1.3.jar": {
-      "sha1": "400a51caa8b4d41a5daf4ca066d9b04d21de1c3d",
-      "url": "https://cdn.modrinth.com/data/AMCbgyVw/versions/hddaV9Qg/tipsmod-fabric-1.21.1-21.1.3.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "AMCbgyVw",
-        "version": "21.1.3"
-      },
-      "size": 123580,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18635,11 +18619,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 124,
-  "filesUpdatedAt": "2026-12-30T21:47:03.656Z",
+  "filesVersion": 125,
+  "filesUpdatedAt": "2026-12-30T21:47:07.645Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/tipsmod-fabric-1.21.1-21.1.3.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:47:07.645Z",
+      "version": 125
+    },
     {
       "action": "remove",
       "path": "mods/tool-trims-v3.0.7-for-1.21.1.jar",
@@ -21711,17 +21702,6 @@
     {
       "action": "add",
       "path": "resourcepacks/MundialMons RP.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/MissingMons RP.zip",
       "profiles": [
         "normal",
         "lite"
