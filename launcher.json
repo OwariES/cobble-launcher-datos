@@ -961,22 +961,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/mezz_config-1.21.1-fabric-0.6.9.jar": {
-      "sha1": "302fa2b68644f00d24e607aff59f64150034dbf0",
-      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/YDOPBdPJ/mezz_config-1.21.1-fabric-0.6.9.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "7tEfOcA7",
-        "version": "0.6.9"
-      },
-      "size": 393288,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18060,11 +18044,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 160,
-  "filesUpdatedAt": "2026-12-30T22:13:14.178Z",
+  "filesVersion": 161,
+  "filesUpdatedAt": "2026-12-30T22:13:18.085Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/mezz_config-1.21.1-fabric-0.6.9.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:13:18.085Z",
+      "version": 161
+    },
     {
       "action": "remove",
       "path": "mods/modmenu-11.0.5.jar",
@@ -20996,17 +20987,6 @@
     {
       "action": "profiles",
       "path": "mods/zoomify-2.15.2+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/zamega-fabric-1.8.2+1.8.2.jar",
       "profiles": [
         "normal",
         "lite"
