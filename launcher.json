@@ -1057,22 +1057,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/owo-lib-0.12.15.4+1.21.jar": {
-      "sha1": "45725e6d33b624e565a7a6e5d3627af40814288d",
-      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/JB1fLQnc/owo-lib-0.12.15.4%2B1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "ccKDOlHs",
-        "version": "0.12.15.4+1.21"
-      },
-      "size": 1183559,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18172,11 +18156,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 153,
-  "filesUpdatedAt": "2026-12-30T22:11:14.491Z",
+  "filesVersion": 154,
+  "filesUpdatedAt": "2026-12-30T22:11:18.762Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/owo-lib-0.12.15.4+1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:11:18.762Z",
+      "version": 154
+    },
     {
       "action": "remove",
       "path": "mods/OpenLoader-fabric-1.21.1-21.1.5.jar",
@@ -21136,17 +21127,6 @@
     {
       "action": "add",
       "path": "mods/waystones-fabric-1.21.1-21.1.47.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/watut-fabric-1.21.0-1.2.7.jar",
       "profiles": [
         "normal",
         "lite"
