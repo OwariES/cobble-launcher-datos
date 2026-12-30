@@ -1137,22 +1137,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/pickaxeminigame-2.1.5.jar": {
-      "sha1": "b10adb0b6b2628aeb6cad4accdf2679e85ca8281",
-      "url": "https://cdn.modrinth.com/data/dKugrhWI/versions/SJ0uYG3N/pickaxeminigame-2.1.5.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "dKugrhWI",
-        "version": "2.1.5"
-      },
-      "size": 3438159,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18268,11 +18252,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 147,
-  "filesUpdatedAt": "2026-12-30T22:10:32.904Z",
+  "filesVersion": 148,
+  "filesUpdatedAt": "2026-12-30T22:10:36.890Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/pickaxeminigame-2.1.5.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:10:36.890Z",
+      "version": 148
+    },
     {
       "action": "remove",
       "path": "mods/polymorph-fabric-1.1.0+1.21.1.jar",
@@ -21252,17 +21243,6 @@
     {
       "action": "add",
       "path": "resourcepacks/HydroReanimodel RP.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/FullyHisuianStarters RP.zip",
       "profiles": [
         "normal",
         "lite"
