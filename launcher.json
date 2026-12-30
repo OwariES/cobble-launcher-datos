@@ -17857,22 +17857,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/miku_plushie-fabric-1.21.1-3.0.0.jar": {
-      "sha1": "2dee4108ddb161084504923076c2a58d6018c1d1",
-      "url": "https://cdn.modrinth.com/data/LnqZM7XU/versions/RipEXBAN/miku_plushie-fabric-1.21.1-3.0.0.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "LnqZM7XU",
-        "version": "fabric-3.0.0"
-      },
-      "size": 4636770,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "config/cobblemon/main.json": {
       "sha1": "c8ba9c1b7a2b39cf0a7afbfc6dbe65e71c6e69d8",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c8ba9c1b7a2b-main.json",
@@ -18012,11 +17996,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 163,
-  "filesUpdatedAt": "2026-12-30T22:13:27.090Z",
+  "filesVersion": 164,
+  "filesUpdatedAt": "2026-12-30T22:32:01.109Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/miku_plushie-fabric-1.21.1-3.0.0.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:32:01.109Z",
+      "version": 164
+    },
     {
       "action": "remove",
       "path": "mods/MouseTweaks-fabric-mc1.21-2.26.jar",
@@ -20936,17 +20927,6 @@
     {
       "action": "profiles",
       "path": "mods/AdvancedCoreInfo-fabric-1.21.1-1.5.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
