@@ -17793,22 +17793,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/lootr-fabric-1.21.1-1.11.38.127.jar": {
-      "sha1": "6671786d4c36a33dcefff85d757022c2a8ed535f",
-      "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/nar56EsW/lootr-fabric-1.21.1-1.11.38.127.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "EltpO5cN",
-        "version": "1.21.1-1.11.38.127"
-      },
-      "size": 1111591,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "config/cobblemon/main.json": {
       "sha1": "c8ba9c1b7a2b39cf0a7afbfc6dbe65e71c6e69d8",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c8ba9c1b7a2b-main.json",
@@ -17948,11 +17932,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 167,
-  "filesUpdatedAt": "2026-12-30T22:32:10.859Z",
+  "filesVersion": 168,
+  "filesUpdatedAt": "2026-12-30T22:32:12.940Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/lootr-fabric-1.21.1-1.11.38.127.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:32:12.940Z",
+      "version": 168
+    },
     {
       "action": "remove",
       "path": "mods/bwncr-fabric-1.21.1-3.20.4.jar",
@@ -20856,17 +20847,6 @@
     {
       "action": "profiles",
       "path": "mods/angeloshammers-0.1+1.21-1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/AmbientEnvironment-fabric-1.21.1-18.0.0.2.jar",
       "profiles": [
         "normal",
         "lite"
