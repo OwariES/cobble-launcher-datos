@@ -1600,22 +1600,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/wild_battle_api-fabric-1.1.2.jar": {
-      "sha1": "ca156e0cc210162f30b3a4a0d5179984a5ceb242",
-      "url": "https://cdn.modrinth.com/data/v7VZE8kh/versions/GoEGm1Ea/wild_battle_api-fabric-1.1.2.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "v7VZE8kh",
-        "version": "1.1.2"
-      },
-      "size": 253029,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/xaerominimap-fabric-1.21.1-26.6.0.jar": {
       "sha1": "5fbb03dd3f22c0c3d5466d1366222d7d277a8df3",
       "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar",
@@ -18811,11 +18795,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 113,
-  "filesUpdatedAt": "2026-12-30T21:42:55.202Z",
+  "filesVersion": 114,
+  "filesUpdatedAt": "2026-12-30T21:42:59.223Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/wild_battle_api-fabric-1.1.2.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:42:59.223Z",
+      "version": 114
+    },
     {
       "action": "remove",
       "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
@@ -21931,17 +21922,6 @@
     {
       "action": "add",
       "path": "config/undergroundmining/language/english.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:42:09.478Z",
-      "version": 42
-    },
-    {
-      "action": "add",
-      "path": "config/undergroundmining/language/chinese.json",
       "profiles": [
         "normal",
         "lite"
