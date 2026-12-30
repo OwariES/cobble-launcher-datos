@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/Cobbreeding-fabric-2.4.1.jar": {
-      "sha1": "4de6e86541ab2d94b1327ce68a26771e8f33f030",
-      "url": "https://cdn.modrinth.com/data/ItmVb4zY/versions/QEX1BKMf/Cobbreeding-fabric-2.4.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "ItmVb4zY",
-        "version": "2.4.1"
-      },
-      "size": 477771,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/continuity-3.0.0+1.21.jar": {
       "sha1": "c7f09b53512604c2ba6803b1247bc70e4d0f8f8c",
       "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
@@ -17727,11 +17711,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 181,
-  "filesUpdatedAt": "2026-12-30T22:33:44.656Z",
+  "filesVersion": 182,
+  "filesUpdatedAt": "2026-12-30T22:33:48.449Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/Cobbreeding-fabric-2.4.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:33:48.449Z",
+      "version": 182
+    },
     {
       "action": "remove",
       "path": "mods/cobbletournment-1.3.2.jar",
@@ -20579,17 +20570,6 @@
     {
       "action": "profiles",
       "path": "mods/capturexp-fabric-1.8.4-1.3.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/bwncr-fabric-1.21.1-3.20.4.jar",
       "profiles": [
         "normal",
         "lite"
