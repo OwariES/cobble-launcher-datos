@@ -1281,21 +1281,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar": {
-      "sha1": "59b73891befcbd20a977a903eac8e212287a31f8",
-      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/U5tvqtlF/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "zV5r3pPn",
-        "version": "1.11.4"
-      },
-      "size": 1914438,
-      "profiles": [
-        "normal"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/skinrestorer-2.11.1+1.21-fabric.jar": {
       "sha1": "36ca853bf92b71f6ba950af1749a2944711b9e72",
       "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/lvRKajvV/skinrestorer-2.11.1%2B1.21-fabric.jar",
@@ -18539,11 +18524,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 130,
-  "filesUpdatedAt": "2026-12-30T21:47:29.693Z",
+  "filesVersion": 131,
+  "filesUpdatedAt": "2026-12-30T21:55:57.262Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:55:57.262Z",
+      "version": 131
+    },
     {
       "action": "remove",
       "path": "mods/softimprints-fabric-1.21.1-2.8.0.jar",
@@ -21591,17 +21583,6 @@
     {
       "action": "add",
       "path": "resourcepacks/PokeRods3D.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/Pokemans RP.zip",
       "profiles": [
         "normal",
         "lite"
