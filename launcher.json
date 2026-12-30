@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar": {
-      "sha1": "ea0dd2747e5d52d1b64dd29498e59602e79d9b69",
-      "url": "https://cdn.modrinth.com/data/G1s2WpNo/versions/QZTn8cTa/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "G1s2WpNo",
-        "version": "1.9.0"
-      },
-      "size": 52188,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/catchrate-display-fabric-2.12.11.jar": {
       "sha1": "677948cab28561c85f6968813d5c09b2c9b1c88b",
       "url": "https://cdn.modrinth.com/data/vADO40xp/versions/kwuGXtUq/catchrate-display-fabric-2.12.11.jar",
@@ -17868,11 +17852,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 172,
-  "filesUpdatedAt": "2026-12-30T22:32:32.356Z",
+  "filesVersion": 173,
+  "filesUpdatedAt": "2026-12-30T22:32:35.961Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:32:35.961Z",
+      "version": 173
+    },
     {
       "action": "remove",
       "path": "mods/catchindicator-fabric-3.1.1.jar",
@@ -20756,17 +20747,6 @@
     {
       "action": "profiles",
       "path": "mods/athena-fabric-1.21.1-4.0.6.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/asymmetricbattles-fabric-1.5.3+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
