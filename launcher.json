@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/ability-upgrade-cobblemon-1.2.jar": {
-      "sha1": "4cbee48726332e3afa3297db171e64c4c7748032",
-      "url": "https://cdn.modrinth.com/data/XWn1feZf/versions/BEvZdel3/ability-upgrade-cobblemon-1.2.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "XWn1feZf",
-        "version": "1.2+mod"
-      },
-      "size": 4024,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar": {
       "sha1": "e1165f3d5b31d4296f932ec1bc428f2a832c5def",
       "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/YZ9RWTNl/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
@@ -19259,11 +19243,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 83,
-  "filesUpdatedAt": "2026-12-15T16:44:52.395Z",
+  "filesVersion": 84,
+  "filesUpdatedAt": "2026-12-30T21:38:15.517Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/ability-upgrade-cobblemon-1.2.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:38:15.517Z",
+      "version": 84
+    },
     {
       "action": "add",
       "path": "mods/cosmeticos-2.1.0.jar",
@@ -22499,17 +22490,6 @@
     {
       "action": "add",
       "path": "config/cobblemonraiddens/common.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemonraiddens/client.json5",
       "profiles": [
         "normal",
         "lite"
