@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar": {
-      "sha1": "e1165f3d5b31d4296f932ec1bc428f2a832c5def",
-      "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/YZ9RWTNl/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "jtmvUHXj",
-        "version": "1.1.0-beta.54+1.21.1"
-      },
-      "size": 1103673,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/AdvancedCoreInfo-fabric-1.21.1-1.5.0.jar": {
       "sha1": "108876770081a1305d8d56f62044ab7c42a67005",
       "url": "https://cdn.modrinth.com/data/BaR4ijFC/versions/dQbPgYpQ/AdvancedCoreInfo-fabric-1.21.1-1.5.0.jar",
@@ -19243,11 +19227,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 85,
-  "filesUpdatedAt": "2026-12-30T21:38:21.279Z",
+  "filesVersion": 86,
+  "filesUpdatedAt": "2026-12-30T21:38:28.196Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:38:28.196Z",
+      "version": 86
+    },
     {
       "action": "remove",
       "path": "mods/ability-upgrade-cobblemon-1.2.jar",
@@ -22475,17 +22466,6 @@
     {
       "action": "add",
       "path": "config/cobblemonraiddens/generator.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemonraiddens/conditions.json5",
       "profiles": [
         "normal",
         "lite"
