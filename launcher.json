@@ -929,22 +929,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar": {
-      "sha1": "2ee181051c1a7ac5bbb8d9ffabdf283631669d01",
-      "url": "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "SszvX85I",
-        "version": "1.4+1.8.4+1.21.1-release"
-      },
-      "size": 20276173,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -17996,11 +17980,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 164,
-  "filesUpdatedAt": "2026-12-30T22:32:01.109Z",
+  "filesVersion": 165,
+  "filesUpdatedAt": "2026-12-30T22:32:05.494Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:32:05.494Z",
+      "version": 165
+    },
     {
       "action": "remove",
       "path": "mods/miku_plushie-fabric-1.21.1-3.0.0.jar",
@@ -20916,17 +20907,6 @@
     {
       "action": "profiles",
       "path": "mods/AdvancedLootInfo-fabric-1.21.1-2.5.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/AdvancedCoreInfo-fabric-1.21.1-1.5.0.jar",
       "profiles": [
         "normal",
         "lite"
