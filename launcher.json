@@ -1025,22 +1025,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/notenoughanimations-fabric-1.12.6-mc1.21.1.jar": {
-      "sha1": "ecef905897a8837ac1ca6a073e2533a94bf7590a",
-      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/P5COwDnM/notenoughanimations-fabric-1.12.6-mc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "MPCX6s5C",
-        "version": "1.12.6"
-      },
-      "size": 1873853,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18140,11 +18124,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 155,
-  "filesUpdatedAt": "2026-12-30T22:11:23.405Z",
+  "filesVersion": 156,
+  "filesUpdatedAt": "2026-12-30T22:12:43.145Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/notenoughanimations-fabric-1.12.6-mc1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:12:43.145Z",
+      "version": 156
+    },
     {
       "action": "remove",
       "path": "mods/os-cobblemon-library-fabric-1.7.1.jar",
@@ -21096,17 +21087,6 @@
     {
       "action": "profiles",
       "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/wild_battle_api-fabric-1.1.2.jar",
       "profiles": [
         "normal",
         "lite"
