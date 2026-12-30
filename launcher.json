@@ -1217,22 +1217,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar": {
-      "sha1": "3514532fea28e2e1160894428302eb1000af8459",
-      "url": "https://cdn.modrinth.com/data/CBfM2yw7/versions/DoQNDXAU/rctapi-fabric-1.21.1-0.16.2-beta.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "CBfM2yw7",
-        "version": "0.16.2-beta"
-      },
-      "size": 267864,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18380,11 +18364,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 140,
-  "filesUpdatedAt": "2026-12-30T22:03:21.555Z",
+  "filesVersion": 141,
+  "filesUpdatedAt": "2026-12-30T22:03:25.753Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:03:25.753Z",
+      "version": 141
+    },
     {
       "action": "remove",
       "path": "mods/reeses-sodium-options-fabric-2.2.4+mc1.21.1.jar",
@@ -21392,17 +21383,6 @@
     {
       "action": "add",
       "path": "resourcepacks/Comforts Modernized.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/COBBLEVERSE RCTmod RP.zip",
       "profiles": [
         "normal",
         "lite"
