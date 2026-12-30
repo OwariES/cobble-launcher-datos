@@ -1504,22 +1504,6 @@
       "updatedAt": "2026-12-04T22:38:39.861Z",
       "by": "GaboDiazL"
     },
-    "mods/unchained-fabric-1.8.4-1.7.4.jar": {
-      "sha1": "3bbeef31f11b7b6c44ff3d44769b23f5ea380e32",
-      "url": "https://cdn.modrinth.com/data/wh0wnzrT/versions/q5AuBuxL/unchained-fabric-1.8.4-1.7.4.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "wh0wnzrT",
-        "version": "1.8.4-fabric-1.7.4"
-      },
-      "size": 149909,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18667,11 +18651,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 122,
-  "filesUpdatedAt": "2026-12-30T21:44:45.908Z",
+  "filesVersion": 123,
+  "filesUpdatedAt": "2026-12-30T21:44:50.675Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/unchained-fabric-1.8.4-1.7.4.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:44:50.675Z",
+      "version": 123
+    },
     {
       "action": "remove",
       "path": "mods/UniLib-1.2.1+1.21.1-fabric.jar",
@@ -21758,17 +21749,6 @@
       "by": "GaboDiazL",
       "date": "2026-12-04T22:43:40.646Z",
       "version": 43
-    },
-    {
-      "action": "add",
-      "path": "config/undergroundmining/settings.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:42:09.478Z",
-      "version": 42
     }
   ],
   "team": {
