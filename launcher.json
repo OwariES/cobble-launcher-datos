@@ -18448,22 +18448,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/waystones-fabric-1.21.1-21.1.47.jar": {
-      "sha1": "a8991709a855f9f1cc2bc8bf5dfc0e7ad30efcdd",
-      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Uv6FtJUQ/waystones-fabric-1.21.1-21.1.47.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "LOpKHB2A",
-        "version": "21.1.47+fabric-1.21.1"
-      },
-      "size": 1284666,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/chat_heads-0.15.7-fabric-1.21.jar": {
       "sha1": "5f37d428e0cc5ff08ed73a21ee11af0dde4105c2",
       "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/5t3tM2L3/chat_heads-0.15.7-fabric-1.21.jar",
@@ -18795,11 +18779,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 114,
-  "filesUpdatedAt": "2026-12-30T21:42:59.223Z",
+  "filesVersion": 115,
+  "filesUpdatedAt": "2026-12-30T21:43:03.614Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/waystones-fabric-1.21.1-21.1.47.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:43:03.614Z",
+      "version": 115
+    },
     {
       "action": "remove",
       "path": "mods/wild_battle_api-fabric-1.1.2.jar",
@@ -21911,17 +21902,6 @@
     {
       "action": "add",
       "path": "config/undergroundmining/language/french.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:42:09.478Z",
-      "version": 42
-    },
-    {
-      "action": "add",
-      "path": "config/undergroundmining/language/english.json",
       "profiles": [
         "normal",
         "lite"
