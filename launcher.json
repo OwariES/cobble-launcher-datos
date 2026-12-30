@@ -1153,22 +1153,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/placeholder-api-2.4.2+1.21.jar": {
-      "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3",
-      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "eXts2L7r",
-        "version": "2.4.2+1.21"
-      },
-      "size": 232325,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/pokemon-fly-transitions-fabric-2.2.jar": {
       "sha1": "5bcec9e476df721fbdd64d17007712c0b202fc3e",
       "url": "https://cdn.modrinth.com/data/wAMnR5GO/versions/fTId5yXk/pokemon-fly-transitions-fabric-2.2.jar",
@@ -18332,11 +18316,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 143,
-  "filesUpdatedAt": "2026-12-30T22:08:24.190Z",
+  "filesVersion": 144,
+  "filesUpdatedAt": "2026-12-30T22:08:27.535Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:08:27.535Z",
+      "version": 144
+    },
     {
       "action": "remove",
       "path": "mods/prickle-fabric-1.21.1-21.1.11.jar",
@@ -21332,17 +21323,6 @@
     {
       "action": "add",
       "path": "resourcepacks/Fresh Animations.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/Emissive Cobblemon Ores.zip",
       "profiles": [
         "normal",
         "lite"
