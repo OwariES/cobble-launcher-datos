@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/citresewn-1.2.2+1.21.jar": {
-      "sha1": "5569769f66eda6d51ca3ae56d58d5a4657f19ef9",
-      "url": "https://cdn.modrinth.com/data/otVJckYQ/versions/JUnP9V1A/citresewn-1.2.2%2B1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "otVJckYQ",
-        "version": "1.2.2+1.21"
-      },
-      "size": 396723,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/cloth-config-15.0.140-fabric.jar": {
       "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4",
       "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar",
@@ -17820,11 +17804,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 175,
-  "filesUpdatedAt": "2026-12-30T22:33:06.836Z",
+  "filesVersion": 176,
+  "filesUpdatedAt": "2026-12-30T22:33:10.098Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/citresewn-1.2.2+1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:33:10.098Z",
+      "version": 176
+    },
     {
       "action": "remove",
       "path": "mods/cherishedworlds-fabric-10.1.1+1.21.1.jar",
@@ -20696,17 +20687,6 @@
     {
       "action": "profiles",
       "path": "mods/BetterAdvancements-Fabric-1.21.1-0.4.3.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/balm-fabric-1.21.1-21.0.66.jar",
       "profiles": [
         "normal",
         "lite"
