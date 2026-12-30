@@ -353,22 +353,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/Clumps-fabric-1.21.1-19.0.0.1.jar": {
-      "sha1": "14628ba309d876cfefc4cef864a66ef12812066c",
-      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/3ene3W1l/Clumps-fabric-1.21.1-19.0.0.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "Wnxd13zP",
-        "version": "19.0.0.1"
-      },
-      "size": 20723,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/cobblemon-battle-extras-fabric-1.13.47.jar": {
       "sha1": "00fc76292c333eef66abf0ab5cb3591d69c52bd3",
       "url": "https://cdn.modrinth.com/data/2iY8VFqL/versions/ZMERSNGG/cobblemon-battle-extras-fabric-1.13.47.jar",
@@ -19067,11 +19051,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 97,
-  "filesUpdatedAt": "2026-12-30T21:39:23.744Z",
+  "filesVersion": 98,
+  "filesUpdatedAt": "2026-12-30T21:39:28.309Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:39:28.309Z",
+      "version": 98
+    },
     {
       "action": "remove",
       "path": "mods/cobblemonraiddens-fabric-0.14.4+1.21.1.jar",
@@ -22251,17 +22242,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/csmusic_settings.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblesafari/csboss_settings.json",
       "profiles": [
         "normal",
         "lite"
