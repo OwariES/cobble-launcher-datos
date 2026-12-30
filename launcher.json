@@ -1648,22 +1648,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar": {
-      "sha1": "e075503382f70715ab9fc6f66d603397a86eb3e0",
-      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "1eAoo2KR",
-        "version": "3.8.2+1.21.1-fabric"
-      },
-      "size": 1131265,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18843,11 +18827,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 111,
-  "filesUpdatedAt": "2026-12-30T21:41:42.392Z",
+  "filesVersion": 112,
+  "filesUpdatedAt": "2026-12-30T21:41:46.349Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:41:46.349Z",
+      "version": 112
+    },
     {
       "action": "remove",
       "path": "mods/yosbr-0.1.2.jar",
@@ -21971,17 +21962,6 @@
     {
       "action": "add",
       "path": "config/undergroundmining/blocks.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:42:09.478Z",
-      "version": 42
-    },
-    {
-      "action": "add",
-      "path": "config/mega_showdown/config.json",
       "profiles": [
         "normal",
         "lite"
