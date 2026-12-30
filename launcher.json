@@ -1041,22 +1041,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/OpenLoader-fabric-1.21.1-21.1.5.jar": {
-      "sha1": "6b6babff85256683f7cb56abca091e8f22738596",
-      "url": "https://cdn.modrinth.com/data/KwWsINvD/versions/dX14HBtM/OpenLoader-fabric-1.21.1-21.1.5.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "KwWsINvD",
-        "version": "21.1.5"
-      },
-      "size": 38198,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/os-cobblemon-library-fabric-1.7.1.jar": {
       "sha1": "0d6b8914ed02ef669636bbb41d35bc51be52d1de",
       "url": "https://cdn.modrinth.com/data/8hdkMUPs/versions/sXVuSpGi/os-cobblemon-library-fabric-1.7.1.jar",
@@ -18188,11 +18172,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 152,
-  "filesUpdatedAt": "2026-12-30T22:11:10.596Z",
+  "filesVersion": 153,
+  "filesUpdatedAt": "2026-12-30T22:11:14.491Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/OpenLoader-fabric-1.21.1-21.1.5.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:11:14.491Z",
+      "version": 153
+    },
     {
       "action": "remove",
       "path": "mods/particlerain-4.0.2+1.21.1-fabric.jar",
@@ -21156,17 +21147,6 @@
     {
       "action": "add",
       "path": "mods/watut-fabric-1.21.0-1.2.7.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
       "profiles": [
         "normal",
         "lite"
