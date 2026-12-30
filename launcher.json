@@ -49,22 +49,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/BetterPingDisplay-Fabric-1.21.1-1.1.1.jar": {
-      "sha1": "534ba30ec8a7ea23048a507d02a651b6ddcaf523",
-      "url": "https://cdn.modrinth.com/data/MS1ZMyR7/versions/xCWQ8iLW/BetterPingDisplay-Fabric-1.21.1-1.1.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "MS1ZMyR7",
-        "version": "1.21.1-1.1.1"
-      },
-      "size": 14850,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar": {
       "sha1": "ea0dd2747e5d52d1b64dd29498e59602e79d9b69",
       "url": "https://cdn.modrinth.com/data/G1s2WpNo/versions/QZTn8cTa/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
@@ -18923,11 +18907,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 106,
-  "filesUpdatedAt": "2026-12-30T21:41:16.843Z",
+  "filesVersion": 107,
+  "filesUpdatedAt": "2026-12-30T21:41:20.558Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/BetterPingDisplay-Fabric-1.21.1-1.1.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:41:20.558Z",
+      "version": 107
+    },
     {
       "action": "remove",
       "path": "mods/balm-fabric-1.21.1-21.0.66.jar",
@@ -22071,17 +22062,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/rotomphone_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblesafari/randomizer_items_config.json",
       "profiles": [
         "normal",
         "lite"
