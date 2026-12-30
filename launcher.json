@@ -1249,22 +1249,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/rustlingspots-fabric-6.0.jar": {
-      "sha1": "53d68519d37617443c760cd6cc680ea7dcfe9360",
-      "url": "https://cdn.modrinth.com/data/JqMS1LKC/versions/phXTFqWl/rustlingspots-fabric-6.0.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "JqMS1LKC",
-        "version": "6.0"
-      },
-      "size": 812484,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18412,11 +18396,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 138,
-  "filesUpdatedAt": "2026-12-30T21:59:09.863Z",
+  "filesVersion": 139,
+  "filesUpdatedAt": "2026-12-30T22:03:17.168Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/rustlingspots-fabric-6.0.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:03:17.168Z",
+      "version": 139
+    },
     {
       "action": "remove",
       "path": "mods/sophisticatedstorage-1.21.1-1.3.7.9.139.jar",
@@ -21432,17 +21423,6 @@
     {
       "action": "add",
       "path": "resourcepacks/Cobblemon Interface.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/Cobblemon Interface Modded.zip",
       "profiles": [
         "normal",
         "lite"
