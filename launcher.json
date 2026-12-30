@@ -401,22 +401,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/Cobblemon-fabric-1.8.4+1.21.1.jar": {
-      "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
-      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "MdwFAVRL",
-        "version": "1.8.4F"
-      },
-      "size": 139966403,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/cobblemonraiddens-fabric-0.14.4+1.21.1.jar": {
       "sha1": "ddcfd207737701410fe5095b8c013ae5a50dc66c",
       "url": "https://cdn.modrinth.com/data/GebWh45l/versions/TdVMQdhR/cobblemonraiddens-fabric-0.14.4%2B1.21.1.jar",
@@ -19115,11 +19099,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 94,
-  "filesUpdatedAt": "2026-12-30T21:39:11.997Z",
+  "filesVersion": 95,
+  "filesUpdatedAt": "2026-12-30T21:39:15.562Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:39:15.562Z",
+      "version": 95
+    },
     {
       "action": "remove",
       "path": "mods/cobblenav-fabric-2.4.4.jar",
@@ -22311,17 +22302,6 @@
     {
       "action": "add",
       "path": "config/cobblenav/server-config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblenav/client-config.json",
       "profiles": [
         "normal",
         "lite"
