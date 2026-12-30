@@ -17569,22 +17569,6 @@
       "updatedAt": "2026-12-04T22:43:40.646Z",
       "by": "GaboDiazL"
     },
-    "mods/chat_heads-0.15.7-fabric-1.21.jar": {
-      "sha1": "5f37d428e0cc5ff08ed73a21ee11af0dde4105c2",
-      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/5t3tM2L3/chat_heads-0.15.7-fabric-1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "Wb5oqrBJ",
-        "version": "0.15.7"
-      },
-      "size": 86944,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/comforts-fabric-9.0.5+1.21.1.jar": {
       "sha1": "e47d6c2f0213abed8865dfa51ee05dea86c1baa9",
       "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/LUPOTXbk/comforts-fabric-9.0.5%2B1.21.1.jar",
@@ -17788,11 +17772,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 177,
-  "filesUpdatedAt": "2026-12-30T22:33:13.716Z",
+  "filesVersion": 178,
+  "filesUpdatedAt": "2026-12-30T22:33:18.342Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/chat_heads-0.15.7-fabric-1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:33:18.342Z",
+      "version": 178
+    },
     {
       "action": "remove",
       "path": "mods/cloth-config-15.0.140-fabric.jar",
@@ -20656,17 +20647,6 @@
     {
       "action": "profiles",
       "path": "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/BetterPingDisplay-Fabric-1.21.1-1.1.1.jar",
       "profiles": [
         "normal",
         "lite"
