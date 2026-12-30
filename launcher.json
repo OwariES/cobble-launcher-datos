@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/appleskin-fabric-mc1.21-3.0.6.jar": {
-      "sha1": "97452cfadfde1f8f8c67838643019eabafa58fbb",
-      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "EsAfCjCV",
-        "version": "3.0.6+mc1.21"
-      },
-      "size": 1082585,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/asymmetricbattles-fabric-1.5.3+1.21.1.jar": {
       "sha1": "0f72c1df923ccbe562e55d828d792aea7c3244cc",
       "url": "https://cdn.modrinth.com/data/sI88vVWl/versions/WVqZfEKv/asymmetricbattles-fabric-1.5.3%2B1.21.1.jar",
@@ -19003,11 +18987,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 101,
-  "filesUpdatedAt": "2026-12-30T21:39:46.591Z",
+  "filesVersion": 102,
+  "filesUpdatedAt": "2026-12-30T21:39:50.886Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:39:50.886Z",
+      "version": 102
+    },
     {
       "action": "remove",
       "path": "mods/architectury-13.0.12-fabric.jar",
@@ -22171,17 +22162,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/encounter_boost_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblesafari/dungeon_spawn_config.json",
       "profiles": [
         "normal",
         "lite"
