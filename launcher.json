@@ -993,22 +993,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/monsters-in-the-closet-1.0.3+1.21.jar": {
-      "sha1": "b54bbb904c174ce723d1c94b8d3c88882880d5fe",
-      "url": "https://cdn.modrinth.com/data/GMA8jFBD/versions/iBLoBKBc/monsters-in-the-closet-1.0.3%2B1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "GMA8jFBD",
-        "version": "1.0.3+1.21"
-      },
-      "size": 12324,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18092,11 +18076,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 158,
-  "filesUpdatedAt": "2026-12-30T22:12:50.025Z",
+  "filesVersion": 159,
+  "filesUpdatedAt": "2026-12-30T22:12:54.423Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/monsters-in-the-closet-1.0.3+1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:12:54.423Z",
+      "version": 159
+    },
     {
       "action": "remove",
       "path": "mods/netherportalfix-fabric-1.21.1-21.1.3.jar",
@@ -21036,17 +21027,6 @@
     {
       "action": "profiles",
       "path": "mods/yosbr-0.1.2.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
       "profiles": [
         "normal",
         "lite"
