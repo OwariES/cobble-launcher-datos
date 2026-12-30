@@ -1201,22 +1201,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/prickle-fabric-1.21.1-21.1.11.jar": {
-      "sha1": "6d6032880be3b6469c5615fd2ea160bf5eb93ac2",
-      "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/Ef7P6Rb7/prickle-fabric-1.21.1-21.1.11.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "aaRl8GiW",
-        "version": "21.1.11"
-      },
-      "size": 87229,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18348,11 +18332,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 142,
-  "filesUpdatedAt": "2026-12-30T22:03:30.283Z",
+  "filesVersion": 143,
+  "filesUpdatedAt": "2026-12-30T22:08:24.190Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/prickle-fabric-1.21.1-21.1.11.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:08:24.190Z",
+      "version": 143
+    },
     {
       "action": "remove",
       "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
@@ -21352,17 +21343,6 @@
     {
       "action": "add",
       "path": "resourcepacks/Emissive Cobblemon Ores.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/E19 Cobblemon Minimap Icons.zip",
       "profiles": [
         "normal",
         "lite"
