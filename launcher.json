@@ -1105,22 +1105,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/penchant-0.3.12+mc1.21.1.jar": {
-      "sha1": "cbfd4464c6e6adeaa416fa99d37179bd1665e46a",
-      "url": "https://cdn.modrinth.com/data/BTORUTmf/versions/vG5hKBtY/penchant-0.3.12%2Bmc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "BTORUTmf",
-        "version": "0.3.12+mc1.21.1"
-      },
-      "size": 580159,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18220,11 +18204,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 150,
-  "filesUpdatedAt": "2026-12-30T22:10:44.651Z",
+  "filesVersion": 151,
+  "filesUpdatedAt": "2026-12-30T22:10:49.096Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/penchant-0.3.12+mc1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:10:49.096Z",
+      "version": 151
+    },
     {
       "action": "remove",
       "path": "mods/particular-1.1.2+1.21.jar",
@@ -21203,13 +21194,6 @@
       "by": "OwariES",
       "date": "2026-12-07T22:34:41.861Z",
       "version": 46
-    },
-    {
-      "action": "remove",
-      "path": "mods/cobbletournment-1.2.0.jar",
-      "by": "OwariES",
-      "date": "2026-12-07T22:34:24.227Z",
-      "version": 45
     }
   ],
   "team": {
