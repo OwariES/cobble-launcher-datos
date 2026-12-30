@@ -977,22 +977,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/modmenu-11.0.5.jar": {
-      "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
-      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "mOgUt4GM",
-        "version": "11.0.5"
-      },
-      "size": 975846,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18076,11 +18060,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 159,
-  "filesUpdatedAt": "2026-12-30T22:12:54.423Z",
+  "filesVersion": 160,
+  "filesUpdatedAt": "2026-12-30T22:13:14.178Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/modmenu-11.0.5.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:13:14.178Z",
+      "version": 160
+    },
     {
       "action": "remove",
       "path": "mods/monsters-in-the-closet-1.0.3+1.21.jar",
@@ -21016,17 +21007,6 @@
     {
       "action": "profiles",
       "path": "mods/zamega-fabric-1.8.2+1.8.2.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/yosbr-0.1.2.jar",
       "profiles": [
         "normal",
         "lite"
