@@ -18416,22 +18416,6 @@
       "updatedAt": "2026-12-04T22:43:40.646Z",
       "by": "GaboDiazL"
     },
-    "mods/watut-fabric-1.21.0-1.2.7.jar": {
-      "sha1": "31d06c335b9a3a9fd649e8f4518aaf5a65630f57",
-      "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/iHAQTK0N/watut-fabric-1.21.0-1.2.7.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "AtB5mHky",
-        "version": "1.21.0-1.2.7"
-      },
-      "size": 839492,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/chat_heads-0.15.7-fabric-1.21.jar": {
       "sha1": "5f37d428e0cc5ff08ed73a21ee11af0dde4105c2",
       "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/5t3tM2L3/chat_heads-0.15.7-fabric-1.21.jar",
@@ -18763,11 +18747,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 116,
-  "filesUpdatedAt": "2026-12-30T21:43:08.202Z",
+  "filesVersion": 117,
+  "filesUpdatedAt": "2026-12-30T21:44:08.832Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/watut-fabric-1.21.0-1.2.7.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:44:08.832Z",
+      "version": 117
+    },
     {
       "action": "remove",
       "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
@@ -21871,17 +21862,6 @@
     {
       "action": "add",
       "path": "config/undergroundmining/language/japanese.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:42:09.478Z",
-      "version": 42
-    },
-    {
-      "action": "add",
-      "path": "config/undergroundmining/language/german.json",
       "profiles": [
         "normal",
         "lite"
