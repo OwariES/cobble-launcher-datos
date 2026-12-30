@@ -1153,22 +1153,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/pokemon-fly-transitions-fabric-2.2.jar": {
-      "sha1": "5bcec9e476df721fbdd64d17007712c0b202fc3e",
-      "url": "https://cdn.modrinth.com/data/wAMnR5GO/versions/fTId5yXk/pokemon-fly-transitions-fabric-2.2.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "wAMnR5GO",
-        "version": "2.2"
-      },
-      "size": 420880,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18300,11 +18284,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 145,
-  "filesUpdatedAt": "2026-12-30T22:08:31.349Z",
+  "filesVersion": 146,
+  "filesUpdatedAt": "2026-12-30T22:08:34.953Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/pokemon-fly-transitions-fabric-2.2.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:08:34.953Z",
+      "version": 146
+    },
     {
       "action": "remove",
       "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
@@ -21292,17 +21283,6 @@
     {
       "action": "add",
       "path": "resourcepacks/Fresh Moves.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/Fresh Icons.zip",
       "profiles": [
         "normal",
         "lite"
