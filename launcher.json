@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/cobblemon-battle-extras-fabric-1.13.47.jar": {
-      "sha1": "00fc76292c333eef66abf0ab5cb3591d69c52bd3",
-      "url": "https://cdn.modrinth.com/data/2iY8VFqL/versions/ZMERSNGG/cobblemon-battle-extras-fabric-1.13.47.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "2iY8VFqL",
-        "version": "1.13.47"
-      },
-      "size": 1520770,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/cobblesafari_raiddencompat-fabric-1.21.1-0.2.0.jar": {
       "sha1": "3a235c54a2cae3789feadfb4adba8de5ffd33ff2",
       "url": "https://cdn.modrinth.com/data/e8qs7cpS/versions/F5lE91ku/cobblesafari_raiddencompat-fabric-1.21.1-0.2.0.jar",
@@ -17772,11 +17756,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 178,
-  "filesUpdatedAt": "2026-12-30T22:33:18.342Z",
+  "filesVersion": 179,
+  "filesUpdatedAt": "2026-12-30T22:33:32.677Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cobblemon-battle-extras-fabric-1.13.47.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:33:32.677Z",
+      "version": 179
+    },
     {
       "action": "remove",
       "path": "mods/chat_heads-0.15.7-fabric-1.21.jar",
@@ -20636,17 +20627,6 @@
     {
       "action": "profiles",
       "path": "mods/BHMenu-Fabric-1.21.1-1.21.1-2.5.4.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
       "profiles": [
         "normal",
         "lite"
