@@ -1233,22 +1233,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/reeses-sodium-options-fabric-2.2.4+mc1.21.1.jar": {
-      "sha1": "552c80c3113ad346c3abcdf7c5c6cc3a02a5fb62",
-      "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/XtuPOKUN/reeses-sodium-options-fabric-2.2.4%2Bmc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "Bh37bMuy",
-        "version": "mc1.21.1-2.2.4+fabric"
-      },
-      "size": 257229,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18396,11 +18380,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 139,
-  "filesUpdatedAt": "2026-12-30T22:03:17.168Z",
+  "filesVersion": 140,
+  "filesUpdatedAt": "2026-12-30T22:03:21.555Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/reeses-sodium-options-fabric-2.2.4+mc1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:03:21.555Z",
+      "version": 140
+    },
     {
       "action": "remove",
       "path": "mods/rustlingspots-fabric-6.0.jar",
@@ -21412,17 +21403,6 @@
     {
       "action": "add",
       "path": "resourcepacks/COBBLEVERSE RCTmod RP.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/Cobblemon Interface.zip",
       "profiles": [
         "normal",
         "lite"
