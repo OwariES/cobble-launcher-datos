@@ -1696,22 +1696,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/zoomify-2.15.2+1.21.1.jar": {
-      "sha1": "9ec9c47e1d3465ea0cbd595b6d9d12227239c9a6",
-      "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/6jrMC48Z/zoomify-2.15.2%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "w7ThoJFB",
-        "version": "2.15.2+1.21.1"
-      },
-      "size": 872937,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18891,11 +18875,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 108,
-  "filesUpdatedAt": "2026-12-30T21:41:25.441Z",
+  "filesVersion": 109,
+  "filesUpdatedAt": "2026-12-30T21:41:34.652Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/zoomify-2.15.2+1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:41:34.652Z",
+      "version": 109
+    },
     {
       "action": "remove",
       "path": "mods/ball-stickers-1.3.1.jar",
@@ -22031,17 +22022,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/secretbase_pc_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblesafari/safari_config.json",
       "profiles": [
         "normal",
         "lite"
