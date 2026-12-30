@@ -18097,22 +18097,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/pokeblocks-1.5.0-1.21.1.jar": {
-      "sha1": "a767426171b3085775b57bfd53b66fe7fa6edd88",
-      "url": "https://cdn.modrinth.com/data/hnOfcjSq/versions/qlp66lU8/pokeblocks-1.5.0-1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "hnOfcjSq",
-        "version": "1.5.0-1.21.1"
-      },
-      "size": 1775159,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "config/cobblemon/main.json": {
       "sha1": "c8ba9c1b7a2b39cf0a7afbfc6dbe65e71c6e69d8",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c8ba9c1b7a2b-main.json",
@@ -18252,11 +18236,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 148,
-  "filesUpdatedAt": "2026-12-30T22:10:36.890Z",
+  "filesVersion": 149,
+  "filesUpdatedAt": "2026-12-30T22:10:40.197Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/pokeblocks-1.5.0-1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:10:40.197Z",
+      "version": 149
+    },
     {
       "action": "remove",
       "path": "mods/pickaxeminigame-2.1.5.jar",
@@ -21239,17 +21230,6 @@
       "by": "OwariES",
       "date": "2026-12-07T22:22:42.771Z",
       "version": 44
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/HydroReanimodel RP.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
     }
   ],
   "team": {
