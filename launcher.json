@@ -1009,22 +1009,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/netherportalfix-fabric-1.21.1-21.1.3.jar": {
-      "sha1": "970677295778926b09c3539b38e884854bc4d3c7",
-      "url": "https://cdn.modrinth.com/data/nPZr02ET/versions/9KrnphgC/netherportalfix-fabric-1.21.1-21.1.3.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "nPZr02ET",
-        "version": "21.1.3+fabric-1.21.1"
-      },
-      "size": 213294,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18108,11 +18092,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 157,
-  "filesUpdatedAt": "2026-12-30T22:12:46.901Z",
+  "filesVersion": 158,
+  "filesUpdatedAt": "2026-12-30T22:12:50.025Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/netherportalfix-fabric-1.21.1-21.1.3.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:12:50.025Z",
+      "version": 158
+    },
     {
       "action": "remove",
       "path": "mods/open-parties-and-claims-fabric-1.21.1-0.34.1.jar",
@@ -21056,17 +21047,6 @@
     {
       "action": "profiles",
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
       "profiles": [
         "normal",
         "lite"
