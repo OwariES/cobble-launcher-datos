@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/balm-fabric-1.21.1-21.0.66.jar": {
-      "sha1": "37266aadaed39205f4a3844930e76d2eebb866a4",
-      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/EghJxg4h/balm-fabric-1.21.1-21.0.66.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "MBAkmtvl",
-        "version": "21.0.66+fabric-1.21.1"
-      },
-      "size": 805265,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/BetterAdvancements-Fabric-1.21.1-0.4.3.21.jar": {
       "sha1": "f6c6193c8711340e52645b65dbb7ffde7fbf6f30",
       "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/j80BmLRo/BetterAdvancements-Fabric-1.21.1-0.4.3.21.jar",
@@ -18939,11 +18923,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 105,
-  "filesUpdatedAt": "2026-12-30T21:41:13.447Z",
+  "filesVersion": 106,
+  "filesUpdatedAt": "2026-12-30T21:41:16.843Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/balm-fabric-1.21.1-21.0.66.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:41:16.843Z",
+      "version": 106
+    },
     {
       "action": "remove",
       "path": "mods/athena-fabric-1.21.1-4.0.6.jar",
@@ -22091,17 +22082,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/randomizer_items_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblesafari/misc_config.json",
       "profiles": [
         "normal",
         "lite"
