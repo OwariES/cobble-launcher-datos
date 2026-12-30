@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/continuity-3.0.0+1.21.jar": {
-      "sha1": "c7f09b53512604c2ba6803b1247bc70e4d0f8f8c",
-      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "1IjD5062",
-        "version": "3.0.0+1.21"
-      },
-      "size": 1014044,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/counter-fabric-1.8.4-1.9.5.jar": {
       "sha1": "5905ec15bdd7dd918ac83dc4ef0e11a504218daa",
       "url": "https://cdn.modrinth.com/data/rj8uLYP4/versions/nKXRHvUu/counter-fabric-1.8.4-1.9.5.jar",
@@ -17679,11 +17663,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 184,
-  "filesUpdatedAt": "2026-12-30T22:34:01.935Z",
+  "filesVersion": 185,
+  "filesUpdatedAt": "2026-12-30T22:34:05.548Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/continuity-3.0.0+1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:34:05.548Z",
+      "version": 185
+    },
     {
       "action": "remove",
       "path": "mods/comforts-fabric-9.0.5+1.21.1.jar",
@@ -20519,17 +20510,6 @@
     {
       "action": "add",
       "path": "mods/chat_heads-0.15.7-fabric-1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/catchrate-display-fabric-2.12.11.jar",
       "profiles": [
         "normal",
         "lite"
