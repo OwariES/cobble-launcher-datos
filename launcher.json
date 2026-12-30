@@ -49,22 +49,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/almanac-fabric-1.21.1-1.26.10.3.jar": {
-      "sha1": "017af7e5bdef4789f77ac610b26ed1cb50c62645",
-      "url": "https://cdn.modrinth.com/data/Gi02250Z/versions/L8tcneaS/almanac-fabric-1.21.1-1.26.10.3.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "Gi02250Z",
-        "version": "1.26.10.3"
-      },
-      "size": 400313,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/AmbientEnvironment-fabric-1.21.1-18.0.0.2.jar": {
       "sha1": "51d00c5342ac128dbab28f7efbf428e1fe2519d5",
       "url": "https://cdn.modrinth.com/data/DyTvM1dv/versions/TsLZwxGv/AmbientEnvironment-fabric-1.21.1-18.0.0.2.jar",
@@ -19227,11 +19211,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 87,
-  "filesUpdatedAt": "2026-12-30T21:38:32.363Z",
+  "filesVersion": 88,
+  "filesUpdatedAt": "2026-12-30T21:38:36.002Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/almanac-fabric-1.21.1-1.26.10.3.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:38:36.002Z",
+      "version": 88
+    },
     {
       "action": "remove",
       "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
@@ -22451,17 +22442,6 @@
     {
       "action": "add",
       "path": "config/cobblemonraiddens/tier_four.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemonraiddens/tier_five.json5",
       "profiles": [
         "normal",
         "lite"
