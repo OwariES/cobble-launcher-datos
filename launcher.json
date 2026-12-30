@@ -17505,22 +17505,6 @@
       "updatedAt": "2026-12-04T22:43:40.646Z",
       "by": "GaboDiazL"
     },
-    "mods/comforts-fabric-9.0.5+1.21.1.jar": {
-      "sha1": "e47d6c2f0213abed8865dfa51ee05dea86c1baa9",
-      "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/LUPOTXbk/comforts-fabric-9.0.5%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "SaCpeal4",
-        "version": "9.0.5+1.21.1"
-      },
-      "size": 914494,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/coroutil-fabric-1.21.1-1.3.8.jar": {
       "sha1": "1bb71c0df6959b06915d6d62b8040aa0892f08ae",
       "url": "https://cdn.modrinth.com/data/rLLJ1OZM/versions/U0NUocji/coroutil-fabric-1.21.1-1.3.8.jar",
@@ -17695,11 +17679,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 183,
-  "filesUpdatedAt": "2026-12-30T22:33:58.344Z",
+  "filesVersion": 184,
+  "filesUpdatedAt": "2026-12-30T22:34:01.935Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/comforts-fabric-9.0.5+1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:34:01.935Z",
+      "version": 184
+    },
     {
       "action": "remove",
       "path": "mods/cobblesafari_raiddencompat-fabric-1.21.1-0.2.0.jar",
@@ -20539,17 +20530,6 @@
     {
       "action": "profiles",
       "path": "mods/catchrate-display-fabric-2.12.11.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/catchindicator-fabric-3.1.1.jar",
       "profiles": [
         "normal",
         "lite"
