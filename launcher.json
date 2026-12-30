@@ -1297,22 +1297,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/sodium-extra-fabric-0.9.5+mc1.21.1.jar": {
-      "sha1": "39df00f8a5baeeeff4bf0226997e958d89fe0c93",
-      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/CmiqMBZT/sodium-extra-fabric-0.9.5%2Bmc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "PtjYWJkn",
-        "version": "mc1.21.1-0.9.5+fabric"
-      },
-      "size": 492939,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/sophisticatedstorage-1.21.1-1.3.7.9.139.jar": {
       "sha1": "328dcb51c60f7e6cf19c40874dc67335fd44b9f7",
       "url": "https://cdn.modrinth.com/data/iHtpVwJL/versions/kjNlOByJ/sophisticatedstorage-1.21.1-1.3.7.9.139.jar",
@@ -18508,11 +18492,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 132,
-  "filesUpdatedAt": "2026-12-30T21:56:01.342Z",
+  "filesVersion": 133,
+  "filesUpdatedAt": "2026-12-30T21:56:05.632Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/sodium-extra-fabric-0.9.5+mc1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:56:05.632Z",
+      "version": 133
+    },
     {
       "action": "remove",
       "path": "mods/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
@@ -21552,17 +21543,6 @@
     {
       "action": "add",
       "path": "resourcepacks/Better Leaves.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/ATMxMSD RP.zip",
       "profiles": [
         "normal",
         "lite"
