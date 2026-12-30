@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/BetterAdvancements-Fabric-1.21.1-0.4.3.21.jar": {
-      "sha1": "f6c6193c8711340e52645b65dbb7ffde7fbf6f30",
-      "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/j80BmLRo/BetterAdvancements-Fabric-1.21.1-0.4.3.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "Q2OqKxDG",
-        "version": "0.4.3.21"
-      },
-      "size": 100151,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/BetterThirdPerson-Fabric-1.21-1.9.0.jar": {
       "sha1": "ea0dd2747e5d52d1b64dd29498e59602e79d9b69",
       "url": "https://cdn.modrinth.com/data/G1s2WpNo/versions/QZTn8cTa/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
@@ -17980,11 +17964,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 165,
-  "filesUpdatedAt": "2026-12-30T22:32:05.494Z",
+  "filesVersion": 166,
+  "filesUpdatedAt": "2026-12-30T22:32:08.641Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/BetterAdvancements-Fabric-1.21.1-0.4.3.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:32:08.641Z",
+      "version": 166
+    },
     {
       "action": "remove",
       "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
@@ -20896,17 +20887,6 @@
     {
       "action": "profiles",
       "path": "mods/almanac-fabric-1.21.1-1.26.10.3.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/AdvancedLootInfo-fabric-1.21.1-2.5.0.jar",
       "profiles": [
         "normal",
         "lite"
