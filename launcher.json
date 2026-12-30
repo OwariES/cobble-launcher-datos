@@ -1632,22 +1632,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar": {
-      "sha1": "db7ad23fe512dbc13a8286844fd9277c08a7ef5a",
-      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "NcUtCpym",
-        "version": "fabric-1.21.1-1.47.0"
-      },
-      "size": 1456162,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18827,11 +18811,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 112,
-  "filesUpdatedAt": "2026-12-30T21:41:46.349Z",
+  "filesVersion": 113,
+  "filesUpdatedAt": "2026-12-30T21:42:55.202Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:42:55.202Z",
+      "version": 113
+    },
     {
       "action": "remove",
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
@@ -21951,17 +21942,6 @@
     {
       "action": "add",
       "path": "config/undergroundmining/language/chinese.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:42:09.478Z",
-      "version": 42
-    },
-    {
-      "action": "add",
-      "path": "config/undergroundmining/blocks.json",
       "profiles": [
         "normal",
         "lite"
