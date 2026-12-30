@@ -1600,22 +1600,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/xaerominimap-fabric-1.21.1-26.6.0.jar": {
-      "sha1": "5fbb03dd3f22c0c3d5466d1366222d7d277a8df3",
-      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "1bokaNcj",
-        "version": "fabric-1.21.1-26.6.0"
-      },
-      "size": 2234556,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18779,11 +18763,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 115,
-  "filesUpdatedAt": "2026-12-30T21:43:03.614Z",
+  "filesVersion": 116,
+  "filesUpdatedAt": "2026-12-30T21:43:08.202Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:43:08.202Z",
+      "version": 116
+    },
     {
       "action": "remove",
       "path": "mods/waystones-fabric-1.21.1-21.1.47.jar",
@@ -21891,17 +21882,6 @@
     {
       "action": "add",
       "path": "config/undergroundmining/language/german.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:42:09.478Z",
-      "version": 42
-    },
-    {
-      "action": "add",
-      "path": "config/undergroundmining/language/french.json",
       "profiles": [
         "normal",
         "lite"
