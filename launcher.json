@@ -369,22 +369,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/CobbleBadges-fabric-4.0.0+Beta-1+1.21.1.jar": {
-      "sha1": "75bedddee2ebca2192891692a82cd91d79f3c4ec",
-      "url": "https://cdn.modrinth.com/data/SyteL9Kr/versions/I8gERtLO/CobbleBadges-fabric-4.0.0%2BBeta-1%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "SyteL9Kr",
-        "version": "4.0.0+Beta-1"
-      },
-      "size": 843407,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/cobblemon-battle-extras-fabric-1.13.47.jar": {
       "sha1": "00fc76292c333eef66abf0ab5cb3591d69c52bd3",
       "url": "https://cdn.modrinth.com/data/2iY8VFqL/versions/ZMERSNGG/cobblemon-battle-extras-fabric-1.13.47.jar",
@@ -19099,11 +19083,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 95,
-  "filesUpdatedAt": "2026-12-30T21:39:15.562Z",
+  "filesVersion": 96,
+  "filesUpdatedAt": "2026-12-30T21:39:19.084Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/CobbleBadges-fabric-4.0.0+Beta-1+1.21.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:39:19.084Z",
+      "version": 96
+    },
     {
       "action": "remove",
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
@@ -22291,17 +22282,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/client_settings.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblenav/server-config.json",
       "profiles": [
         "normal",
         "lite"
