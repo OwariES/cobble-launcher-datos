@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/BHMenu-Fabric-1.21.1-1.21.1-2.5.4.jar": {
-      "sha1": "b0823565f7b175727b6ec8bbac0c0a61143e023e",
-      "url": "https://cdn.modrinth.com/data/yWSAtnfH/versions/iLFmg6WM/BHMenu-Fabric-1.21.1-1.21.1-2.5.4.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "yWSAtnfH",
-        "version": "2.5.4"
-      },
-      "size": 180890,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/bookshelf-fabric-1.21.1-21.1.81.jar": {
       "sha1": "c6cfd92af694102ee52ff1069f05804c75c0da7b",
       "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/kpkjWpa5/bookshelf-fabric-1.21.1-21.1.81.jar",
@@ -17932,11 +17916,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 168,
-  "filesUpdatedAt": "2026-12-30T22:32:12.940Z",
+  "filesVersion": 169,
+  "filesUpdatedAt": "2026-12-30T22:32:16.927Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/BHMenu-Fabric-1.21.1-1.21.1-2.5.4.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:32:16.927Z",
+      "version": 169
+    },
     {
       "action": "remove",
       "path": "mods/lootr-fabric-1.21.1-1.11.38.127.jar",
@@ -20836,17 +20827,6 @@
     {
       "action": "profiles",
       "path": "mods/another_furniture-fabric-4.0.2.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/angeloshammers-0.1+1.21-1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
