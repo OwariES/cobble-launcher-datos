@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/ball-stickers-1.3.1.jar": {
-      "sha1": "a9716e15fbb89f79704c48778866efc82f3c81ea",
-      "url": "https://cdn.modrinth.com/data/z1jD2AYf/versions/z6lX3Ha9/ball-stickers-1.3.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "z1jD2AYf",
-        "version": "1.3.1"
-      },
-      "size": 3516875,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/BetterAdvancements-Fabric-1.21.1-0.4.3.21.jar": {
       "sha1": "f6c6193c8711340e52645b65dbb7ffde7fbf6f30",
       "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/j80BmLRo/BetterAdvancements-Fabric-1.21.1-0.4.3.21.jar",
@@ -18907,11 +18891,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 107,
-  "filesUpdatedAt": "2026-12-30T21:41:20.558Z",
+  "filesVersion": 108,
+  "filesUpdatedAt": "2026-12-30T21:41:25.441Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/ball-stickers-1.3.1.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:41:25.441Z",
+      "version": 108
+    },
     {
       "action": "remove",
       "path": "mods/BetterPingDisplay-Fabric-1.21.1-1.1.1.jar",
@@ -22051,17 +22042,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/safari_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblesafari/rotomphone_config.json",
       "profiles": [
         "normal",
         "lite"
