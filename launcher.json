@@ -1297,22 +1297,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/stendhal-1.4.1-1.21.jar": {
-      "sha1": "a653cc8d30a28d600ad6e1b3045564ebf9d67efc",
-      "url": "https://cdn.modrinth.com/data/BWloQ9jK/versions/I3a5043B/stendhal-1.4.1-1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "BWloQ9jK",
-        "version": "1.4.1-1.21"
-      },
-      "size": 479928,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18460,11 +18444,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 135,
-  "filesUpdatedAt": "2026-12-30T21:58:57.464Z",
+  "filesVersion": 136,
+  "filesUpdatedAt": "2026-12-30T21:59:00.887Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/stendhal-1.4.1-1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:59:00.887Z",
+      "version": 136
+    },
     {
       "action": "remove",
       "path": "mods/timcore-fabric-1.8.4-1.38.0.jar",
@@ -21492,17 +21483,6 @@
     {
       "action": "add",
       "path": "resourcepacks/CavsCobbleMons RP.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/Canon PC Wallpapers.zip",
       "profiles": [
         "normal",
         "lite"
