@@ -945,22 +945,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/melody_fabric_1.0.10_MC_1.21.jar": {
-      "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
-      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "CVT4pFB2",
-        "version": "1.0.10-1.21-fabric"
-      },
-      "size": 188035,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -18044,11 +18028,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 161,
-  "filesUpdatedAt": "2026-12-30T22:13:18.085Z",
+  "filesVersion": 162,
+  "filesUpdatedAt": "2026-12-30T22:13:22.351Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:13:22.351Z",
+      "version": 162
+    },
     {
       "action": "remove",
       "path": "mods/mezz_config-1.21.1-fabric-0.6.9.jar",
@@ -20976,17 +20967,6 @@
     {
       "action": "profiles",
       "path": "mods/ability-upgrade-cobblemon-1.2.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/zoomify-2.15.2+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
