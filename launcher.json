@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/AdvancedCoreInfo-fabric-1.21.1-1.5.0.jar": {
-      "sha1": "108876770081a1305d8d56f62044ab7c42a67005",
-      "url": "https://cdn.modrinth.com/data/BaR4ijFC/versions/dQbPgYpQ/AdvancedCoreInfo-fabric-1.21.1-1.5.0.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "BaR4ijFC",
-        "version": "1.21.1-1.5.0"
-      },
-      "size": 269308,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/AmbientEnvironment-fabric-1.21.1-18.0.0.2.jar": {
       "sha1": "51d00c5342ac128dbab28f7efbf428e1fe2519d5",
       "url": "https://cdn.modrinth.com/data/DyTvM1dv/versions/TsLZwxGv/AmbientEnvironment-fabric-1.21.1-18.0.0.2.jar",
@@ -19035,11 +19019,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 99,
-  "filesUpdatedAt": "2026-12-30T21:39:38.901Z",
+  "filesVersion": 100,
+  "filesUpdatedAt": "2026-12-30T21:39:42.862Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/AdvancedCoreInfo-fabric-1.21.1-1.5.0.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T21:39:42.862Z",
+      "version": 100
+    },
     {
       "action": "remove",
       "path": "mods/AdvancedLootInfo-fabric-1.21.1-2.5.0.jar",
@@ -22211,17 +22202,6 @@
     {
       "action": "add",
       "path": "config/cobblesafari/dimensional_timer_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:41:57.101Z",
-      "version": 41
-    },
-    {
-      "action": "add",
-      "path": "config/cobblesafari/dimensional_restrictions_config.json",
       "profiles": [
         "normal",
         "lite"
