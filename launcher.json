@@ -18209,22 +18209,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar": {
-      "sha1": "fc946af8992dbf77a1de98b2e9fbdb72071b495c",
-      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/IV6k1yRp/puzzleslib-v21.1.66-mc1.21.1%2Bfabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "QAGBst4M",
-        "version": "21.1.66"
-      },
-      "size": 1507756,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "config/cobblemon/main.json": {
       "sha1": "c8ba9c1b7a2b39cf0a7afbfc6dbe65e71c6e69d8",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c8ba9c1b7a2b-main.json",
@@ -18364,11 +18348,18 @@
       "by": "OwariES"
     }
   },
-  "filesVersion": 141,
-  "filesUpdatedAt": "2026-12-30T22:03:25.753Z",
+  "filesVersion": 142,
+  "filesUpdatedAt": "2026-12-30T22:03:30.283Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
+      "by": "GaboDiazL",
+      "date": "2026-12-30T22:03:30.283Z",
+      "version": 142
+    },
     {
       "action": "remove",
       "path": "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
@@ -21372,17 +21363,6 @@
     {
       "action": "add",
       "path": "resourcepacks/E19 Cobblemon Minimap Icons.zip",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-04T22:43:40.646Z",
-      "version": 43
-    },
-    {
-      "action": "add",
-      "path": "resourcepacks/Comforts Modernized.zip",
       "profiles": [
         "normal",
         "lite"
