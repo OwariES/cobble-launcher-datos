@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/enhanced_attack_indicator-1.2.0+1.21.jar": {
-      "sha1": "07a5a46e47c65aa414db59f9845a210358e98fa9",
-      "url": "https://cdn.modrinth.com/data/eTy17BBS/versions/AHy3bpQl/enhanced_attack_indicator-1.2.0%2B1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "eTy17BBS",
-        "version": "1.2.0+1.21"
-      },
-      "size": 35526,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/entity_model_features-3.3.12-1.21-fabric.jar": {
       "sha1": "1528d24c0c6577ac23408c661639a0a03a5207f3",
       "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/90RfzkYP/entity_model_features-3.3.12-1.21-fabric.jar",
@@ -17410,11 +17394,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 205,
-  "filesUpdatedAt": "2026-12-31T01:38:56.647Z",
+  "filesVersion": 206,
+  "filesUpdatedAt": "2026-12-31T01:38:59.616Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/enhanced_attack_indicator-1.2.0+1.21.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:38:59.616Z",
+      "version": 206
+    },
     {
       "action": "remove",
       "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
@@ -20166,17 +20157,6 @@
     {
       "action": "profiles",
       "path": "mods/CraftPresence-2.7.1+1.21.1-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/craftingtweaks-fabric-1.21.1-21.1.11.jar",
       "profiles": [
         "normal",
         "lite"
