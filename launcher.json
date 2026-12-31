@@ -16554,27 +16554,20 @@
       "keep": true,
       "updatedAt": "2026-12-11T22:54:46.833Z",
       "by": "GaboDiazL"
-    },
-    "config/penchant/client.toml": {
-      "sha1": "00ced3dc2f8e75712bcb523c32c734115eeb7ebf",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/00ced3dc2f8e-client.toml",
-      "source": "github",
-      "assetId": 867618432,
-      "size": 388,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
     }
   },
-  "filesVersion": 247,
-  "filesUpdatedAt": "2026-12-31T01:50:52.062Z",
+  "filesVersion": 248,
+  "filesUpdatedAt": "2026-12-31T01:50:57.193Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/penchant/client.toml",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:57.193Z",
+      "version": 248
+    },
     {
       "action": "remove",
       "path": "config/cobbreeding/main.json",
@@ -19082,17 +19075,6 @@
     {
       "action": "profiles",
       "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/polymorph-fabric-1.1.0+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
