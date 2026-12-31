@@ -16735,20 +16735,6 @@
       "updatedAt": "2026-12-04T22:43:40.646Z",
       "by": "GaboDiazL"
     },
-    "config/cobblemon/main.json": {
-      "sha1": "c8ba9c1b7a2b39cf0a7afbfc6dbe65e71c6e69d8",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c8ba9c1b7a2b-main.json",
-      "source": "github",
-      "assetId": 867615972,
-      "size": 4128,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
     "config/Veinminer/blocks.json": {
       "sha1": "97d170e1550eee4afc0af065b78cda302a97674c",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/97d170e1550e-blocks.json",
@@ -16848,11 +16834,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 240,
-  "filesUpdatedAt": "2026-12-31T01:50:09.529Z",
+  "filesVersion": 241,
+  "filesUpdatedAt": "2026-12-31T01:50:15.677Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/cobblemon/main.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:15.677Z",
+      "version": 241
+    },
     {
       "action": "remove",
       "path": "config/cobblemon_battle_tower/tasks.json",
@@ -19440,17 +19433,6 @@
     {
       "action": "profiles",
       "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
       "profiles": [
         "normal",
         "lite"
