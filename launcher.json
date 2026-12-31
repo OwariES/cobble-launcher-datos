@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/ferritecore-7.0.3-fabric.jar": {
-      "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
-      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "uXXizFIs",
-        "version": "7.0.3-fabric"
-      },
-      "size": 123450,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar": {
       "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
       "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
@@ -17234,11 +17218,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 218,
-  "filesUpdatedAt": "2026-12-31T01:43:21.703Z",
+  "filesVersion": 219,
+  "filesUpdatedAt": "2026-12-31T01:43:29.348Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:43:29.348Z",
+      "version": 219
+    },
     {
       "action": "remove",
       "path": "mods/fightorflight-fabric-0.11.4.jar",
@@ -19938,17 +19929,6 @@
     {
       "action": "profiles",
       "path": "mods/enhanced_attack_indicator-1.2.0+1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/enchdesc-fabric-1.21.1-21.1.11.jar",
       "profiles": [
         "normal",
         "lite"
