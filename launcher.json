@@ -17586,11 +17586,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 190,
-  "filesUpdatedAt": "2026-12-31T01:36:57.329Z",
+  "filesVersion": 191,
+  "filesUpdatedAt": "2026-12-31T01:37:02.962Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/counter-fabric-1.8.4-1.9.5.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:37:02.962Z",
+      "version": 191
+    },
     {
       "action": "remove",
       "path": "mods/craftingtweaks-fabric-1.21.1-21.1.11.jar",
@@ -20402,17 +20409,6 @@
     {
       "action": "profiles",
       "path": "mods/cobbleballswitch-1.0-SNAPSHOT.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/CobbleBadges-fabric-4.0.0+Beta-1+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
