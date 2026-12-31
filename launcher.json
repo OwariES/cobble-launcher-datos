@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar": {
-      "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
-      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "ohNO6lps",
-        "version": "v21.1.6-1.21.1-Fabric"
-      },
-      "size": 633065,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/geckolib-fabric-1.21.1-4.9.6.jar": {
       "sha1": "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a",
       "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
@@ -17218,11 +17202,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 219,
-  "filesUpdatedAt": "2026-12-31T01:43:29.348Z",
+  "filesVersion": 220,
+  "filesUpdatedAt": "2026-12-31T01:46:33.462Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:46:33.462Z",
+      "version": 220
+    },
     {
       "action": "remove",
       "path": "mods/ferritecore-7.0.3-fabric.jar",
@@ -19918,17 +19909,6 @@
     {
       "action": "profiles",
       "path": "mods/entity_model_features-3.3.12-1.21-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/enhanced_attack_indicator-1.2.0+1.21.jar",
       "profiles": [
         "normal",
         "lite"
