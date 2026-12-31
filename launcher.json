@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/geckolib-fabric-1.21.1-4.9.6.jar": {
-      "sha1": "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a",
-      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "8BmcQJ2H",
-        "version": "4.9.6"
-      },
-      "size": 669054,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/InvMoveCompats-0.5.0+1.21.8-Fabric.jar": {
       "sha1": "4fed449219b19667e358e63c987b0a11841011d9",
       "url": "https://cdn.modrinth.com/data/6IpcGP7T/versions/H6eZczKg/InvMoveCompats-0.5.0%2B1.21.8-Fabric.jar",
@@ -17186,11 +17170,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 221,
-  "filesUpdatedAt": "2026-12-31T01:46:49.854Z",
+  "filesVersion": 222,
+  "filesUpdatedAt": "2026-12-31T01:46:59.379Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:46:59.379Z",
+      "version": 222
+    },
     {
       "action": "remove",
       "path": "mods/InvMove-0.9.3+1.21.1-Fabric.jar",
@@ -19878,17 +19869,6 @@
     {
       "action": "profiles",
       "path": "mods/entityculling-fabric-1.11.3-mc1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/entity_texture_features-7.2.6-1.21-fabric.jar",
       "profiles": [
         "normal",
         "lite"
