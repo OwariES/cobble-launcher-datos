@@ -49,22 +49,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/fetzisasiandeco-fabric-1.8.2.1-1.21.1.jar": {
-      "sha1": "103c19e70c11f83b936f6750e6c6377dc8808d14",
-      "url": "https://cdn.modrinth.com/data/Eg3hDPUB/versions/PrxYj7vO/fetzisasiandeco-fabric-1.8.2.1-1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "Eg3hDPUB",
-        "version": "1.8.2.1"
-      },
-      "size": 19941621,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/fightorflight-fabric-0.11.4.jar": {
       "sha1": "e59e675601ebc7e03bb70832adf3571ed057c601",
       "url": "https://cdn.modrinth.com/data/cTdIg5HZ/versions/5naP3DEQ/fightorflight-fabric-0.11.4.jar",
@@ -17282,11 +17266,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 215,
-  "filesUpdatedAt": "2026-12-31T01:42:27.222Z",
+  "filesVersion": 216,
+  "filesUpdatedAt": "2026-12-31T01:42:39.088Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/fetzisasiandeco-fabric-1.8.2.1-1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:42:39.088Z",
+      "version": 216
+    },
     {
       "action": "remove",
       "path": "mods/fallingleaves-1.17.1+1.21.1.jar",
@@ -19998,17 +19989,6 @@
     {
       "action": "profiles",
       "path": "mods/EMIProfessions-fabric-1.21.1-1.0.3.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/emi-1.1.24+1.21.1+fabric.jar",
       "profiles": [
         "normal",
         "lite"
