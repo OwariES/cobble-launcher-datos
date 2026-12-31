@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/craftingtweaks-fabric-1.21.1-21.1.11.jar": {
-      "sha1": "b428e5e64e16a671b7f620accffdf47b64375b92",
-      "url": "https://cdn.modrinth.com/data/DMu0oBKf/versions/U9eZqQPe/craftingtweaks-fabric-1.21.1-21.1.11.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "DMu0oBKf",
-        "version": "21.1.11+fabric-1.21.1"
-      },
-      "size": 255280,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/cri-fabric-1.11.0.jar": {
       "sha1": "f24feeaeb30406d3c7f432c391050a508fc93631",
       "url": "https://cdn.modrinth.com/data/Ou0WNFNa/versions/akupxSoZ/cri-fabric-1.11.0.jar",
@@ -17602,11 +17586,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 189,
-  "filesUpdatedAt": "2026-12-31T01:36:49.798Z",
+  "filesVersion": 190,
+  "filesUpdatedAt": "2026-12-31T01:36:57.329Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/craftingtweaks-fabric-1.21.1-21.1.11.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:36:57.329Z",
+      "version": 190
+    },
     {
       "action": "remove",
       "path": "mods/counter-fabric-1.8.4-1.9.5.jar",
@@ -20422,17 +20413,6 @@
     {
       "action": "profiles",
       "path": "mods/CobbleBadges-fabric-4.0.0+Beta-1+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
       "profiles": [
         "normal",
         "lite"
