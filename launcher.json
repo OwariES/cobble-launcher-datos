@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/letmedespawn-fabric-1.21.1-1.26.10.2.jar": {
-      "sha1": "88009c8a7c7b79a69c670fd11805d83806b39894",
-      "url": "https://cdn.modrinth.com/data/vE2FN5qn/versions/tLz89d0l/letmedespawn-fabric-1.21.1-1.26.10.2.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "vE2FN5qn",
-        "version": "1.26.10.2"
-      },
-      "size": 29386,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/letsdo-foundation-fabric-1.1.0.jar": {
       "sha1": "2e4a44a6f86a9ac4339ae0a8ccc8cb927e24e4d3",
       "url": "https://cdn.modrinth.com/data/fUmGbGfK/versions/m8xoJDLo/letsdo-foundation-fabric-1.1.0.jar",
@@ -17026,11 +17010,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 234,
-  "filesUpdatedAt": "2026-12-31T01:49:19.747Z",
+  "filesVersion": 235,
+  "filesUpdatedAt": "2026-12-31T01:49:27.297Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/letmedespawn-fabric-1.21.1-1.26.10.2.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:49:27.297Z",
+      "version": 235
+    },
     {
       "action": "remove",
       "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
@@ -19666,17 +19657,6 @@
     {
       "action": "profiles",
       "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
