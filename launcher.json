@@ -16881,22 +16881,6 @@
       "updatedAt": "2026-12-04T22:43:40.646Z",
       "by": "GaboDiazL"
     },
-    "mods/LeavesBeGone-v21.1.1-1.21.1-Fabric.jar": {
-      "sha1": "b0f60368cb0e06dc4b0b4d465a6f04b1ec421c18",
-      "url": "https://cdn.modrinth.com/data/AVq17PqV/versions/hYZEEekT/LeavesBeGone-v21.1.1-1.21.1-Fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "AVq17PqV",
-        "version": "v21.1.1-1.21.1-Fabric"
-      },
-      "size": 55826,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "config/cobblemon/main.json": {
       "sha1": "c8ba9c1b7a2b39cf0a7afbfc6dbe65e71c6e69d8",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c8ba9c1b7a2b-main.json",
@@ -17010,11 +16994,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 235,
-  "filesUpdatedAt": "2026-12-31T01:49:27.297Z",
+  "filesVersion": 236,
+  "filesUpdatedAt": "2026-12-31T01:49:32.796Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/LeavesBeGone-v21.1.1-1.21.1-Fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:49:32.796Z",
+      "version": 236
+    },
     {
       "action": "remove",
       "path": "mods/letmedespawn-fabric-1.21.1-1.26.10.2.jar",
@@ -19646,17 +19637,6 @@
     {
       "action": "profiles",
       "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
       "profiles": [
         "normal",
         "lite"
