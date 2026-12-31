@@ -15751,34 +15751,6 @@
       "updatedAt": "2026-12-11T22:54:04.633Z",
       "by": "GaboDiazL"
     },
-    "config/cobblenav/client-config.json": {
-      "sha1": "8234d49c119a8ce33686f97ee73857b58d1c719e",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/8234d49c119a-client-config.json",
-      "source": "github",
-      "assetId": 834277989,
-      "size": 434,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblenav/server-config.json": {
-      "sha1": "0823cea38e10da954d312ca2b7086fdb3e868d11",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/0823cea38e10-server-config.json",
-      "source": "github",
-      "assetId": 834277991,
-      "size": 1095,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
     "config/cobblesafari/client_settings.json": {
       "sha1": "06f64739681b83664b1f30aa6508848200faa935",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/06f64739681b-client_settings.json",
@@ -16666,11 +16638,25 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 242,
-  "filesUpdatedAt": "2026-12-31T01:50:22.175Z",
+  "filesVersion": 243,
+  "filesUpdatedAt": "2026-12-31T01:50:29.909Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/cobblenav/server-config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:29.909Z",
+      "version": 243
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblenav/client-config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:29.909Z",
+      "version": 243
+    },
     {
       "action": "remove",
       "path": "config/cobblemonraiddens/tier_two.json5",
@@ -19195,28 +19181,6 @@
     {
       "action": "profiles",
       "path": "mods/penchant-0.3.12+mc1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/particular-1.1.2+1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/particlerain-4.0.2+1.21.1-fabric.jar",
       "profiles": [
         "normal",
         "lite"
