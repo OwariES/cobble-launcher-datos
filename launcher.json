@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/enchdesc-fabric-1.21.1-21.1.11.jar": {
-      "sha1": "48c19ec3c55819bb2df4ceef34a7c5caa5e6e699",
-      "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/NBccO5gj/enchdesc-fabric-1.21.1-21.1.11.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "UVtY3ZAC",
-        "version": "21.1.11"
-      },
-      "size": 84229,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/entity_model_features-3.3.12-1.21-fabric.jar": {
       "sha1": "1528d24c0c6577ac23408c661639a0a03a5207f3",
       "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/90RfzkYP/entity_model_features-3.3.12-1.21-fabric.jar",
@@ -17394,11 +17378,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 206,
-  "filesUpdatedAt": "2026-12-31T01:38:59.616Z",
+  "filesVersion": 207,
+  "filesUpdatedAt": "2026-12-31T01:39:06.434Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/enchdesc-fabric-1.21.1-21.1.11.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:39:06.434Z",
+      "version": 207
+    },
     {
       "action": "remove",
       "path": "mods/enhanced_attack_indicator-1.2.0+1.21.jar",
@@ -20146,17 +20137,6 @@
     {
       "action": "profiles",
       "path": "mods/cri-fabric-1.11.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/CraftPresence-2.7.1+1.21.1-fabric.jar",
       "profiles": [
         "normal",
         "lite"
