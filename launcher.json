@@ -17410,11 +17410,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 204,
-  "filesUpdatedAt": "2026-12-31T01:38:48.560Z",
+  "filesVersion": 205,
+  "filesUpdatedAt": "2026-12-31T01:38:56.647Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:38:56.647Z",
+      "version": 205
+    },
     {
       "action": "remove",
       "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
@@ -20170,17 +20177,6 @@
     {
       "action": "profiles",
       "path": "mods/craftingtweaks-fabric-1.21.1-21.1.11.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/counter-fabric-1.8.4-1.9.5.jar",
       "profiles": [
         "normal",
         "lite"
