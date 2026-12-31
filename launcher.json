@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/effortlessbuilding-4.2+1.21.1.jar": {
-      "sha1": "34af0d5e57f771fa9a37e6b1b5e59c38a03afd01",
-      "url": "https://cdn.modrinth.com/data/DYtfQEYj/versions/YxnBXtLv/effortlessbuilding-4.2%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "DYtfQEYj",
-        "version": "4.2"
-      },
-      "size": 958842,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/eggviewer-1.0.31.jar": {
       "sha1": "4da6889b5a95788b7c8fe6125b487bdf5a7527b6",
       "url": "https://cdn.modrinth.com/data/jqQttMRz/versions/DC9Z3U7f/eggviewer-1.0.31.jar",
@@ -17522,11 +17506,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 196,
-  "filesUpdatedAt": "2026-12-31T01:37:35.861Z",
+  "filesVersion": 197,
+  "filesUpdatedAt": "2026-12-31T01:37:43.741Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/effortlessbuilding-4.2+1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:37:43.741Z",
+      "version": 197
+    },
     {
       "action": "remove",
       "path": "mods/dynamiccrosshair-9.11+1.21.1-fabric.jar",
@@ -20314,17 +20305,6 @@
     {
       "action": "profiles",
       "path": "mods/cobblenav-fabric-2.4.4.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/cobblemonraiddens-fabric-0.14.4+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
