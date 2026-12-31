@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/InvMove-0.9.3+1.21.1-Fabric.jar": {
-      "sha1": "87c3fc1519f31e17c6ad27b108a3a3304d52a5f9",
-      "url": "https://cdn.modrinth.com/data/REfW2AEX/versions/nOwgsiRT/InvMove-0.9.3%2B1.21.1-Fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "REfW2AEX",
-        "version": "0.9.3+1.21.1-fabric"
-      },
-      "size": 84035,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/InvMoveCompats-0.5.0+1.21.8-Fabric.jar": {
       "sha1": "4fed449219b19667e358e63c987b0a11841011d9",
       "url": "https://cdn.modrinth.com/data/6IpcGP7T/versions/H6eZczKg/InvMoveCompats-0.5.0%2B1.21.8-Fabric.jar",
@@ -17202,11 +17186,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 220,
-  "filesUpdatedAt": "2026-12-31T01:46:33.462Z",
+  "filesVersion": 221,
+  "filesUpdatedAt": "2026-12-31T01:46:49.854Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/InvMove-0.9.3+1.21.1-Fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:46:49.854Z",
+      "version": 221
+    },
     {
       "action": "remove",
       "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
@@ -19898,17 +19889,6 @@
     {
       "action": "profiles",
       "path": "mods/entity_texture_features-7.2.6-1.21-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/entity_model_features-3.3.12-1.21-fabric.jar",
       "profiles": [
         "normal",
         "lite"
