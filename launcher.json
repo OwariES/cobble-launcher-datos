@@ -16108,11 +16108,116 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 252,
-  "filesUpdatedAt": "2026-12-31T01:51:28.860Z",
+  "filesVersion": 253,
+  "filesUpdatedAt": "2026-12-31T01:51:33.240Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/wondertrade_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/secretbase_pc_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/safari_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/rotomphone_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/randomizer_items_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/misc_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/incubator_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/gts_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/encounter_boost_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/dungeon_spawn_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/dimensional_timer_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/dimensional_restrictions_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/csmusic_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/csboss_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/client_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:33.240Z",
+      "version": 253
+    },
     {
       "action": "remove",
       "path": "config/cobblesafari/wondertrade_settings.json",
@@ -18314,171 +18419,6 @@
     {
       "action": "update",
       "path": "config/cobblesafari/dungeon_spawn_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblesafari/dimensional_timer_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblesafari/dimensional_restrictions_config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblesafari/csmusic_settings.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblesafari/csboss_settings.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblesafari/client_settings.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblenav/server-config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblenav/client-config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/tier_two.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/tier_three.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/tier_six.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/tier_seven.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/tier_one.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/tier_four.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/tier_five.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/generator.json5",
       "profiles": [
         "normal",
         "lite"
