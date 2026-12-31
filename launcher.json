@@ -17378,11 +17378,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 207,
-  "filesUpdatedAt": "2026-12-31T01:39:06.434Z",
+  "filesVersion": 208,
+  "filesUpdatedAt": "2026-12-31T01:39:20.392Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:39:20.392Z",
+      "version": 208
+    },
     {
       "action": "remove",
       "path": "mods/enchdesc-fabric-1.21.1-21.1.11.jar",
@@ -20126,17 +20133,6 @@
     {
       "action": "profiles",
       "path": "mods/DesignerRaid-fabric-4.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/cri-fabric-1.11.0.jar",
       "profiles": [
         "normal",
         "lite"
