@@ -15697,34 +15697,6 @@
       "updatedAt": "2026-12-04T22:41:08.399Z",
       "by": "GaboDiazL"
     },
-    "config/cobbreeding/encryption": {
-      "sha1": "ee0dab38ed213939f90abafff452cc4ae40d88af",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/ee0dab38ed21-encryption",
-      "source": "github",
-      "assetId": 834277733,
-      "size": 24,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobbreeding/main.json": {
-      "sha1": "ba5d0b1b3f51dc2ec332d482cbe1c5001d6f55b4",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/ba5d0b1b3f51-main.json",
-      "source": "github",
-      "assetId": 834277729,
-      "size": 1064,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
     "config/cobblesafari/client_settings.json": {
       "sha1": "06f64739681b83664b1f30aa6508848200faa935",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/06f64739681b-client_settings.json",
@@ -16598,11 +16570,25 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 246,
-  "filesUpdatedAt": "2026-12-31T01:50:46.467Z",
+  "filesVersion": 247,
+  "filesUpdatedAt": "2026-12-31T01:50:52.062Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/cobbreeding/main.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:52.062Z",
+      "version": 247
+    },
+    {
+      "action": "remove",
+      "path": "config/cobbreeding/encryption",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:52.062Z",
+      "version": 247
+    },
     {
       "action": "remove",
       "path": "config/mega_showdown/config.json",
@@ -19107,28 +19093,6 @@
     {
       "action": "add",
       "path": "mods/polymorph-fabric-1.1.0+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/pokemon-fly-transitions-fabric-2.2.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/pokeblocks-1.5.0-1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
