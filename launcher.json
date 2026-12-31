@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/fallingleaves-1.17.1+1.21.1.jar": {
-      "sha1": "5210b4cb359a95c53580b1399f98e51ab0967cc5",
-      "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/Y0zS16Bk/fallingleaves-1.17.1%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "WhbRG4iK",
-        "version": "1.17.1+1.21.1"
-      },
-      "size": 170056,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/fancymenu_fabric_3.9.14_MC_1.21.1.jar": {
       "sha1": "1d0e6f2195e14e22323e7e237013e5cb8e909f54",
       "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/iGLyAyEZ/fancymenu_fabric_3.9.14_MC_1.21.1.jar",
@@ -17298,11 +17282,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 213,
-  "filesUpdatedAt": "2026-12-31T01:41:54.658Z",
+  "filesVersion": 214,
+  "filesUpdatedAt": "2026-12-31T01:42:08.975Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/fallingleaves-1.17.1+1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:42:08.975Z",
+      "version": 214
+    },
     {
       "action": "remove",
       "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
@@ -20022,17 +20013,6 @@
     {
       "action": "profiles",
       "path": "mods/emi_ores-1.3+1.21.1+fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/emi_enchanting-0.1.2+1.21.jar",
       "profiles": [
         "normal",
         "lite"
