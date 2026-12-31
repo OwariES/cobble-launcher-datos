@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-04T22:38:39.861Z",
       "by": "GaboDiazL"
     },
-    "mods/jei-1.21.1-fabric-19.70.0.460.jar": {
-      "sha1": "a537787ebc924148570096c15a80e80ef64d8c50",
-      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/SfKZj4xx/jei-1.21.1-fabric-19.70.0.460.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "u6dRKJwZ",
-        "version": "19.70.0.460"
-      },
-      "size": 4805145,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-04T22:38:39.861Z",
-      "by": "GaboDiazL"
-    },
     "mods/konkrete_fabric_1.9.9_MC_1.21.jar": {
       "sha1": "c521e23a8be17a941f4f95a76feba9df5e3de5d0",
       "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
@@ -17122,11 +17106,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 226,
-  "filesUpdatedAt": "2026-12-31T01:47:58.540Z",
+  "filesVersion": 227,
+  "filesUpdatedAt": "2026-12-31T01:48:28.068Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/jei-1.21.1-fabric-19.70.0.460.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:48:28.068Z",
+      "version": 227
+    },
     {
       "action": "remove",
       "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
@@ -19794,17 +19785,6 @@
     {
       "action": "profiles",
       "path": "mods/ferritecore-7.0.3-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/fancymenu_fabric_3.9.14_MC_1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
