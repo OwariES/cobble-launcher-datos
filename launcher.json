@@ -16318,11 +16318,53 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 250,
-  "filesUpdatedAt": "2026-12-31T01:51:16.445Z",
+  "filesVersion": 251,
+  "filesUpdatedAt": "2026-12-31T01:51:25.191Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/Veinminer/update/veinminer-fabric-2.14.1+1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:25.191Z",
+      "version": 251
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/update/veinminer-client-fabric-2.14.1+1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:25.191Z",
+      "version": 251
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:25.191Z",
+      "version": 251
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/metrics-server.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:25.191Z",
+      "version": 251
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/groups.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:25.191Z",
+      "version": 251
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/blocks.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:25.191Z",
+      "version": 251
+    },
     {
       "action": "remove",
       "path": "config/Veinminer/update/veinminer-fabric-2.14.1+1.21.1.jar",
@@ -18703,72 +18745,6 @@
     {
       "action": "profiles",
       "path": "mods/veinminer-fabric-2.14.1+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/UniLib-1.2.1+1.21.1-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/unchained-fabric-1.8.4-1.7.4.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/tooltipfix-1.1.1-1.20.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/tipsmod-fabric-1.21.1-21.1.3.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/timcore-fabric-1.8.4-1.38.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/swingthrough-1.0.5+1.21.jar",
       "profiles": [
         "normal",
         "lite"
