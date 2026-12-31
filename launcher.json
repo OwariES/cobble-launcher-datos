@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/fancymenu_fabric_3.9.14_MC_1.21.1.jar": {
-      "sha1": "1d0e6f2195e14e22323e7e237013e5cb8e909f54",
-      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/iGLyAyEZ/fancymenu_fabric_3.9.14_MC_1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "Wq5SjeWM",
-        "version": "3.9.14-1.21.1-fabric"
-      },
-      "size": 26277804,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/ferritecore-7.0.3-fabric.jar": {
       "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
@@ -17266,11 +17250,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 216,
-  "filesUpdatedAt": "2026-12-31T01:42:39.088Z",
+  "filesVersion": 217,
+  "filesUpdatedAt": "2026-12-31T01:42:45.747Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/fancymenu_fabric_3.9.14_MC_1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:42:45.747Z",
+      "version": 217
+    },
     {
       "action": "remove",
       "path": "mods/fetzisasiandeco-fabric-1.8.2.1-1.21.1.jar",
@@ -19978,17 +19969,6 @@
     {
       "action": "add",
       "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/EMIProfessions-fabric-1.21.1-1.0.3.jar",
       "profiles": [
         "normal",
         "lite"
