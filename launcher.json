@@ -15935,20 +15935,6 @@
       "updatedAt": "2026-12-11T22:54:04.633Z",
       "by": "GaboDiazL"
     },
-    "config/mega_showdown/config.json": {
-      "sha1": "c7bd33203f8161daeed6d70f51260919f4882f69",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c7bd33203f81-config.json",
-      "source": "github",
-      "assetId": 834278794,
-      "size": 574,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-04T22:42:09.478Z",
-      "by": "GaboDiazL"
-    },
     "config/undergroundmining/blocks.json": {
       "sha1": "e0d81254553ee349e6f3b764ba97cba57b5122f2",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/e0d81254553e-blocks.json",
@@ -16612,11 +16598,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 245,
-  "filesUpdatedAt": "2026-12-31T01:50:42.454Z",
+  "filesVersion": 246,
+  "filesUpdatedAt": "2026-12-31T01:50:46.467Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/mega_showdown/config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:46.467Z",
+      "version": 246
+    },
     {
       "action": "remove",
       "path": "config/COBBLEVERSE - Shaders.txt",
@@ -19136,17 +19129,6 @@
     {
       "action": "add",
       "path": "mods/pokeblocks-1.5.0-1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/placeholder-api-2.4.2+1.21.jar",
       "profiles": [
         "normal",
         "lite"
