@@ -17090,11 +17090,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 228,
-  "filesUpdatedAt": "2026-12-31T01:48:37.811Z",
+  "filesVersion": 229,
+  "filesUpdatedAt": "2026-12-31T01:48:49.948Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/jeed-1.21-2.3.5-fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:48:49.948Z",
+      "version": 229
+    },
     {
       "action": "remove",
       "path": "mods/jeed-1.21-2.3.5-fabric.jar",
@@ -19754,17 +19761,6 @@
     {
       "action": "profiles",
       "path": "mods/fightorflight-fabric-0.11.4.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/fetzisasiandeco-fabric-1.8.2.1-1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
