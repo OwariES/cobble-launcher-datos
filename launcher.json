@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/DesignerRaid-fabric-4.0.jar": {
-      "sha1": "58f8ee296b77375ec306b3aebd8bf0f37457e78a",
-      "url": "https://cdn.modrinth.com/data/jLSX2EbB/versions/a1vn7ozC/DesignerRaid-fabric-4.0.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "jLSX2EbB",
-        "version": "4.0"
-      },
-      "size": 11379,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/dynamiccrosshair-9.11+1.21.1-fabric.jar": {
       "sha1": "bc409ae6b7d845f1f1b974fe8448cda540251d7b",
       "url": "https://cdn.modrinth.com/data/ZcR9weSm/versions/ubTNYZuL/dynamiccrosshair-9.11%2B1.21.1-fabric.jar",
@@ -17586,11 +17570,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 191,
-  "filesUpdatedAt": "2026-12-31T01:37:02.962Z",
+  "filesVersion": 192,
+  "filesUpdatedAt": "2026-12-31T01:37:06.134Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/DesignerRaid-fabric-4.0.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:37:06.134Z",
+      "version": 192
+    },
     {
       "action": "remove",
       "path": "mods/counter-fabric-1.8.4-1.9.5.jar",
@@ -20398,17 +20389,6 @@
     {
       "action": "profiles",
       "path": "mods/cobbled-armour-trims-3.2.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/cobbleballswitch-1.0-SNAPSHOT.jar",
       "profiles": [
         "normal",
         "lite"
