@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/dynamiccrosshair-9.11+1.21.1-fabric.jar": {
-      "sha1": "bc409ae6b7d845f1f1b974fe8448cda540251d7b",
-      "url": "https://cdn.modrinth.com/data/ZcR9weSm/versions/ubTNYZuL/dynamiccrosshair-9.11%2B1.21.1-fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "ZcR9weSm",
-        "version": "9.11+1.21.1-fabric"
-      },
-      "size": 512191,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/effortlessbuilding-4.2+1.21.1.jar": {
       "sha1": "34af0d5e57f771fa9a37e6b1b5e59c38a03afd01",
       "url": "https://cdn.modrinth.com/data/DYtfQEYj/versions/YxnBXtLv/effortlessbuilding-4.2%2B1.21.1.jar",
@@ -17538,11 +17522,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 195,
-  "filesUpdatedAt": "2026-12-31T01:37:30.560Z",
+  "filesVersion": 196,
+  "filesUpdatedAt": "2026-12-31T01:37:35.861Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/dynamiccrosshair-9.11+1.21.1-fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:37:35.861Z",
+      "version": 196
+    },
     {
       "action": "remove",
       "path": "mods/cri-fabric-1.11.0.jar",
@@ -20334,17 +20325,6 @@
     {
       "action": "profiles",
       "path": "mods/cobblemonraiddens-fabric-0.14.4+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
