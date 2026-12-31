@@ -17538,11 +17538,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 194,
-  "filesUpdatedAt": "2026-12-31T01:37:21.408Z",
+  "filesVersion": 195,
+  "filesUpdatedAt": "2026-12-31T01:37:30.560Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cri-fabric-1.11.0.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:37:30.560Z",
+      "version": 195
+    },
     {
       "action": "remove",
       "path": "mods/cri-fabric-1.11.0.jar",
@@ -20338,17 +20345,6 @@
     {
       "action": "profiles",
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/cobblemon-battle-extras-fabric-1.13.47.jar",
       "profiles": [
         "normal",
         "lite"
