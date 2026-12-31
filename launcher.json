@@ -15907,160 +15907,6 @@
       "updatedAt": "2026-12-11T22:54:04.633Z",
       "by": "GaboDiazL"
     },
-    "config/undergroundmining/blocks.json": {
-      "sha1": "e0d81254553ee349e6f3b764ba97cba57b5122f2",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/e0d81254553e-blocks.json",
-      "source": "github",
-      "assetId": 867618447,
-      "size": 9268,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/language/chinese.json": {
-      "sha1": "fee268f5fba0b6d77bee5f01903be805d36c6ddf",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/fee268f5fba0-chinese.json",
-      "source": "github",
-      "assetId": 834278799,
-      "size": 1781,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/language/english.json": {
-      "sha1": "90b42f8ca4007edbd3b7898b3c545c22014d001e",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/90b42f8ca400-english.json",
-      "source": "github",
-      "assetId": 834278795,
-      "size": 1841,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/language/french.json": {
-      "sha1": "c486e344066f22464e7b097a325e96e67dd896aa",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c486e344066f-french.json",
-      "source": "github",
-      "assetId": 834278852,
-      "size": 1990,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/language/german.json": {
-      "sha1": "0a8fb245fd6dc2a8ec9c1b907acb0adeb5007c43",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/0a8fb245fd6d-german.json",
-      "source": "github",
-      "assetId": 834278851,
-      "size": 1980,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/language/japanese.json": {
-      "sha1": "5dbf87e4ebc4b9b18e94025055cc72f8f529ef96",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/5dbf87e4ebc4-japanese.json",
-      "source": "github",
-      "assetId": 834278861,
-      "size": 2135,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/language/portuguese.json": {
-      "sha1": "8fe3efa173390cec2c9022d2f33c05dbbb9dc250",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/8fe3efa17339-portuguese.json",
-      "source": "github",
-      "assetId": 834278855,
-      "size": 2021,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/language/spanish.json": {
-      "sha1": "0e336954e56aa06eaa2c6e9cfcf644a37364c310",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/0e336954e56a-spanish.json",
-      "source": "github",
-      "assetId": 834278900,
-      "size": 1997,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/loot.json": {
-      "sha1": "c739fcb4fe9bcb5295a3a7a5a718efcb06f13544",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c739fcb4fe9b-loot.json",
-      "source": "github",
-      "assetId": 867618501,
-      "size": 23902,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/pokemon.json": {
-      "sha1": "3a4b9edf6c196084f43c8a6a3071d3bd41572a0e",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/3a4b9edf6c19-pokemon.json",
-      "source": "github",
-      "assetId": 834278905,
-      "size": 9249,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/undergroundmining/settings.json": {
-      "sha1": "ec1c4d7456c5162c657c6e89a6cbc342eb756a82",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/ec1c4d7456c5-settings.json",
-      "source": "github",
-      "assetId": 867618505,
-      "size": 2042,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
     "resourcepacks/JigglyRadio.zip": {
       "sha1": "a2afd8ba31b89d46feb30919808155783821119a",
       "url": "https://cdn.modrinth.com/data/YLcccJCk/versions/tcx4Tjc6/JigglyRadio1.4.zip",
@@ -16556,11 +16402,88 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 248,
-  "filesUpdatedAt": "2026-12-31T01:50:57.193Z",
+  "filesVersion": 249,
+  "filesUpdatedAt": "2026-12-31T01:51:01.931Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/pokemon.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/loot.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/language/spanish.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/language/portuguese.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/language/japanese.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/language/german.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/language/french.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/language/english.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/language/chinese.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
+    {
+      "action": "remove",
+      "path": "config/undergroundmining/blocks.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:01.931Z",
+      "version": 249
+    },
     {
       "action": "remove",
       "path": "config/penchant/client.toml",
@@ -18954,127 +18877,6 @@
     {
       "action": "profiles",
       "path": "mods/sodium-shadowy-path-blocks-fabric-4.1.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/sodium-extra-fabric-0.9.5+mc1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/skinrestorer-2.11.1+1.21-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/rustlingspots-fabric-6.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/reeses-sodium-options-fabric-2.2.4+mc1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/prickle-fabric-1.21.1-21.1.11.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
       "profiles": [
         "normal",
         "lite"
