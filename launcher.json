@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/eggviewer-1.0.31.jar": {
-      "sha1": "4da6889b5a95788b7c8fe6125b487bdf5a7527b6",
-      "url": "https://cdn.modrinth.com/data/jqQttMRz/versions/DC9Z3U7f/eggviewer-1.0.31.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "jqQttMRz",
-        "version": "1.0.31"
-      },
-      "size": 558775,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/emi_ores-1.3+1.21.1+fabric.jar": {
       "sha1": "9508f7e3f8a523dcb7325e8c9e2b442ef508bf84",
       "url": "https://cdn.modrinth.com/data/sG4TqDb8/versions/HpfyBzQQ/emi_ores-1.3%2B1.21.1%2Bfabric.jar",
@@ -17490,11 +17474,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 198,
-  "filesUpdatedAt": "2026-12-31T01:37:53.581Z",
+  "filesVersion": 199,
+  "filesUpdatedAt": "2026-12-31T01:37:58.654Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/eggviewer-1.0.31.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:37:58.654Z",
+      "version": 199
+    },
     {
       "action": "remove",
       "path": "mods/emi_enchanting-0.1.2+1.21.jar",
@@ -20274,17 +20265,6 @@
     {
       "action": "profiles",
       "path": "mods/cobblesafari-fabric-1.21.1-0.4.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/cobblesafari_raiddencompat-fabric-1.21.1-0.2.0.jar",
       "profiles": [
         "normal",
         "lite"
