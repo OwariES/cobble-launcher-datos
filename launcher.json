@@ -16316,97 +16316,55 @@
       "activate": true,
       "updatedAt": "2026-12-04T22:43:40.646Z",
       "by": "GaboDiazL"
-    },
-    "config/Veinminer/blocks.json": {
-      "sha1": "97d170e1550eee4afc0af065b78cda302a97674c",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/97d170e1550e-blocks.json",
-      "source": "github",
-      "assetId": 867618392,
-      "size": 2,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/Veinminer/groups.json": {
-      "sha1": "b8d5f5a7c92d94dc2f030a485d6371b7b3311300",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/b8d5f5a7c92d-groups.json",
-      "source": "github",
-      "assetId": 867618408,
-      "size": 613,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/Veinminer/metrics-server.json": {
-      "sha1": "2a4bf0946c7ee9e670ace59aa643607630195751",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/2a4bf0946c7e-metrics-server.json",
-      "source": "github",
-      "assetId": 867618394,
-      "size": 65,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/Veinminer/settings.json": {
-      "sha1": "43fe52a692e4e003f325c10a6df9afa628f6bf3c",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/43fe52a692e4-settings.json",
-      "source": "github",
-      "assetId": 867618393,
-      "size": 1129,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/Veinminer/update/veinminer-client-fabric-2.14.1+1.21.1.jar": {
-      "sha1": "668ffcb5fdfa219d09fe7de374b12e109199eda7",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/668ffcb5fdfa-veinminer-client-fabric-2.14.1_1.21.1.jar",
-      "source": "github",
-      "assetId": 867618433,
-      "size": 269254,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
-    },
-    "config/Veinminer/update/veinminer-fabric-2.14.1+1.21.1.jar": {
-      "sha1": "494c3be5564ae7f147fd97ffcc06df248f469887",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/494c3be5564a-veinminer-fabric-2.14.1_1.21.1.jar",
-      "source": "github",
-      "assetId": 867618436,
-      "size": 1300728,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:46.833Z",
-      "by": "GaboDiazL"
     }
   },
-  "filesVersion": 249,
-  "filesUpdatedAt": "2026-12-31T01:51:01.931Z",
+  "filesVersion": 250,
+  "filesUpdatedAt": "2026-12-31T01:51:16.445Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/Veinminer/update/veinminer-fabric-2.14.1+1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:16.445Z",
+      "version": 250
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/update/veinminer-client-fabric-2.14.1+1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:16.445Z",
+      "version": 250
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:16.445Z",
+      "version": 250
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/metrics-server.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:16.445Z",
+      "version": 250
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/groups.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:16.445Z",
+      "version": 250
+    },
+    {
+      "action": "remove",
+      "path": "config/Veinminer/blocks.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:16.445Z",
+      "version": 250
+    },
     {
       "action": "remove",
       "path": "config/undergroundmining/settings.json",
@@ -18811,72 +18769,6 @@
     {
       "action": "profiles",
       "path": "mods/swingthrough-1.0.5+1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/stendhal-1.4.1-1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/sophisticatedstorage-1.21.1-1.3.7.9.139.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/sophisticatedbackpacks-1.21.1-3.23.4.3.106.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/softimprints-fabric-1.21.1-2.8.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/sodium-shadowy-path-blocks-fabric-4.1.0.jar",
       "profiles": [
         "normal",
         "lite"
