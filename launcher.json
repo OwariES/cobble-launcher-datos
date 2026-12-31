@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/jeed-1.21-2.3.5-fabric.jar": {
-      "sha1": "af288e8e418ea4c866325b4ac64b269ac3ff033a",
-      "url": "https://cdn.modrinth.com/data/EO27GKs1/versions/marVXS5n/jeed-1.21-2.3.5-fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "EO27GKs1",
-        "version": "1.21-2.3.5"
-      },
-      "size": 165632,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-04T22:38:39.861Z",
-      "by": "GaboDiazL"
-    },
     "mods/konkrete_fabric_1.9.9_MC_1.21.jar": {
       "sha1": "c521e23a8be17a941f4f95a76feba9df5e3de5d0",
       "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
@@ -17106,11 +17090,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 227,
-  "filesUpdatedAt": "2026-12-31T01:48:28.068Z",
+  "filesVersion": 228,
+  "filesUpdatedAt": "2026-12-31T01:48:37.811Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/jeed-1.21-2.3.5-fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:48:37.811Z",
+      "version": 228
+    },
     {
       "action": "remove",
       "path": "mods/jei-1.21.1-fabric-19.70.0.460.jar",
@@ -19774,17 +19765,6 @@
     {
       "action": "profiles",
       "path": "mods/fetzisasiandeco-fabric-1.8.2.1-1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/ferritecore-7.0.3-fabric.jar",
       "profiles": [
         "normal",
         "lite"
