@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/krypton-0.2.8.jar": {
-      "sha1": "73e792eb5f120787becda4b87b6ff18b26caea50",
-      "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/Acz3ttTp/krypton-0.2.8.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "fQEb0iXm",
-        "version": "0.2.8"
-      },
-      "size": 161045,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/lambdynamiclights-4.8.11+1.21.1.jar": {
       "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
       "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar",
@@ -17090,11 +17074,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 229,
-  "filesUpdatedAt": "2026-12-31T01:48:49.948Z",
+  "filesVersion": 230,
+  "filesUpdatedAt": "2026-12-31T01:48:56.357Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/krypton-0.2.8.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:48:56.357Z",
+      "version": 230
+    },
     {
       "action": "remove",
       "path": "mods/jeed-1.21-2.3.5-fabric.jar",
@@ -19750,17 +19741,6 @@
     {
       "action": "profiles",
       "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/fightorflight-fabric-0.11.4.jar",
       "profiles": [
         "normal",
         "lite"
