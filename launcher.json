@@ -15697,216 +15697,6 @@
       "updatedAt": "2026-12-04T22:41:08.399Z",
       "by": "GaboDiazL"
     },
-    "config/cobblesafari/client_settings.json": {
-      "sha1": "06f64739681b83664b1f30aa6508848200faa935",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/06f64739681b-client_settings.json",
-      "source": "github",
-      "assetId": 834278002,
-      "size": 338,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/csboss_settings.json": {
-      "sha1": "520fee2353c6d3b03e71b8da3e167732c59639e7",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/520fee2353c6-csboss_settings.json",
-      "source": "github",
-      "assetId": 834278030,
-      "size": 491,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/csmusic_settings.json": {
-      "sha1": "7a19e1f849df42575e1e6b74321d805bf26d1b94",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/7a19e1f849df-csmusic_settings.json",
-      "source": "github",
-      "assetId": 834278028,
-      "size": 143,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/dimensional_restrictions_config.json": {
-      "sha1": "1337367f4f08e6ccde2f5fe0d34a6e096c3000eb",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/1337367f4f08-dimensional_restrictions_config.json",
-      "source": "github",
-      "assetId": 834278043,
-      "size": 5493,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/dimensional_timer_config.json": {
-      "sha1": "1165101ce84ac2e8fd0d5a715ed424e7c2a4088c",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/1165101ce84a-dimensional_timer_config.json",
-      "source": "github",
-      "assetId": 834278046,
-      "size": 1933,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/dungeon_spawn_config.json": {
-      "sha1": "31f723972bc74a5366f0baeb350f8189ce1252f6",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/31f723972bc7-dungeon_spawn_config.json",
-      "source": "github",
-      "assetId": 867615984,
-      "size": 2121,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/encounter_boost_config.json": {
-      "sha1": "f2fde4bbe886ec53942c74f2846951d6375a7f1d",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/f2fde4bbe886-encounter_boost_config.json",
-      "source": "github",
-      "assetId": 834278099,
-      "size": 2889,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/gts_settings.json": {
-      "sha1": "cda2888fc290ebd060fec07f8a0082312e5db342",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/cda2888fc290-gts_settings.json",
-      "source": "github",
-      "assetId": 834278104,
-      "size": 228,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/incubator_config.json": {
-      "sha1": "50c5d3acd4aa0c3bb2c110fe2a88bc219f962e38",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/50c5d3acd4aa-incubator_config.json",
-      "source": "github",
-      "assetId": 834278106,
-      "size": 154,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/misc_config.json": {
-      "sha1": "1503b3cb2cc7246b8b0ce570ed36d3b852e75758",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/1503b3cb2cc7-misc_config.json",
-      "source": "github",
-      "assetId": 834278136,
-      "size": 2349,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/randomizer_items_config.json": {
-      "sha1": "da5804a76bd6a42ceae8ac591f87c0167f6341e2",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/da5804a76bd6-randomizer_items_config.json",
-      "source": "github",
-      "assetId": 834278140,
-      "size": 2848,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/rotomphone_config.json": {
-      "sha1": "65998bf6c3f6788270236869f110997ab07e8d5b",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/65998bf6c3f6-rotomphone_config.json",
-      "source": "github",
-      "assetId": 867615996,
-      "size": 875,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/safari_config.json": {
-      "sha1": "ae63008205905f525d480930cbaf90a1272ca4f4",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/ae6300820590-safari_config.json",
-      "source": "github",
-      "assetId": 834278153,
-      "size": 827,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/secretbase_pc_config.json": {
-      "sha1": "5e709c71a8394979f5063c3f783941c3e1c911ae",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/5e709c71a839-secretbase_pc_config.json",
-      "source": "github",
-      "assetId": 834278185,
-      "size": 3862,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblesafari/wondertrade_settings.json": {
-      "sha1": "13aa2c0624cb8f0300d834d09460ad8eddb01408",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/13aa2c0624cb-wondertrade_settings.json",
-      "source": "github",
-      "assetId": 834278193,
-      "size": 465,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
     "resourcepacks/JigglyRadio.zip": {
       "sha1": "a2afd8ba31b89d46feb30919808155783821119a",
       "url": "https://cdn.modrinth.com/data/YLcccJCk/versions/tcx4Tjc6/JigglyRadio1.4.zip",
@@ -16318,11 +16108,116 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 251,
-  "filesUpdatedAt": "2026-12-31T01:51:25.191Z",
+  "filesVersion": 252,
+  "filesUpdatedAt": "2026-12-31T01:51:28.860Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/wondertrade_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/secretbase_pc_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/safari_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/rotomphone_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/randomizer_items_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/misc_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/incubator_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/gts_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/encounter_boost_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/dungeon_spawn_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/dimensional_timer_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/dimensional_restrictions_config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/csmusic_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/csboss_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblesafari/client_settings.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:51:28.860Z",
+      "version": 252
+    },
     {
       "action": "remove",
       "path": "config/Veinminer/update/veinminer-fabric-2.14.1+1.21.1.jar",
@@ -18591,167 +18486,6 @@
       "by": "GaboDiazL",
       "date": "2026-12-11T22:54:04.633Z",
       "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/conditions.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "update",
-      "path": "config/cobblemonraiddens/common.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/client.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemonraiddens/blacklist.json5",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemon_battle_tower/tasks.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemon_battle_tower/skins/README.txt",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemon_battle_tower/itemusage.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemon_battle_tower/config.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemon_battle_tower/bp_shop_items.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemon_battle_tower/bp_per_floor.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "profiles",
-      "path": "config/cobblemon_battle_tower/bp_boss_mode.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "add",
-      "path": "config/cobblemon/main.json",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:54:04.633Z",
-      "version": 49
-    },
-    {
-      "action": "remove",
-      "path": "config/cobblemon/main.json",
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:53:23.302Z",
-      "version": 48
-    },
-    {
-      "action": "profiles",
-      "path": "mods/visuality-0.7.7+1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/veinminer-fabric-2.14.1+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
     }
   ],
   "team": {
