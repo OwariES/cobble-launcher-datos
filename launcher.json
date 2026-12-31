@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/fightorflight-fabric-0.11.4.jar": {
-      "sha1": "e59e675601ebc7e03bb70832adf3571ed057c601",
-      "url": "https://cdn.modrinth.com/data/cTdIg5HZ/versions/5naP3DEQ/fightorflight-fabric-0.11.4.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "cTdIg5HZ",
-        "version": "0.11.4F"
-      },
-      "size": 1583537,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar": {
       "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
       "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
@@ -17250,11 +17234,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 217,
-  "filesUpdatedAt": "2026-12-31T01:42:45.747Z",
+  "filesVersion": 218,
+  "filesUpdatedAt": "2026-12-31T01:43:21.703Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/fightorflight-fabric-0.11.4.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:43:21.703Z",
+      "version": 218
+    },
     {
       "action": "remove",
       "path": "mods/fancymenu_fabric_3.9.14_MC_1.21.1.jar",
@@ -19958,17 +19949,6 @@
     {
       "action": "profiles",
       "path": "mods/enchdesc-fabric-1.21.1-21.1.11.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
       "profiles": [
         "normal",
         "lite"
