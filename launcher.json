@@ -17170,11 +17170,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 222,
-  "filesUpdatedAt": "2026-12-31T01:46:59.379Z",
+  "filesVersion": 223,
+  "filesUpdatedAt": "2026-12-31T01:47:06.238Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:47:06.238Z",
+      "version": 223
+    },
     {
       "action": "remove",
       "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
@@ -19858,17 +19865,6 @@
     {
       "action": "profiles",
       "path": "mods/fabric-api-0.116.17+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/entityculling-fabric-1.11.3-mc1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
