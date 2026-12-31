@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/lithium-fabric-0.15.4+mc1.21.1.jar": {
-      "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63",
-      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "gvQqBUqZ",
-        "version": "mc1.21.1-0.15.4-fabric"
-      },
-      "size": 797454,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
       "sha1": "40882ebeeed8116d4de7f824f2f86394dbaa09ab",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/40882ebeeed8-addedMods.md",
@@ -16962,11 +16946,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 238,
-  "filesUpdatedAt": "2026-12-31T01:49:47.563Z",
+  "filesVersion": 239,
+  "filesUpdatedAt": "2026-12-31T01:49:52.206Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:49:52.206Z",
+      "version": 239
+    },
     {
       "action": "remove",
       "path": "mods/letsdo-furniture-fabric-1.1.11.jar",
@@ -19586,17 +19577,6 @@
     {
       "action": "profiles",
       "path": "mods/language-reload-1.7.6+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
