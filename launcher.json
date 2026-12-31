@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/letsdo-furniture-fabric-1.1.11.jar": {
-      "sha1": "4bbdbcbb17099ba14db792869c1073c0349455d8",
-      "url": "https://cdn.modrinth.com/data/3JQDJrYW/versions/vDVlzKtd/letsdo-furniture-fabric-1.1.11.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "3JQDJrYW",
-        "version": "1.1.11"
-      },
-      "size": 4355244,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/lithium-fabric-0.15.4+mc1.21.1.jar": {
       "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63",
       "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
@@ -16978,11 +16962,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 237,
-  "filesUpdatedAt": "2026-12-31T01:49:41.631Z",
+  "filesVersion": 238,
+  "filesUpdatedAt": "2026-12-31T01:49:47.563Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/letsdo-furniture-fabric-1.1.11.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:49:47.563Z",
+      "version": 238
+    },
     {
       "action": "remove",
       "path": "mods/letsdo-foundation-fabric-1.1.0.jar",
@@ -19606,17 +19597,6 @@
     {
       "action": "profiles",
       "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/krypton-0.2.8.jar",
       "profiles": [
         "normal",
         "lite"
