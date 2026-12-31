@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/language-reload-1.7.6+1.21.1.jar": {
-      "sha1": "95c1266f43e330d4848dcf2e11a6be98a8990ce5",
-      "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/lLMGPiZe/language-reload-1.7.6%2B1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "uLbm7CG6",
-        "version": "1.7.6+1.21.1"
-      },
-      "size": 75091,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/letmedespawn-fabric-1.21.1-1.26.10.2.jar": {
       "sha1": "88009c8a7c7b79a69c670fd11805d83806b39894",
       "url": "https://cdn.modrinth.com/data/vE2FN5qn/versions/tLz89d0l/letmedespawn-fabric-1.21.1-1.26.10.2.jar",
@@ -17058,11 +17042,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 232,
-  "filesUpdatedAt": "2026-12-31T01:49:08.491Z",
+  "filesVersion": 233,
+  "filesUpdatedAt": "2026-12-31T01:49:14.410Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/language-reload-1.7.6+1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:49:14.410Z",
+      "version": 233
+    },
     {
       "action": "remove",
       "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
@@ -19706,17 +19697,6 @@
     {
       "action": "profiles",
       "path": "mods/InvMoveCompats-0.5.0+1.21.8-Fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/InvMove-0.9.3+1.21.1-Fabric.jar",
       "profiles": [
         "normal",
         "lite"
