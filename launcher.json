@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "settings": {
-    "serverName": "BiteMon",
-    "tagline": "",
+    "serverName": "Bitemon",
+    "tagline": "Bienvenidos todos al server mas bkn!",
     "serverAddress": "bitemon.holy.gg",
     "mcVersion": "1.21.1",
     "loader": "fabric",
@@ -10,11 +10,11 @@
     "javaVersion": 21,
     "recommendedRamMb": 6144,
     "liteRamMb": 3072,
-    "accent": "#FF8A3D",
-    "background": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/284ae841af92d9d3.png",
+    "accent": "#FFB547",
+    "background": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/92f7e178eff93326.png",
     "discord": "",
     "website": "",
-    "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
+    "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/1d384d174ac73edf.png"
   },
   "files": {
     "shaderpacks/COBBLEVERSE - Shaders/addedMods.md": {
