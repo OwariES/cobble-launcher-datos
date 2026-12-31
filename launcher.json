@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/counter-fabric-1.8.4-1.9.5.jar": {
-      "sha1": "5905ec15bdd7dd918ac83dc4ef0e11a504218daa",
-      "url": "https://cdn.modrinth.com/data/rj8uLYP4/versions/nKXRHvUu/counter-fabric-1.8.4-1.9.5.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "rj8uLYP4",
-        "version": "1.8.4-fabric-1.9.5"
-      },
-      "size": 167321,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/craftingtweaks-fabric-1.21.1-21.1.11.jar": {
       "sha1": "b428e5e64e16a671b7f620accffdf47b64375b92",
       "url": "https://cdn.modrinth.com/data/DMu0oBKf/versions/U9eZqQPe/craftingtweaks-fabric-1.21.1-21.1.11.jar",
@@ -17618,11 +17602,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 188,
-  "filesUpdatedAt": "2026-12-30T22:36:33.510Z",
+  "filesVersion": 189,
+  "filesUpdatedAt": "2026-12-31T01:36:49.798Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/counter-fabric-1.8.4-1.9.5.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:36:49.798Z",
+      "version": 189
+    },
     {
       "action": "remove",
       "path": "mods/CraftPresence-2.7.1+1.21.1-fabric.jar",
@@ -20442,17 +20433,6 @@
     {
       "action": "profiles",
       "path": "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/cloth-config-15.0.140-fabric.jar",
       "profiles": [
         "normal",
         "lite"
