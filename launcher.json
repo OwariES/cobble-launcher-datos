@@ -15751,104 +15751,6 @@
       "updatedAt": "2026-12-11T22:54:04.633Z",
       "by": "GaboDiazL"
     },
-    "config/cobblemon_battle_tower/bp_boss_mode.json": {
-      "sha1": "78c71aeafed3f12e4e00de35399cf1c6b5db6060",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/78c71aeafed3-bp_boss_mode.json",
-      "source": "github",
-      "assetId": 834277732,
-      "size": 432,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblemon_battle_tower/bp_per_floor.json": {
-      "sha1": "78c71aeafed3f12e4e00de35399cf1c6b5db6060",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/78c71aeafed3-bp_boss_mode.json",
-      "source": "github",
-      "assetId": 834277732,
-      "size": 432,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblemon_battle_tower/bp_shop_items.json": {
-      "sha1": "387779f3a41861b9f9d96cb236bdf73a535ffe32",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/387779f3a418-bp_shop_items.json",
-      "source": "github",
-      "assetId": 834277770,
-      "size": 13968,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblemon_battle_tower/config.json": {
-      "sha1": "79f59bc22dc09a896e36c82436207b7c8fa23195",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/79f59bc22dc0-config.json",
-      "source": "github",
-      "assetId": 834277772,
-      "size": 369,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblemon_battle_tower/itemusage.json": {
-      "sha1": "906c4333b2dc3e737ff44428f0afe6db0a8b062b",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/906c4333b2dc-itemusage.json",
-      "source": "github",
-      "assetId": 834277771,
-      "size": 347,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblemon_battle_tower/skins/README.txt": {
-      "sha1": "38253f2df244a70186409a672aeaa4d248965b0b",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/38253f2df244-README.txt",
-      "source": "github",
-      "assetId": 834277776,
-      "size": 477,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
-    "config/cobblemon_battle_tower/tasks.json": {
-      "sha1": "bd8aeeb90dd6f8ba2e992b6ae8c2db60db27a5bf",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/bd8aeeb90dd6-tasks.json",
-      "source": "github",
-      "assetId": 834277820,
-      "size": 9574,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-11T22:54:04.633Z",
-      "by": "GaboDiazL"
-    },
     "config/cobblemonraiddens/blacklist.json5": {
       "sha1": "c1668b9266d4c66dd92f83464a8f66b4bb9131b2",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/c1668b9266d4-blacklist.json5",
@@ -16946,11 +16848,60 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 239,
-  "filesUpdatedAt": "2026-12-31T01:49:52.206Z",
+  "filesVersion": 240,
+  "filesUpdatedAt": "2026-12-31T01:50:09.529Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/cobblemon_battle_tower/tasks.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:09.529Z",
+      "version": 240
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblemon_battle_tower/skins/README.txt",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:09.529Z",
+      "version": 240
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblemon_battle_tower/itemusage.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:09.529Z",
+      "version": 240
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblemon_battle_tower/config.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:09.529Z",
+      "version": 240
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblemon_battle_tower/bp_shop_items.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:09.529Z",
+      "version": 240
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblemon_battle_tower/bp_per_floor.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:09.529Z",
+      "version": 240
+    },
+    {
+      "action": "remove",
+      "path": "config/cobblemon_battle_tower/bp_boss_mode.json",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:09.529Z",
+      "version": 240
+    },
     {
       "action": "remove",
       "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
@@ -19500,83 +19451,6 @@
     {
       "action": "profiles",
       "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/lootr-fabric-1.21.1-1.11.38.127.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/letsdo-furniture-fabric-1.1.11.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/letsdo-foundation-fabric-1.1.0.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/letmedespawn-fabric-1.21.1-1.26.10.2.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/LeavesBeGone-v21.1.1-1.21.1-Fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/language-reload-1.7.6+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
