@@ -17281,22 +17281,6 @@
       "updatedAt": "2026-12-04T22:43:40.646Z",
       "by": "GaboDiazL"
     },
-    "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar": {
-      "sha1": "9be2a237e27f20d2d00f0036a8be53d7d66c5df5",
-      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/daqt5qcK/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "pZ2wrerK",
-        "version": "2.4.12+1.21.1-fabric"
-      },
-      "size": 863362,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/LeavesBeGone-v21.1.1-1.21.1-Fabric.jar": {
       "sha1": "b0f60368cb0e06dc4b0b4d465a6f04b1ec421c18",
       "url": "https://cdn.modrinth.com/data/AVq17PqV/versions/hYZEEekT/LeavesBeGone-v21.1.1-1.21.1-Fabric.jar",
@@ -17426,11 +17410,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 203,
-  "filesUpdatedAt": "2026-12-31T01:38:41.782Z",
+  "filesVersion": 204,
+  "filesUpdatedAt": "2026-12-31T01:38:48.560Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:38:48.560Z",
+      "version": 204
+    },
     {
       "action": "remove",
       "path": "mods/EMIProfessions-fabric-1.21.1-1.0.3.jar",
@@ -20190,17 +20181,6 @@
     {
       "action": "profiles",
       "path": "mods/counter-fabric-1.8.4-1.9.5.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "add",
-      "path": "mods/coroutil-fabric-1.21.1-1.3.8.jar",
       "profiles": [
         "normal",
         "lite"
