@@ -15667,19 +15667,6 @@
       "updatedAt": "2026-12-04T22:41:08.399Z",
       "by": "GaboDiazL"
     },
-    "config/COBBLEVERSE - Shaders (High Quality).txt": {
-      "sha1": "9fbc53856a2b9986c3369514a8cd486f65d823a5",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/9fbc53856a2b-COBBLEVERSE_-_Shaders_High_Quality_.txt",
-      "source": "github",
-      "assetId": 834275495,
-      "size": 1721,
-      "profiles": [
-        "normal"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-04T22:41:08.399Z",
-      "by": "GaboDiazL"
-    },
     "config/COBBLEVERSE - Shaders.txt": {
       "sha1": "2a08bc26b387c1975eec2842aff4f803c7cc2257",
       "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/2a08bc26b387-COBBLEVERSE_-_Shaders.txt",
@@ -16638,11 +16625,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 243,
-  "filesUpdatedAt": "2026-12-31T01:50:29.909Z",
+  "filesVersion": 244,
+  "filesUpdatedAt": "2026-12-31T01:50:35.889Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/COBBLEVERSE - Shaders (High Quality).txt",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:35.889Z",
+      "version": 244
+    },
     {
       "action": "remove",
       "path": "config/cobblenav/server-config.json",
@@ -19170,17 +19164,6 @@
     {
       "action": "profiles",
       "path": "mods/pickaxeminigame-2.1.5.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/penchant-0.3.12+mc1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
