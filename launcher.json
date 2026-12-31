@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/EMIProfessions-fabric-1.21.1-1.0.3.jar": {
-      "sha1": "26ab09c2a5d21a7ffb220d31b77b403eafc05dab",
-      "url": "https://cdn.modrinth.com/data/LGVihYcz/versions/XToYnTFA/EMIProfessions-fabric-1.21.1-1.0.3.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "LGVihYcz",
-        "version": "1.0.3"
-      },
-      "size": 23809,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/enchdesc-fabric-1.21.1-21.1.11.jar": {
       "sha1": "48c19ec3c55819bb2df4ceef34a7c5caa5e6e699",
       "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/NBccO5gj/enchdesc-fabric-1.21.1-21.1.11.jar",
@@ -17442,11 +17426,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 202,
-  "filesUpdatedAt": "2026-12-31T01:38:36.143Z",
+  "filesVersion": 203,
+  "filesUpdatedAt": "2026-12-31T01:38:41.782Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/EMIProfessions-fabric-1.21.1-1.0.3.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:38:41.782Z",
+      "version": 203
+    },
     {
       "action": "remove",
       "path": "mods/emi-1.1.24+1.21.1+fabric.jar",
@@ -20210,17 +20201,6 @@
     {
       "action": "add",
       "path": "mods/coroutil-fabric-1.21.1-1.3.8.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/continuity-3.0.0+1.21.jar",
       "profiles": [
         "normal",
         "lite"
