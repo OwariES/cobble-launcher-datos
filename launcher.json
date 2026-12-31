@@ -33,22 +33,6 @@
       "updatedAt": "2026-12-11T22:50:45.770Z",
       "by": "GaboDiazL"
     },
-    "mods/entity_texture_features-7.2.6-1.21-fabric.jar": {
-      "sha1": "1ec5508fe8252234bf175c1dc48f099530d687d3",
-      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/LNZeTHJf/entity_texture_features-7.2.6-1.21-fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "BVzZfTc1",
-        "version": "7.2.6-fabric-1.21"
-      },
-      "size": 800215,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/entityculling-fabric-1.11.3-mc1.21.1.jar": {
       "sha1": "5a65a3944e32cc57b73b0f208d15d16fe9df4ed1",
       "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/yllJFBpU/entityculling-fabric-1.11.3-mc1.21.1.jar",
@@ -17378,11 +17362,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 208,
-  "filesUpdatedAt": "2026-12-31T01:39:20.392Z",
+  "filesVersion": 209,
+  "filesUpdatedAt": "2026-12-31T01:39:43.053Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/entity_texture_features-7.2.6-1.21-fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:39:43.053Z",
+      "version": 209
+    },
     {
       "action": "remove",
       "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
@@ -20122,17 +20113,6 @@
     {
       "action": "profiles",
       "path": "mods/dynamiccrosshair-9.11+1.21.1-fabric.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/DesignerRaid-fabric-4.0.jar",
       "profiles": [
         "normal",
         "lite"
