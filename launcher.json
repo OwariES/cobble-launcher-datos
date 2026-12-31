@@ -15667,19 +15667,6 @@
       "updatedAt": "2026-12-04T22:41:08.399Z",
       "by": "GaboDiazL"
     },
-    "config/COBBLEVERSE - Shaders.txt": {
-      "sha1": "2a08bc26b387c1975eec2842aff4f803c7cc2257",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/2a08bc26b387-COBBLEVERSE_-_Shaders.txt",
-      "source": "github",
-      "assetId": 834275496,
-      "size": 1765,
-      "profiles": [
-        "normal"
-      ],
-      "keep": true,
-      "updatedAt": "2026-12-04T22:41:08.399Z",
-      "by": "GaboDiazL"
-    },
     "shaderpacks/ComplementaryReimagined_r5.9.3.zip": {
       "sha1": "838139b54cddb56b2e83cd260d8efd960ac536d6",
       "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
@@ -16625,11 +16612,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 244,
-  "filesUpdatedAt": "2026-12-31T01:50:35.889Z",
+  "filesVersion": 245,
+  "filesUpdatedAt": "2026-12-31T01:50:42.454Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "config/COBBLEVERSE - Shaders.txt",
+      "by": "OwariES",
+      "date": "2026-12-31T01:50:42.454Z",
+      "version": 245
+    },
     {
       "action": "remove",
       "path": "config/COBBLEVERSE - Shaders (High Quality).txt",
@@ -19153,17 +19147,6 @@
     {
       "action": "profiles",
       "path": "mods/placeholder-api-2.4.2+1.21.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/pickaxeminigame-2.1.5.jar",
       "profiles": [
         "normal",
         "lite"
