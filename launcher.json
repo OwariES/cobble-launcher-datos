@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/emi_ores-1.3+1.21.1+fabric.jar": {
-      "sha1": "9508f7e3f8a523dcb7325e8c9e2b442ef508bf84",
-      "url": "https://cdn.modrinth.com/data/sG4TqDb8/versions/HpfyBzQQ/emi_ores-1.3%2B1.21.1%2Bfabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "sG4TqDb8",
-        "version": "1.3+1.21.1+fabric"
-      },
-      "size": 114612,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/emi-1.1.24+1.21.1+fabric.jar": {
       "sha1": "6abcf2a10a629e401bff73a8fd1ad328a72b1482",
       "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/on5GT1qh/emi-1.1.24%2B1.21.1%2Bfabric.jar",
@@ -17474,11 +17458,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 199,
-  "filesUpdatedAt": "2026-12-31T01:37:58.654Z",
+  "filesVersion": 200,
+  "filesUpdatedAt": "2026-12-31T01:38:13.453Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/emi_ores-1.3+1.21.1+fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:38:13.453Z",
+      "version": 200
+    },
     {
       "action": "remove",
       "path": "mods/eggviewer-1.0.31.jar",
@@ -20254,17 +20245,6 @@
     {
       "action": "profiles",
       "path": "mods/Cobbreeding-fabric-2.4.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/cobblesafari-fabric-1.21.1-0.4.1.jar",
       "profiles": [
         "normal",
         "lite"
