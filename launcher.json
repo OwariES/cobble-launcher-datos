@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/konkrete_fabric_1.9.9_MC_1.21.jar": {
-      "sha1": "c521e23a8be17a941f4f95a76feba9df5e3de5d0",
-      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "J81TRJWm",
-        "version": "1.9.9-1.21-fabric"
-      },
-      "size": 786695,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/lambdynamiclights-4.8.11+1.21.1.jar": {
       "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
       "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar",
@@ -17074,11 +17058,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 230,
-  "filesUpdatedAt": "2026-12-31T01:48:56.357Z",
+  "filesVersion": 231,
+  "filesUpdatedAt": "2026-12-31T01:49:00.602Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:49:00.602Z",
+      "version": 231
+    },
     {
       "action": "remove",
       "path": "mods/krypton-0.2.8.jar",
@@ -19730,17 +19721,6 @@
     {
       "action": "profiles",
       "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
       "profiles": [
         "normal",
         "lite"
