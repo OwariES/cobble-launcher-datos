@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar": {
-      "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5",
-      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "YL57xq9U",
-        "version": "1.8.14-beta.1+1.21.1-fabric"
-      },
-      "size": 2791343,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/Jade-1.21.1-Fabric-15.10.6.jar": {
       "sha1": "bed67c605cbc991f474b270581cfa04ed48228df",
       "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar",
@@ -17154,11 +17138,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 224,
-  "filesUpdatedAt": "2026-12-31T01:47:24.817Z",
+  "filesVersion": 225,
+  "filesUpdatedAt": "2026-12-31T01:47:50.049Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:47:50.049Z",
+      "version": 225
+    },
     {
       "action": "remove",
       "path": "mods/InvMoveCompats-0.5.0+1.21.8-Fabric.jar",
@@ -19834,17 +19825,6 @@
     {
       "action": "profiles",
       "path": "mods/fallingleaves-1.17.1+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
       "profiles": [
         "normal",
         "lite"
