@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/entity_model_features-3.3.12-1.21-fabric.jar": {
-      "sha1": "1528d24c0c6577ac23408c661639a0a03a5207f3",
-      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/90RfzkYP/entity_model_features-3.3.12-1.21-fabric.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "4I1XuqiY",
-        "version": "3.3.12-fabric-1.21"
-      },
-      "size": 653743,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/fabric-api-0.116.17+1.21.1.jar": {
       "sha1": "810b2b0195371a012906241d8b85a32a1d6de53c",
       "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Mys3P7lK/fabric-api-0.116.17%2B1.21.1.jar",
@@ -17346,11 +17330,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 210,
-  "filesUpdatedAt": "2026-12-31T01:39:51.457Z",
+  "filesVersion": 211,
+  "filesUpdatedAt": "2026-12-31T01:39:59.505Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/entity_model_features-3.3.12-1.21-fabric.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:39:59.505Z",
+      "version": 211
+    },
     {
       "action": "remove",
       "path": "mods/entityculling-fabric-1.11.3-mc1.21.1.jar",
@@ -20082,17 +20073,6 @@
     {
       "action": "profiles",
       "path": "mods/effortlessbuilding-4.2+1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
       "profiles": [
         "normal",
         "lite"
