@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/Jade-1.21.1-Fabric-15.10.6.jar": {
-      "sha1": "bed67c605cbc991f474b270581cfa04ed48228df",
-      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "nvQzSEkH",
-        "version": "15.10.6+fabric"
-      },
-      "size": 740746,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/jeed-1.21-2.3.5-fabric.jar": {
       "sha1": "af288e8e418ea4c866325b4ac64b269ac3ff033a",
       "url": "https://cdn.modrinth.com/data/EO27GKs1/versions/marVXS5n/jeed-1.21-2.3.5-fabric.jar",
@@ -17138,11 +17122,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 225,
-  "filesUpdatedAt": "2026-12-31T01:47:50.049Z",
+  "filesVersion": 226,
+  "filesUpdatedAt": "2026-12-31T01:47:58.540Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:47:58.540Z",
+      "version": 226
+    },
     {
       "action": "remove",
       "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
@@ -19814,17 +19805,6 @@
     {
       "action": "profiles",
       "path": "mods/fancymenu_fabric_3.9.14_MC_1.21.1.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/fallingleaves-1.17.1+1.21.1.jar",
       "profiles": [
         "normal",
         "lite"
