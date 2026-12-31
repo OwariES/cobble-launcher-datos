@@ -17,22 +17,6 @@
     "logo": "https://raw.githubusercontent.com/OwariES/cobble-launcher-datos/main/media/e7f9ee2e9d361623.png"
   },
   "files": {
-    "mods/cri-fabric-1.11.0.jar": {
-      "sha1": "f24feeaeb30406d3c7f432c391050a508fc93631",
-      "url": "https://cdn.modrinth.com/data/Ou0WNFNa/versions/akupxSoZ/cri-fabric-1.11.0.jar",
-      "source": "modrinth",
-      "modrinth": {
-        "project": "Ou0WNFNa",
-        "version": "1.11.0"
-      },
-      "size": 1167860,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-11T22:50:45.770Z",
-      "by": "GaboDiazL"
-    },
     "mods/dynamiccrosshair-9.11+1.21.1-fabric.jar": {
       "sha1": "bc409ae6b7d845f1f1b974fe8448cda540251d7b",
       "url": "https://cdn.modrinth.com/data/ZcR9weSm/versions/ubTNYZuL/dynamiccrosshair-9.11%2B1.21.1-fabric.jar",
@@ -17554,11 +17538,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 193,
-  "filesUpdatedAt": "2026-12-31T01:37:14.910Z",
+  "filesVersion": 194,
+  "filesUpdatedAt": "2026-12-31T01:37:21.408Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cri-fabric-1.11.0.jar",
+      "by": "OwariES",
+      "date": "2026-12-31T01:37:21.408Z",
+      "version": 194
+    },
     {
       "action": "remove",
       "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
@@ -20358,17 +20349,6 @@
     {
       "action": "profiles",
       "path": "mods/cobblemon-battle-extras-fabric-1.13.47.jar",
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "by": "GaboDiazL",
-      "date": "2026-12-11T22:50:45.771Z",
-      "version": 47
-    },
-    {
-      "action": "profiles",
-      "path": "mods/cobblemon_battle_tower-fabric-1.11.24.jar",
       "profiles": [
         "normal",
         "lite"
