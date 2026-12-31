@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "settings": {
-    "serverName": "BiteServer",
+    "serverName": "BiteMon",
     "tagline": "",
-    "serverAddress": "play.ejemplo.com",
+    "serverAddress": "bitemon.holy.gg",
     "mcVersion": "1.21.1",
     "loader": "fabric",
     "loaderVersion": "0.20.1",
