@@ -19144,13 +19144,40 @@
       ],
       "updatedAt": "2027-01-02T05:33:13.999Z",
       "by": "GaboDiazL"
+    },
+    "mods/worldedit-mod-7.3.8 (1).jar": {
+      "sha1": "924fe181a29bd66be6783f6d589968ab0ee02250",
+      "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/WTAFvuRx/worldedit-mod-7.3.8.jar",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "1u6JkXh5",
+        "version": "7.3.8"
+      },
+      "size": 6222854,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2027-01-02T08:30:04.685Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 257,
-  "filesUpdatedAt": "2027-01-02T05:33:14.002Z",
+  "filesVersion": 258,
+  "filesUpdatedAt": "2027-01-02T08:30:04.686Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/worldedit-mod-7.3.8 (1).jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2027-01-02T08:30:04.686Z",
+      "version": 258
+    },
     {
       "action": "add",
       "path": "mods/KeybindAtlas-v3.0.0-mc1.21.1-fabric.jar",
@@ -22011,13 +22038,6 @@
       "by": "OwariES",
       "date": "2026-12-31T01:42:27.222Z",
       "version": 215
-    },
-    {
-      "action": "remove",
-      "path": "mods/fallingleaves-1.17.1+1.21.1.jar",
-      "by": "OwariES",
-      "date": "2026-12-31T01:42:08.975Z",
-      "version": 214
     }
   ],
   "team": {
