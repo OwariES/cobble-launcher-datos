@@ -19128,13 +19128,40 @@
       ],
       "updatedAt": "2027-01-02T05:27:44.411Z",
       "by": "OwariES"
+    },
+    "mods/KeybindAtlas-v3.0.0-mc1.21.1-fabric.jar": {
+      "sha1": "1b1dfcc389f6170d817dfc96b2e6d134c5e3c5b4",
+      "url": "https://cdn.modrinth.com/data/fokFjwwh/versions/rYUCNnEE/KeybindAtlas-v3.0.0-mc1.21.1-fabric.jar",
+      "source": "modrinth",
+      "modrinth": {
+        "project": "fokFjwwh",
+        "version": "3.0.0"
+      },
+      "size": 1297384,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2027-01-02T05:33:13.999Z",
+      "by": "GaboDiazL"
     }
   },
-  "filesVersion": 256,
-  "filesUpdatedAt": "2027-01-02T05:27:44.411Z",
+  "filesVersion": 257,
+  "filesUpdatedAt": "2027-01-02T05:33:14.002Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/KeybindAtlas-v3.0.0-mc1.21.1-fabric.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "GaboDiazL",
+      "date": "2027-01-02T05:33:14.002Z",
+      "version": 257
+    },
     {
       "action": "add",
       "path": "mods/cobblemon-decorations-1.11.0.jar",
@@ -21991,13 +22018,6 @@
       "by": "OwariES",
       "date": "2026-12-31T01:42:08.975Z",
       "version": 214
-    },
-    {
-      "action": "remove",
-      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
-      "by": "OwariES",
-      "date": "2026-12-31T01:41:54.658Z",
-      "version": 213
     }
   ],
   "team": {
