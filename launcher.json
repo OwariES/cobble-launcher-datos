@@ -19115,13 +19115,37 @@
       ],
       "updatedAt": "2026-12-31T08:10:58.275Z",
       "by": "GaboDiazL"
+    },
+    "mods/cobblemon-decorations-1.11.0.jar": {
+      "sha1": "1bcaff837e1b7e33dc38122c16f50aeed53affa3",
+      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/1bcaff837e1b-cobblemon-decorations-1.11.0.jar",
+      "source": "github",
+      "assetId": 987834322,
+      "size": 1126773,
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "updatedAt": "2027-01-02T05:27:44.411Z",
+      "by": "OwariES"
     }
   },
-  "filesVersion": 255,
-  "filesUpdatedAt": "2027-01-02T05:26:36.442Z",
+  "filesVersion": 256,
+  "filesUpdatedAt": "2027-01-02T05:27:44.411Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "add",
+      "path": "mods/cobblemon-decorations-1.11.0.jar",
+      "profiles": [
+        "normal",
+        "lite"
+      ],
+      "by": "OwariES",
+      "date": "2027-01-02T05:27:44.411Z",
+      "version": 256
+    },
     {
       "action": "remove",
       "path": "mods/cobblemon-decorations-1.0.0.jar",
@@ -21974,13 +21998,6 @@
       "by": "OwariES",
       "date": "2026-12-31T01:41:54.658Z",
       "version": 213
-    },
-    {
-      "action": "remove",
-      "path": "mods/fabric-api-0.116.17+1.21.1.jar",
-      "by": "OwariES",
-      "date": "2026-12-31T01:41:35.596Z",
-      "version": 212
     }
   ],
   "team": {
