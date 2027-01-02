@@ -17096,19 +17096,6 @@
       "updatedAt": "2026-12-31T08:10:58.275Z",
       "by": "GaboDiazL"
     },
-    "mods/cobblemon-decorations-1.0.0.jar": {
-      "sha1": "e83255d938711ad8798b42f9d35416660817f0b2",
-      "url": "https://github.com/OwariES/cobble-launcher-datos/releases/download/archivos/e83255d93871-cobblemon-decorations-1.0.0.jar",
-      "source": "github",
-      "assetId": 976802268,
-      "size": 895251,
-      "profiles": [
-        "normal",
-        "lite"
-      ],
-      "updatedAt": "2026-12-31T08:10:58.275Z",
-      "by": "GaboDiazL"
-    },
     "mods/Cobblemon-fabric-1.8.4+1.21.1.jar": {
       "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
       "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
@@ -19130,11 +19117,18 @@
       "by": "GaboDiazL"
     }
   },
-  "filesVersion": 254,
-  "filesUpdatedAt": "2026-12-31T08:10:58.277Z",
+  "filesVersion": 255,
+  "filesUpdatedAt": "2027-01-02T05:26:36.442Z",
   "news": [],
   "gallery": [],
   "changelog": [
+    {
+      "action": "remove",
+      "path": "mods/cobblemon-decorations-1.0.0.jar",
+      "by": "OwariES",
+      "date": "2027-01-02T05:26:36.442Z",
+      "version": 255
+    },
     {
       "action": "add",
       "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
@@ -21987,13 +21981,6 @@
       "by": "OwariES",
       "date": "2026-12-31T01:41:35.596Z",
       "version": 212
-    },
-    {
-      "action": "remove",
-      "path": "mods/entity_model_features-3.3.12-1.21-fabric.jar",
-      "by": "OwariES",
-      "date": "2026-12-31T01:39:59.505Z",
-      "version": 211
     }
   ],
   "team": {
